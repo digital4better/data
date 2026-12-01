@@ -78,15 +78,15 @@
       "Wind": 0.1732
     },
     "2026": {
-      "Bioenergy": 0.0528,
-      "Coal": 0.0757,
-      "Gas": 0.578,
-      "Hydro": 0.0308,
+      "Bioenergy": 0.0524,
+      "Coal": 0.0752,
+      "Gas": 0.5743,
+      "Hydro": 0.029,
       "Nuclear": 0,
-      "Other Fossil": 0.0276,
-      "Other Renewables": 0.0023,
-      "Solar": 0.0518,
-      "Wind": 0.1811
+      "Other Fossil": 0.0275,
+      "Other Renewables": 0.0022,
+      "Solar": 0.0489,
+      "Wind": 0.1905
     }
   },
   "CA-BC": {
@@ -169,14 +169,14 @@
     },
     "2026": {
       "Bioenergy": 0.0046,
-      "Coal": 0.0067,
-      "Gas": 0.0508,
-      "Hydro": 0.9125,
+      "Coal": 0.0066,
+      "Gas": 0.0507,
+      "Hydro": 0.9124,
       "Nuclear": 0,
       "Other Fossil": 0.0024,
       "Other Renewables": 0.0002,
-      "Solar": 0.0005,
-      "Wind": 0.0222
+      "Solar": 0.0004,
+      "Wind": 0.0226
     }
   },
   "CA-MB": {
@@ -260,13 +260,13 @@
     "2026": {
       "Bioenergy": 0.0002,
       "Coal": 0.0003,
-      "Gas": 0.0021,
-      "Hydro": 0.9745,
+      "Gas": 0.0022,
+      "Hydro": 0.9724,
       "Nuclear": 0,
       "Other Fossil": 0.0001,
       "Other Renewables": 0,
       "Solar": 0.0001,
-      "Wind": 0.0228
+      "Wind": 0.0247
     }
   },
   "CA-NB": {
@@ -348,15 +348,15 @@
       "Wind": 0.0903
     },
     "2026": {
-      "Bioenergy": 0.0404,
-      "Coal": 0.058,
-      "Gas": 0.4427,
-      "Hydro": 0.1835,
-      "Nuclear": 0.1709,
-      "Other Fossil": 0.0212,
-      "Other Renewables": 0.0018,
-      "Solar": 0.0003,
-      "Wind": 0.0813
+      "Bioenergy": 0.0393,
+      "Coal": 0.0564,
+      "Gas": 0.4309,
+      "Hydro": 0.1803,
+      "Nuclear": 0.1808,
+      "Other Fossil": 0.0206,
+      "Other Renewables": 0.0017,
+      "Solar": 0.0002,
+      "Wind": 0.0897
     }
   },
   "CA-NL": {
@@ -438,15 +438,15 @@
       "Wind": 0.0049
     },
     "2026": {
-      "Bioenergy": 0.002,
-      "Coal": 0.0028,
-      "Gas": 0.0215,
-      "Hydro": 0.9681,
+      "Bioenergy": 0.0018,
+      "Coal": 0.0026,
+      "Gas": 0.0198,
+      "Hydro": 0.97,
       "Nuclear": 0,
-      "Other Fossil": 0.001,
+      "Other Fossil": 0.0009,
       "Other Renewables": 0.0001,
       "Solar": 0,
-      "Wind": 0.0045
+      "Wind": 0.0047
     }
   },
   "CA-NS": {
@@ -528,15 +528,15 @@
       "Wind": 0.1893
     },
     "2026": {
-      "Bioenergy": 0.0542,
-      "Coal": 0.0777,
-      "Gas": 0.5934,
-      "Hydro": 0.076,
+      "Bioenergy": 0.0539,
+      "Coal": 0.0773,
+      "Gas": 0.5907,
+      "Hydro": 0.0713,
       "Nuclear": 0,
-      "Other Fossil": 0.0284,
-      "Other Renewables": 0.0024,
-      "Solar": 0.0013,
-      "Wind": 0.1668
+      "Other Fossil": 0.0282,
+      "Other Renewables": 0.0023,
+      "Solar": 0.0011,
+      "Wind": 0.1751
     }
   },
   "CA-NT": {
@@ -618,15 +618,15 @@
       "Wind": 0.0327
     },
     "2026": {
-      "Bioenergy": 0.0423,
-      "Coal": 0.0607,
-      "Gas": 0.4638,
-      "Hydro": 0.3813,
+      "Bioenergy": 0.041,
+      "Coal": 0.0589,
+      "Gas": 0.4496,
+      "Hydro": 0.3974,
       "Nuclear": 0,
-      "Other Fossil": 0.0222,
-      "Other Renewables": 0.0019,
-      "Solar": 0.0065,
-      "Wind": 0.0212
+      "Other Fossil": 0.0215,
+      "Other Renewables": 0.0018,
+      "Solar": 0.0063,
+      "Wind": 0.0234
     }
   },
   "CA-NU": {
@@ -798,15 +798,15 @@
       "Wind": 0.0868
     },
     "2026": {
-      "Bioenergy": 0.0178,
-      "Coal": 0.0255,
-      "Gas": 0.195,
-      "Hydro": 0.2218,
-      "Nuclear": 0.4455,
-      "Other Fossil": 0.0093,
+      "Bioenergy": 0.0173,
+      "Coal": 0.0249,
+      "Gas": 0.19,
+      "Hydro": 0.2205,
+      "Nuclear": 0.4507,
+      "Other Fossil": 0.0091,
       "Other Renewables": 0.0007,
-      "Solar": 0.0142,
-      "Wind": 0.0702
+      "Solar": 0.0143,
+      "Wind": 0.0725
     }
   },
   "CA-PE": {
@@ -889,14 +889,14 @@
     },
     "2026": {
       "Bioenergy": 0.0006,
-      "Coal": 0.0009,
-      "Gas": 0.007,
+      "Coal": 0.0008,
+      "Gas": 0.0065,
       "Hydro": 0,
       "Nuclear": 0,
       "Other Fossil": 0.0003,
       "Other Renewables": 0,
-      "Solar": 0.0794,
-      "Wind": 0.9117
+      "Solar": 0.0651,
+      "Wind": 0.9267
     }
   },
   "CA-QC": {
@@ -981,12 +981,12 @@
       "Bioenergy": 0.0008,
       "Coal": 0.0011,
       "Gas": 0.0083,
-      "Hydro": 0.9311,
+      "Hydro": 0.9269,
       "Nuclear": 0,
       "Other Fossil": 0.0004,
       "Other Renewables": 0,
       "Solar": 0.0001,
-      "Wind": 0.0583
+      "Wind": 0.0625
     }
   },
   "CA-SK": {
@@ -1068,15 +1068,15 @@
       "Wind": 0.1082
     },
     "2026": {
-      "Bioenergy": 0.0533,
-      "Coal": 0.0765,
-      "Gas": 0.5841,
-      "Hydro": 0.1659,
+      "Bioenergy": 0.0534,
+      "Coal": 0.0766,
+      "Gas": 0.5851,
+      "Hydro": 0.1588,
       "Nuclear": 0,
-      "Other Fossil": 0.0279,
+      "Other Fossil": 0.028,
       "Other Renewables": 0.0023,
-      "Solar": 0.0025,
-      "Wind": 0.0874
+      "Solar": 0.0024,
+      "Wind": 0.0934
     }
   },
   "CA-YT": {
@@ -1158,15 +1158,15 @@
       "Wind": 0.0119
     },
     "2026": {
-      "Bioenergy": 0.021,
-      "Coal": 0.0301,
-      "Gas": 0.2296,
-      "Hydro": 0.6822,
+      "Bioenergy": 0.019,
+      "Coal": 0.0273,
+      "Gas": 0.2085,
+      "Hydro": 0.7085,
       "Nuclear": 0,
-      "Other Fossil": 0.011,
-      "Other Renewables": 0.001,
-      "Solar": 0.0108,
-      "Wind": 0.0144
+      "Other Fossil": 0.01,
+      "Other Renewables": 0.0009,
+      "Solar": 0.0106,
+      "Wind": 0.0152
     }
   },
   "US-AK": {
@@ -1248,15 +1248,15 @@
       "Wind": 0.0164
     },
     "2026": {
-      "Bioenergy": 0.0051,
-      "Coal": 0.1117,
-      "Gas": 0.4562,
-      "Hydro": 0.2796,
+      "Bioenergy": 0.005,
+      "Coal": 0.1149,
+      "Gas": 0.4644,
+      "Hydro": 0.2704,
       "Nuclear": 0,
-      "Other Fossil": 0.1377,
+      "Other Fossil": 0.1363,
       "Other Renewables": 0,
       "Solar": 0,
-      "Wind": 0.0098
+      "Wind": 0.009
     }
   },
   "US-AL": {
@@ -1338,14 +1338,14 @@
       "Wind": 0
     },
     "2026": {
-      "Bioenergy": 0.0206,
-      "Coal": 0.146,
-      "Gas": 0.4661,
-      "Hydro": 0.0495,
-      "Nuclear": 0.3039,
+      "Bioenergy": 0.0204,
+      "Coal": 0.1477,
+      "Gas": 0.468,
+      "Hydro": 0.0492,
+      "Nuclear": 0.3003,
       "Other Fossil": 0.0001,
       "Other Renewables": 0,
-      "Solar": 0.014,
+      "Solar": 0.0142,
       "Wind": 0
     }
   },
@@ -1429,14 +1429,14 @@
     },
     "2026": {
       "Bioenergy": 0.0117,
-      "Coal": 0.2642,
-      "Gas": 0.3598,
-      "Hydro": 0.0527,
-      "Nuclear": 0.2089,
+      "Coal": 0.2663,
+      "Gas": 0.3567,
+      "Hydro": 0.0525,
+      "Nuclear": 0.2098,
       "Other Fossil": 0.0007,
       "Other Renewables": 0,
-      "Solar": 0.0932,
-      "Wind": 0.0088
+      "Solar": 0.0937,
+      "Wind": 0.0086
     }
   },
   "US-AZ": {
@@ -1519,14 +1519,14 @@
     },
     "2026": {
       "Bioenergy": 0.0018,
-      "Coal": 0.0646,
-      "Gas": 0.4427,
-      "Hydro": 0.0388,
-      "Nuclear": 0.2577,
+      "Coal": 0.0662,
+      "Gas": 0.4463,
+      "Hydro": 0.0374,
+      "Nuclear": 0.2554,
       "Other Fossil": 0,
       "Other Renewables": 0,
-      "Solar": 0.1635,
-      "Wind": 0.0308
+      "Solar": 0.1624,
+      "Wind": 0.0304
     }
   },
   "US-CA": {
@@ -1608,15 +1608,15 @@
       "Wind": 0.0731
     },
     "2026": {
-      "Bioenergy": 0.0205,
+      "Bioenergy": 0.0204,
       "Coal": 0.0001,
-      "Gas": 0.318,
-      "Hydro": 0.1345,
-      "Nuclear": 0.0927,
+      "Gas": 0.3233,
+      "Hydro": 0.1323,
+      "Nuclear": 0.092,
       "Other Fossil": 0,
-      "Other Renewables": 0.0541,
-      "Solar": 0.3019,
-      "Wind": 0.0781
+      "Other Renewables": 0.0539,
+      "Solar": 0.3006,
+      "Wind": 0.0773
     }
   },
   "US-CO": {
@@ -1699,14 +1699,14 @@
     },
     "2026": {
       "Bioenergy": 0.0013,
-      "Coal": 0.1585,
-      "Gas": 0.3535,
-      "Hydro": 0.0346,
+      "Coal": 0.1638,
+      "Gas": 0.3527,
+      "Hydro": 0.0336,
       "Nuclear": 0,
-      "Other Fossil": 0.0003,
+      "Other Fossil": 0.0002,
       "Other Renewables": 0,
-      "Solar": 0.1358,
-      "Wind": 0.3161
+      "Solar": 0.135,
+      "Wind": 0.3134
     }
   },
   "US-CT": {
@@ -1788,14 +1788,14 @@
       "Wind": 0.0003
     },
     "2026": {
-      "Bioenergy": 0.0131,
+      "Bioenergy": 0.0132,
       "Coal": 0,
-      "Gas": 0.566,
-      "Hydro": 0.0051,
-      "Nuclear": 0.3666,
-      "Other Fossil": 0.0299,
+      "Gas": 0.5663,
+      "Hydro": 0.0052,
+      "Nuclear": 0.368,
+      "Other Fossil": 0.0281,
       "Other Renewables": 0,
-      "Solar": 0.019,
+      "Solar": 0.0189,
       "Wind": 0.0002
     }
   },
@@ -1878,14 +1878,14 @@
       "Wind": 0
     },
     "2026": {
-      "Bioenergy": 0.2536,
+      "Bioenergy": 0.252,
       "Coal": 0,
-      "Gas": 0.4329,
+      "Gas": 0.4352,
       "Hydro": 0,
       "Nuclear": 0,
       "Other Fossil": 0,
       "Other Renewables": 0,
-      "Solar": 0.3135,
+      "Solar": 0.3129,
       "Wind": 0
     }
   },
@@ -1968,14 +1968,14 @@
       "Wind": 0.0009
     },
     "2026": {
-      "Bioenergy": 0.0118,
+      "Bioenergy": 0.0121,
       "Coal": 0,
-      "Gas": 0.8965,
+      "Gas": 0.8967,
       "Hydro": 0,
       "Nuclear": 0,
-      "Other Fossil": 0.0357,
+      "Other Fossil": 0.0335,
       "Other Renewables": 0,
-      "Solar": 0.0554,
+      "Solar": 0.0571,
       "Wind": 0.0006
     }
   },
@@ -2058,14 +2058,14 @@
       "Wind": 0
     },
     "2026": {
-      "Bioenergy": 0.0111,
-      "Coal": 0.0461,
-      "Gas": 0.7286,
+      "Bioenergy": 0.011,
+      "Coal": 0.0463,
+      "Gas": 0.7289,
       "Hydro": 0.0004,
-      "Nuclear": 0.0987,
+      "Nuclear": 0.0993,
       "Other Fossil": 0.0126,
       "Other Renewables": 0,
-      "Solar": 0.1024,
+      "Solar": 0.1015,
       "Wind": 0
     }
   },
@@ -2149,13 +2149,13 @@
     },
     "2026": {
       "Bioenergy": 0.0298,
-      "Coal": 0.1542,
-      "Gas": 0.4049,
-      "Hydro": 0.0085,
-      "Nuclear": 0.3209,
-      "Other Fossil": 0.0015,
+      "Coal": 0.1556,
+      "Gas": 0.4072,
+      "Hydro": 0.0082,
+      "Nuclear": 0.3178,
+      "Other Fossil": 0.0016,
       "Other Renewables": 0,
-      "Solar": 0.0802,
+      "Solar": 0.0799,
       "Wind": 0
     }
   },
@@ -2238,15 +2238,15 @@
       "Wind": 0.0621
     },
     "2026": {
-      "Bioenergy": 0.0216,
+      "Bioenergy": 0.0224,
       "Coal": 0,
       "Gas": 0,
-      "Hydro": 0.0022,
+      "Hydro": 0.003,
       "Nuclear": 0,
-      "Other Fossil": 0.7954,
-      "Other Renewables": 0.0237,
-      "Solar": 0.1,
-      "Wind": 0.0571
+      "Other Fossil": 0.7953,
+      "Other Renewables": 0.0235,
+      "Solar": 0.0989,
+      "Wind": 0.0568
     }
   },
   "US-IA": {
@@ -2329,14 +2329,14 @@
     },
     "2026": {
       "Bioenergy": 0.0027,
-      "Coal": 0.2975,
-      "Gas": 0.117,
-      "Hydro": 0.0176,
+      "Coal": 0.3049,
+      "Gas": 0.1194,
+      "Hydro": 0.017,
       "Nuclear": 0,
       "Other Fossil": 0.0009,
       "Other Renewables": 0,
-      "Solar": 0.0194,
-      "Wind": 0.545
+      "Solar": 0.019,
+      "Wind": 0.5361
     }
   },
   "US-ID": {
@@ -2418,15 +2418,15 @@
       "Wind": 0.1392
     },
     "2026": {
-      "Bioenergy": 0.023,
+      "Bioenergy": 0.0232,
       "Coal": 0,
-      "Gas": 0.2856,
-      "Hydro": 0.4579,
+      "Gas": 0.2951,
+      "Hydro": 0.447,
       "Nuclear": 0,
       "Other Fossil": 0.0012,
-      "Other Renewables": 0.0031,
-      "Solar": 0.1017,
-      "Wind": 0.1275
+      "Other Renewables": 0.0032,
+      "Solar": 0.1034,
+      "Wind": 0.1269
     }
   },
   "US-IL": {
@@ -2509,14 +2509,14 @@
     },
     "2026": {
       "Bioenergy": 0.0012,
-      "Coal": 0.1461,
-      "Gas": 0.1844,
+      "Coal": 0.1466,
+      "Gas": 0.1884,
       "Hydro": 0.0001,
-      "Nuclear": 0.4878,
+      "Nuclear": 0.4872,
       "Other Fossil": 0.0012,
       "Other Renewables": 0,
-      "Solar": 0.0574,
-      "Wind": 0.1218
+      "Solar": 0.0575,
+      "Wind": 0.1179
     }
   },
   "US-IN": {
@@ -2599,14 +2599,14 @@
     },
     "2026": {
       "Bioenergy": 0.0015,
-      "Coal": 0.4214,
-      "Gas": 0.3873,
-      "Hydro": 0.0021,
+      "Coal": 0.4235,
+      "Gas": 0.3882,
+      "Hydro": 0.0022,
       "Nuclear": 0,
-      "Other Fossil": 0.0041,
+      "Other Fossil": 0.004,
       "Other Renewables": 0,
-      "Solar": 0.0936,
-      "Wind": 0.09
+      "Solar": 0.0938,
+      "Wind": 0.0867
     }
   },
   "US-KS": {
@@ -2689,14 +2689,14 @@
     },
     "2026": {
       "Bioenergy": 0.0009,
-      "Coal": 0.2847,
-      "Gas": 0.0686,
+      "Coal": 0.2897,
+      "Gas": 0.0701,
       "Hydro": 0.0004,
-      "Nuclear": 0.1568,
-      "Other Fossil": 0.0014,
+      "Nuclear": 0.1557,
+      "Other Fossil": 0.0013,
       "Other Renewables": 0,
-      "Solar": 0.0141,
-      "Wind": 0.4732
+      "Solar": 0.014,
+      "Wind": 0.4679
     }
   },
   "US-KY": {
@@ -2778,14 +2778,14 @@
       "Wind": 0
     },
     "2026": {
-      "Bioenergy": 0.0058,
-      "Coal": 0.6162,
-      "Gas": 0.2819,
-      "Hydro": 0.0585,
+      "Bioenergy": 0.0057,
+      "Coal": 0.6144,
+      "Gas": 0.284,
+      "Hydro": 0.058,
       "Nuclear": 0,
       "Other Fossil": 0.0013,
       "Other Renewables": 0,
-      "Solar": 0.0364,
+      "Solar": 0.0366,
       "Wind": 0
     }
   },
@@ -2868,14 +2868,14 @@
       "Wind": 0
     },
     "2026": {
-      "Bioenergy": 0.0159,
-      "Coal": 0.0537,
-      "Gas": 0.7184,
-      "Hydro": 0.009,
-      "Nuclear": 0.161,
-      "Other Fossil": 0.0131,
+      "Bioenergy": 0.0158,
+      "Coal": 0.0545,
+      "Gas": 0.7173,
+      "Hydro": 0.0089,
+      "Nuclear": 0.1602,
+      "Other Fossil": 0.0141,
       "Other Renewables": 0,
-      "Solar": 0.029,
+      "Solar": 0.0291,
       "Wind": 0
     }
   },
@@ -2958,15 +2958,15 @@
       "Wind": 0.0086
     },
     "2026": {
-      "Bioenergy": 0.0468,
+      "Bioenergy": 0.0478,
       "Coal": 0,
-      "Gas": 0.6338,
-      "Hydro": 0.0143,
+      "Gas": 0.6284,
+      "Hydro": 0.015,
       "Nuclear": 0,
-      "Other Fossil": 0.0864,
+      "Other Fossil": 0.0842,
       "Other Renewables": 0,
-      "Solar": 0.1354,
-      "Wind": 0.0833
+      "Solar": 0.138,
+      "Wind": 0.0866
     }
   },
   "US-MD": {
@@ -3048,15 +3048,15 @@
       "Wind": 0.0182
     },
     "2026": {
-      "Bioenergy": 0.0075,
-      "Coal": 0.0966,
-      "Gas": 0.4017,
-      "Hydro": 0.0408,
-      "Nuclear": 0.3505,
-      "Other Fossil": 0.0296,
+      "Bioenergy": 0.0074,
+      "Coal": 0.0988,
+      "Gas": 0.4032,
+      "Hydro": 0.0401,
+      "Nuclear": 0.349,
+      "Other Fossil": 0.0289,
       "Other Renewables": 0,
-      "Solar": 0.0562,
-      "Wind": 0.017
+      "Solar": 0.056,
+      "Wind": 0.0167
     }
   },
   "US-ME": {
@@ -3138,15 +3138,15 @@
       "Wind": 0.1964
     },
     "2026": {
-      "Bioenergy": 0.1177,
+      "Bioenergy": 0.1187,
       "Coal": 0.0015,
-      "Gas": 0.352,
-      "Hydro": 0.1688,
+      "Gas": 0.3525,
+      "Hydro": 0.1695,
       "Nuclear": 0,
-      "Other Fossil": 0.039,
+      "Other Fossil": 0.0369,
       "Other Renewables": 0,
-      "Solar": 0.1234,
-      "Wind": 0.1976
+      "Solar": 0.1242,
+      "Wind": 0.1968
     }
   },
   "US-MI": {
@@ -3228,15 +3228,15 @@
       "Wind": 0.0788
     },
     "2026": {
-      "Bioenergy": 0.0162,
-      "Coal": 0.1798,
-      "Gas": 0.4651,
-      "Hydro": 0.0048,
-      "Nuclear": 0.2052,
-      "Other Fossil": 0.014,
+      "Bioenergy": 0.0161,
+      "Coal": 0.182,
+      "Gas": 0.4667,
+      "Hydro": 0.0044,
+      "Nuclear": 0.2041,
+      "Other Fossil": 0.0142,
       "Other Renewables": 0,
       "Solar": 0.0422,
-      "Wind": 0.0727
+      "Wind": 0.0704
     }
   },
   "US-MN": {
@@ -3318,15 +3318,15 @@
       "Wind": 0.2545
     },
     "2026": {
-      "Bioenergy": 0.0189,
-      "Coal": 0.2197,
-      "Gas": 0.1978,
-      "Hydro": 0.0135,
-      "Nuclear": 0.2356,
-      "Other Fossil": 0.0056,
+      "Bioenergy": 0.0188,
+      "Coal": 0.2202,
+      "Gas": 0.1996,
+      "Hydro": 0.013,
+      "Nuclear": 0.2381,
+      "Other Fossil": 0.0055,
       "Other Renewables": 0,
-      "Solar": 0.0693,
-      "Wind": 0.2396
+      "Solar": 0.0688,
+      "Wind": 0.2359
     }
   },
   "US-MO": {
@@ -3409,14 +3409,14 @@
     },
     "2026": {
       "Bioenergy": 0.0014,
-      "Coal": 0.5413,
-      "Gas": 0.1529,
-      "Hydro": 0.0183,
-      "Nuclear": 0.1385,
+      "Coal": 0.5448,
+      "Gas": 0.1542,
+      "Hydro": 0.0176,
+      "Nuclear": 0.1363,
       "Other Fossil": 0.0012,
       "Other Renewables": 0,
-      "Solar": 0.0526,
-      "Wind": 0.0939
+      "Solar": 0.0524,
+      "Wind": 0.0922
     }
   },
   "US-MS": {
@@ -3498,15 +3498,15 @@
       "Wind": 0.0064
     },
     "2026": {
-      "Bioenergy": 0.0151,
-      "Coal": 0.0414,
-      "Gas": 0.7668,
+      "Bioenergy": 0.0148,
+      "Coal": 0.042,
+      "Gas": 0.7664,
       "Hydro": 0,
-      "Nuclear": 0.1235,
+      "Nuclear": 0.1239,
       "Other Fossil": 0,
       "Other Renewables": 0,
       "Solar": 0.0472,
-      "Wind": 0.006
+      "Wind": 0.0056
     }
   },
   "US-MT": {
@@ -3589,14 +3589,14 @@
     },
     "2026": {
       "Bioenergy": 0.0011,
-      "Coal": 0.3139,
-      "Gas": 0.045,
-      "Hydro": 0.355,
+      "Coal": 0.3263,
+      "Gas": 0.0461,
+      "Hydro": 0.3422,
       "Nuclear": 0,
-      "Other Fossil": 0.0233,
+      "Other Fossil": 0.0238,
       "Other Renewables": 0,
-      "Solar": 0.0128,
-      "Wind": 0.249
+      "Solar": 0.013,
+      "Wind": 0.2475
     }
   },
   "US-NC": {
@@ -3679,14 +3679,14 @@
     },
     "2026": {
       "Bioenergy": 0.0095,
-      "Coal": 0.1473,
-      "Gas": 0.4311,
+      "Coal": 0.1481,
+      "Gas": 0.4331,
       "Hydro": 0.0262,
-      "Nuclear": 0.2827,
+      "Nuclear": 0.2798,
       "Other Fossil": 0.0017,
       "Other Renewables": 0,
-      "Solar": 0.0958,
-      "Wind": 0.0056
+      "Solar": 0.096,
+      "Wind": 0.0055
     }
   },
   "US-ND": {
@@ -3769,14 +3769,14 @@
     },
     "2026": {
       "Bioenergy": 0,
-      "Coal": 0.5329,
-      "Gas": 0.0647,
-      "Hydro": 0.0495,
+      "Coal": 0.5352,
+      "Gas": 0.0659,
+      "Hydro": 0.0478,
       "Nuclear": 0,
       "Other Fossil": 0.0008,
       "Other Renewables": 0,
       "Solar": 0,
-      "Wind": 0.3521
+      "Wind": 0.3503
     }
   },
   "US-NE": {
@@ -3859,14 +3859,14 @@
     },
     "2026": {
       "Bioenergy": 0.0009,
-      "Coal": 0.4692,
-      "Gas": 0.0578,
-      "Hydro": 0.0326,
-      "Nuclear": 0.162,
-      "Other Fossil": 0.0005,
+      "Coal": 0.4739,
+      "Gas": 0.0616,
+      "Hydro": 0.0314,
+      "Nuclear": 0.1586,
+      "Other Fossil": 0.0004,
       "Other Renewables": 0,
-      "Solar": 0.0083,
-      "Wind": 0.2687
+      "Solar": 0.0082,
+      "Wind": 0.2651
     }
   },
   "US-NH": {
@@ -3950,13 +3950,13 @@
     "2026": {
       "Bioenergy": 0.0524,
       "Coal": 0,
-      "Gas": 0.3333,
-      "Hydro": 0.0513,
-      "Nuclear": 0.524,
-      "Other Fossil": 0.0142,
+      "Gas": 0.3316,
+      "Hydro": 0.051,
+      "Nuclear": 0.5272,
+      "Other Fossil": 0.0131,
       "Other Renewables": 0,
       "Solar": 0,
-      "Wind": 0.0248
+      "Wind": 0.0246
     }
   },
   "US-NJ": {
@@ -4040,12 +4040,12 @@
     "2026": {
       "Bioenergy": 0.0096,
       "Coal": 0,
-      "Gas": 0.4785,
+      "Gas": 0.4761,
       "Hydro": 0,
-      "Nuclear": 0.4625,
-      "Other Fossil": 0.0152,
+      "Nuclear": 0.4652,
+      "Other Fossil": 0.0148,
       "Other Renewables": 0,
-      "Solar": 0.0338,
+      "Solar": 0.034,
       "Wind": 0.0003
     }
   },
@@ -4129,14 +4129,14 @@
     },
     "2026": {
       "Bioenergy": 0.0002,
-      "Coal": 0.1956,
-      "Gas": 0.2528,
+      "Coal": 0.2,
+      "Gas": 0.2558,
       "Hydro": 0,
       "Nuclear": 0,
       "Other Fossil": 0,
       "Other Renewables": 0.0014,
-      "Solar": 0.1753,
-      "Wind": 0.3746
+      "Solar": 0.1737,
+      "Wind": 0.3689
     }
   },
   "US-NV": {
@@ -4218,15 +4218,15 @@
       "Wind": 0.0077
     },
     "2026": {
-      "Bioenergy": 0.0011,
-      "Coal": 0.0216,
-      "Gas": 0.5608,
-      "Hydro": 0.0298,
+      "Bioenergy": 0.001,
+      "Coal": 0.0217,
+      "Gas": 0.5659,
+      "Hydro": 0.0292,
       "Nuclear": 0,
       "Other Fossil": 0,
-      "Other Renewables": 0.0766,
-      "Solar": 0.3036,
-      "Wind": 0.0066
+      "Other Renewables": 0.0758,
+      "Solar": 0.2994,
+      "Wind": 0.0068
     }
   },
   "US-NY": {
@@ -4310,13 +4310,13 @@
     "2026": {
       "Bioenergy": 0.01,
       "Coal": 0,
-      "Gas": 0.4977,
-      "Hydro": 0.1873,
-      "Nuclear": 0.1926,
-      "Other Fossil": 0.0238,
+      "Gas": 0.4992,
+      "Hydro": 0.1887,
+      "Nuclear": 0.1916,
+      "Other Fossil": 0.0225,
       "Other Renewables": 0,
-      "Solar": 0.0422,
-      "Wind": 0.0464
+      "Solar": 0.0425,
+      "Wind": 0.0454
     }
   },
   "US-OH": {
@@ -4399,14 +4399,14 @@
     },
     "2026": {
       "Bioenergy": 0.0017,
-      "Coal": 0.2133,
-      "Gas": 0.5821,
+      "Coal": 0.2134,
+      "Gas": 0.5836,
       "Hydro": 0.0026,
-      "Nuclear": 0.1071,
-      "Other Fossil": 0.0076,
+      "Nuclear": 0.106,
+      "Other Fossil": 0.0077,
       "Other Renewables": 0,
-      "Solar": 0.0674,
-      "Wind": 0.0182
+      "Solar": 0.0673,
+      "Wind": 0.0176
     }
   },
   "US-OK": {
@@ -4488,15 +4488,15 @@
       "Wind": 0.4145
     },
     "2026": {
-      "Bioenergy": 0.0028,
-      "Coal": 0.069,
-      "Gas": 0.4528,
-      "Hydro": 0.0221,
+      "Bioenergy": 0.0027,
+      "Coal": 0.0713,
+      "Gas": 0.4596,
+      "Hydro": 0.0217,
       "Nuclear": 0,
       "Other Fossil": 0.0002,
       "Other Renewables": 0,
-      "Solar": 0.0222,
-      "Wind": 0.4309
+      "Solar": 0.0226,
+      "Wind": 0.4218
     }
   },
   "US-OR": {
@@ -4578,15 +4578,15 @@
       "Wind": 0.1393
     },
     "2026": {
-      "Bioenergy": 0.0144,
+      "Bioenergy": 0.0146,
       "Coal": 0,
-      "Gas": 0.3268,
-      "Hydro": 0.4595,
+      "Gas": 0.3367,
+      "Hydro": 0.4495,
       "Nuclear": 0,
       "Other Fossil": 0,
-      "Other Renewables": 0.0027,
-      "Solar": 0.0498,
-      "Wind": 0.1468
+      "Other Renewables": 0.0028,
+      "Solar": 0.0504,
+      "Wind": 0.146
     }
   },
   "US-PA": {
@@ -4669,14 +4669,14 @@
     },
     "2026": {
       "Bioenergy": 0.0057,
-      "Coal": 0.0677,
-      "Gas": 0.587,
+      "Coal": 0.0667,
+      "Gas": 0.5876,
       "Hydro": 0.0058,
-      "Nuclear": 0.3043,
-      "Other Fossil": 0.0061,
+      "Nuclear": 0.3052,
+      "Other Fossil": 0.0059,
       "Other Renewables": 0,
-      "Solar": 0.0089,
-      "Wind": 0.0144
+      "Solar": 0.009,
+      "Wind": 0.0141
     }
   },
   "US-RI": {
@@ -4758,15 +4758,15 @@
       "Wind": 0.0196
     },
     "2026": {
-      "Bioenergy": 0.0213,
+      "Bioenergy": 0.0208,
       "Coal": 0,
-      "Gas": 0.8178,
+      "Gas": 0.8102,
       "Hydro": 0,
       "Nuclear": 0,
-      "Other Fossil": 0.0172,
+      "Other Fossil": 0.0153,
       "Other Renewables": 0,
-      "Solar": 0.0853,
-      "Wind": 0.0583
+      "Solar": 0.083,
+      "Wind": 0.0707
     }
   },
   "US-SC": {
@@ -4848,14 +4848,14 @@
       "Wind": 0
     },
     "2026": {
-      "Bioenergy": 0.0155,
-      "Coal": 0.1803,
-      "Gas": 0.2432,
-      "Hydro": 0.0112,
-      "Nuclear": 0.507,
-      "Other Fossil": 0.0013,
+      "Bioenergy": 0.0156,
+      "Coal": 0.1786,
+      "Gas": 0.2462,
+      "Hydro": 0.0111,
+      "Nuclear": 0.5052,
+      "Other Fossil": 0.0012,
       "Other Renewables": 0,
-      "Solar": 0.0416,
+      "Solar": 0.042,
       "Wind": 0
     }
   },
@@ -4939,14 +4939,14 @@
     },
     "2026": {
       "Bioenergy": 0,
-      "Coal": 0.0766,
-      "Gas": 0.121,
-      "Hydro": 0.2238,
+      "Coal": 0.0784,
+      "Gas": 0.1239,
+      "Hydro": 0.2185,
       "Nuclear": 0,
       "Other Fossil": 0.0002,
       "Other Renewables": 0,
-      "Solar": 0.0244,
-      "Wind": 0.554
+      "Solar": 0.0245,
+      "Wind": 0.5545
     }
   },
   "US-TN": {
@@ -5029,13 +5029,13 @@
     },
     "2026": {
       "Bioenergy": 0.0053,
-      "Coal": 0.2229,
-      "Gas": 0.2139,
-      "Hydro": 0.0911,
-      "Nuclear": 0.4367,
+      "Coal": 0.2254,
+      "Gas": 0.2149,
+      "Hydro": 0.0902,
+      "Nuclear": 0.4338,
       "Other Fossil": 0.0016,
       "Other Renewables": 0,
-      "Solar": 0.0284,
+      "Solar": 0.0288,
       "Wind": 0
     }
   },
@@ -5118,15 +5118,15 @@
       "Wind": 0.2163
     },
     "2026": {
-      "Bioenergy": 0.0018,
-      "Coal": 0.1045,
-      "Gas": 0.4814,
-      "Hydro": 0.0018,
-      "Nuclear": 0.0626,
+      "Bioenergy": 0.0017,
+      "Coal": 0.1053,
+      "Gas": 0.4857,
+      "Hydro": 0.0017,
+      "Nuclear": 0.0623,
       "Other Fossil": 0,
       "Other Renewables": 0,
-      "Solar": 0.1339,
-      "Wind": 0.214
+      "Solar": 0.134,
+      "Wind": 0.2094
     }
   },
   "US-UT": {
@@ -5209,14 +5209,14 @@
     },
     "2026": {
       "Bioenergy": 0.0012,
-      "Coal": 0.3226,
-      "Gas": 0.4169,
-      "Hydro": 0.0119,
+      "Coal": 0.322,
+      "Gas": 0.4179,
+      "Hydro": 0.0116,
       "Nuclear": 0,
       "Other Fossil": 0.0018,
-      "Other Renewables": 0.0131,
-      "Solar": 0.2139,
-      "Wind": 0.0185
+      "Other Renewables": 0.013,
+      "Solar": 0.2138,
+      "Wind": 0.0187
     }
   },
   "US-VA": {
@@ -5298,15 +5298,15 @@
       "Wind": 0.0005
     },
     "2026": {
-      "Bioenergy": 0.0317,
-      "Coal": 0.0272,
-      "Gas": 0.5663,
+      "Bioenergy": 0.0316,
+      "Coal": 0.0265,
+      "Gas": 0.5703,
       "Hydro": 0,
-      "Nuclear": 0.2652,
-      "Other Fossil": 0.0095,
+      "Nuclear": 0.2622,
+      "Other Fossil": 0.0093,
       "Other Renewables": 0,
-      "Solar": 0.0998,
-      "Wind": 0.0004
+      "Solar": 0.0997,
+      "Wind": 0.0003
     }
   },
   "US-VT": {
@@ -5388,15 +5388,15 @@
       "Wind": 0.1889
     },
     "2026": {
-      "Bioenergy": 0.2259,
+      "Bioenergy": 0.2293,
       "Coal": 0,
       "Gas": 0.0006,
-      "Hydro": 0.4797,
+      "Hydro": 0.4765,
       "Nuclear": 0,
       "Other Fossil": 0,
       "Other Renewables": 0,
       "Solar": 0.1209,
-      "Wind": 0.1729
+      "Wind": 0.1727
     }
   },
   "US-WA": {
@@ -5478,15 +5478,15 @@
       "Wind": 0.0795
     },
     "2026": {
-      "Bioenergy": 0.009,
+      "Bioenergy": 0.0092,
       "Coal": 0.0001,
-      "Gas": 0.1151,
-      "Hydro": 0.7034,
-      "Nuclear": 0.0909,
+      "Gas": 0.1229,
+      "Hydro": 0.6924,
+      "Nuclear": 0.0934,
       "Other Fossil": 0.0007,
       "Other Renewables": 0,
-      "Solar": 0.008,
-      "Wind": 0.0729
+      "Solar": 0.0082,
+      "Wind": 0.0731
     }
   },
   "US-WI": {
@@ -5570,13 +5570,13 @@
     "2026": {
       "Bioenergy": 0.0177,
       "Coal": 0.3357,
-      "Gas": 0.3599,
-      "Hydro": 0.0322,
-      "Nuclear": 0.1527,
+      "Gas": 0.3615,
+      "Hydro": 0.0311,
+      "Nuclear": 0.1537,
       "Other Fossil": 0.0021,
       "Other Renewables": 0,
-      "Solar": 0.0733,
-      "Wind": 0.0262
+      "Solar": 0.0724,
+      "Wind": 0.0257
     }
   },
   "US-WV": {
@@ -5659,14 +5659,14 @@
     },
     "2026": {
       "Bioenergy": 0,
-      "Coal": 0.8715,
-      "Gas": 0.0694,
-      "Hydro": 0.0244,
+      "Coal": 0.8703,
+      "Gas": 0.0712,
+      "Hydro": 0.0245,
       "Nuclear": 0,
       "Other Fossil": 0.0026,
       "Other Renewables": 0,
       "Solar": 0.0049,
-      "Wind": 0.0271
+      "Wind": 0.0266
     }
   },
   "US-WY": {
@@ -5749,14 +5749,14 @@
     },
     "2026": {
       "Bioenergy": 0,
-      "Coal": 0.4959,
-      "Gas": 0.169,
-      "Hydro": 0.0194,
+      "Coal": 0.5027,
+      "Gas": 0.1713,
+      "Hydro": 0.0187,
       "Nuclear": 0,
-      "Other Fossil": 0.003,
+      "Other Fossil": 0.0029,
       "Other Renewables": 0,
-      "Solar": 0.0127,
-      "Wind": 0.2999
+      "Solar": 0.0126,
+      "Wind": 0.2917
     }
   }
 }

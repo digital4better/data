@@ -79,14 +79,14 @@
     },
     "2026": {
       "Bioenergy": 0.0064,
-      "Coal": 0.0903,
+      "Coal": 0.0906,
       "Gas": 0.4332,
-      "Hydro": 0.3095,
-      "Nuclear": 0.0026,
-      "Other Fossil": 0.1256,
+      "Hydro": 0.3093,
+      "Nuclear": 0.0025,
+      "Other Fossil": 0.1255,
       "Other Renewables": 0.0018,
-      "Solar": 0.0191,
-      "Wind": 0.0114
+      "Solar": 0.0192,
+      "Wind": 0.0115
     }
   },
   "Asia": {
@@ -169,14 +169,14 @@
     },
     "2026": {
       "Bioenergy": 0.0152,
-      "Coal": 0.3561,
-      "Gas": 0.304,
-      "Hydro": 0.0857,
-      "Nuclear": 0.026,
-      "Other Fossil": 0.1007,
+      "Coal": 0.3551,
+      "Gas": 0.3041,
+      "Hydro": 0.0859,
+      "Nuclear": 0.0262,
+      "Other Fossil": 0.1008,
       "Other Renewables": 0.0056,
-      "Solar": 0.0649,
-      "Wind": 0.0418
+      "Solar": 0.0648,
+      "Wind": 0.0424
     }
   },
   "Europe": {
@@ -258,15 +258,15 @@
       "Wind": 0.1229
     },
     "2026": {
-      "Bioenergy": 0.0316,
-      "Coal": 0.1328,
-      "Gas": 0.2244,
-      "Hydro": 0.1769,
-      "Nuclear": 0.1721,
-      "Other Fossil": 0.02,
+      "Bioenergy": 0.0319,
+      "Coal": 0.1335,
+      "Gas": 0.2238,
+      "Hydro": 0.1761,
+      "Nuclear": 0.172,
+      "Other Fossil": 0.0199,
       "Other Renewables": 0.0055,
-      "Solar": 0.111,
-      "Wind": 0.1257
+      "Solar": 0.1091,
+      "Wind": 0.128
     }
   },
   "North America": {
@@ -348,15 +348,15 @@
       "Wind": 0.0874
     },
     "2026": {
-      "Bioenergy": 0.0179,
-      "Coal": 0.1179,
-      "Gas": 0.36,
-      "Hydro": 0.1171,
-      "Nuclear": 0.1291,
-      "Other Fossil": 0.081,
-      "Other Renewables": 0.0061,
-      "Solar": 0.0833,
-      "Wind": 0.0876
+      "Bioenergy": 0.018,
+      "Coal": 0.1175,
+      "Gas": 0.3614,
+      "Hydro": 0.1163,
+      "Nuclear": 0.129,
+      "Other Fossil": 0.0814,
+      "Other Renewables": 0.0062,
+      "Solar": 0.083,
+      "Wind": 0.0873
     }
   },
   "Oceania": {
@@ -438,15 +438,15 @@
       "Wind": 0.101
     },
     "2026": {
-      "Bioenergy": 0.0053,
-      "Coal": 0.3247,
-      "Gas": 0.0563,
-      "Hydro": 0.1488,
+      "Bioenergy": 0.0054,
+      "Coal": 0.3231,
+      "Gas": 0.0551,
+      "Hydro": 0.1485,
       "Nuclear": 0,
-      "Other Fossil": 0.195,
-      "Other Renewables": 0.0266,
-      "Solar": 0.1392,
-      "Wind": 0.1041
+      "Other Fossil": 0.1952,
+      "Other Renewables": 0.0265,
+      "Solar": 0.142,
+      "Wind": 0.1042
     }
   },
   "South America": {
@@ -528,15 +528,15 @@
       "Wind": 0.063
     },
     "2026": {
-      "Bioenergy": 0.0235,
-      "Coal": 0.0138,
-      "Gas": 0.1744,
-      "Hydro": 0.5666,
-      "Nuclear": 0.0099,
-      "Other Fossil": 0.0896,
+      "Bioenergy": 0.0237,
+      "Coal": 0.0139,
+      "Gas": 0.174,
+      "Hydro": 0.5649,
+      "Nuclear": 0.0101,
+      "Other Fossil": 0.0895,
       "Other Renewables": 0.0001,
-      "Solar": 0.062,
-      "Wind": 0.0602
+      "Solar": 0.0625,
+      "Wind": 0.0613
     }
   }
 }
