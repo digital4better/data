@@ -76,6 +76,16 @@ Each dataset guide documents its files, columns, units, sources and limitations.
 
 Use [llms.txt](./llms.txt) as the short package index and [llms-full.txt](./llms-full.txt) as the offline reference. The website provides its own [index](https://digital4better.github.io/data/llms.txt) and [full reference](https://digital4better.github.io/data/llms-full.txt).
 
+### Agent skill
+
+The package ships an optional agent skill, [`skills/digital4better-data`](./skills/digital4better-data/SKILL.md). It holds no data facts: it tells a coding agent working in a project that depends on this package when to read the installed `llms.txt` and `llms-full.txt`. Nothing is installed unless the consuming project opts in, with one of these tools:
+
+- **pnpm** (12.11 or later): run `pnpm approve` after installing the package. pnpm links the skill into the project's agent folders (`.claude/skills`, `.cursor/skills`…) on each install. See [pnpm agent skills](https://pnpm.io/agent-skills).
+- **[skills CLI](https://github.com/vercel-labs/skills)** (npm, yarn or pnpm): run `npx skills sync -y`, or add it as a `prepare` script. It links the skill into `.agents/skills/` and the selected agents, and records it in `skills-lock.json`; commit that file and run `npx skills install` on another machine after installing dependencies.
+- **[skills-npm](https://github.com/antfu/skills-npm)**: run `npx skills-npm setup`, which adds a `prepare` script. It records the skill in `skills-npm-lock.json`.
+
+The linked skill follows the installed package version, so it always points to the documentation of that version.
+
 ## Contributing and License
 
 Corrections and documented sources are welcome: see [CONTRIBUTING.md](https://github.com/digital4better/data/blob/main/CONTRIBUTING.md).
