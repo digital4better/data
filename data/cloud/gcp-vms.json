@@ -14,7 +14,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 0.6316839,
+    "host": "gcp-a2-highgpu-node-96-680-e7d03c14d8",
+    "host_instances": 8
   },
   {
     "id": "a2-highgpu-2g",
@@ -31,7 +34,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 1.2633678,
+    "host": "gcp-a2-highgpu-node-96-680-e7d03c14d8",
+    "host_instances": 4
   },
   {
     "id": "a2-highgpu-4g",
@@ -48,7 +54,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 2.5267356,
+    "host": "gcp-a2-highgpu-node-96-680-e7d03c14d8",
+    "host_instances": 2
   },
   {
     "id": "a2-highgpu-8g",
@@ -65,7 +74,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 5.0534712,
+    "host": "gcp-a2-highgpu-node-96-680-e7d03c14d8",
+    "host_instances": 1
   },
   {
     "id": "a2-megagpu-16g",
@@ -82,7 +94,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 5.9965632,
+    "host": "gcp-a2-megagpu-node-96-1360-01e7c129ed",
+    "host_instances": 1
   },
   {
     "id": "a2-ultragpu-1g",
@@ -99,7 +114,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 0.6217608,
+    "host": "gcp-a2-ultragpu-node-96-1360-lssd-1-4a30f1413c",
+    "host_instances": 8
   },
   {
     "id": "a2-ultragpu-2g",
@@ -116,7 +134,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 1.2435216,
+    "host": "gcp-a2-ultragpu-node-96-1360-lssd-1-4a30f1413c",
+    "host_instances": 4
   },
   {
     "id": "a2-ultragpu-4g",
@@ -133,7 +154,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 2.4870432,
+    "host": "gcp-a2-ultragpu-node-96-1360-lssd-1-4a30f1413c",
+    "host_instances": 2
   },
   {
     "id": "a2-ultragpu-8g",
@@ -150,7 +174,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 4.9740864,
+    "host": "gcp-a2-ultragpu-node-96-1360-lssd-1-4a30f1413c",
+    "host_instances": 1
   },
   {
     "id": "a3-edgegpu-8g",
@@ -167,7 +194,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.6841792,
+    "host": "gcp-a3-edgegpu-8g-be0b5c38d5",
+    "host_instances": 1
   },
   {
     "id": "a3-highgpu-1g",
@@ -184,7 +214,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 0.7105224,
+    "host": "gcp-a3-highgpu-node-208-1872-lssd-1-fc006ad368",
+    "host_instances": 8
   },
   {
     "id": "a3-highgpu-2g",
@@ -201,7 +234,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 1.4210448,
+    "host": "gcp-a3-highgpu-node-208-1872-lssd-1-fc006ad368",
+    "host_instances": 4
   },
   {
     "id": "a3-highgpu-4g",
@@ -218,7 +254,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 2.8420896,
+    "host": "gcp-a3-highgpu-node-208-1872-lssd-1-fc006ad368",
+    "host_instances": 2
   },
   {
     "id": "a3-highgpu-8g",
@@ -235,7 +274,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.6841792,
+    "host": "gcp-a3-highgpu-node-208-1872-lssd-1-fc006ad368",
+    "host_instances": 1
   },
   {
     "id": "a3-megagpu-8g",
@@ -252,7 +294,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.6841792,
+    "host": "gcp-a3-megagpu-node-208-1872-lssd-1-fc006ad368",
+    "host_instances": 1
   },
   {
     "id": "a3-ultragpu-8g",
@@ -269,7 +314,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 7.8588384,
+    "host": "gcp-a3-ultragpu-8g-c8055ee08e",
+    "host_instances": 1
   },
   {
     "id": "a4-highgpu-8g",
@@ -286,7 +334,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 9.7006416,
+    "host": "gcp-a4-highgpu-8g-2f58c7d0af",
+    "host_instances": 1
   },
   {
     "id": "a4x-highgpu-4g",
@@ -303,7 +354,10 @@
       "nvidia-grace"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 3.8136356,
+    "host": "gcp-a4x-highgpu-4g-a05be3baee",
+    "host_instances": 1
   },
   {
     "id": "a4x-maxgpu-4g-metal",
@@ -320,7 +374,10 @@
       "nvidia-grace"
     ],
     "virtual": false,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 4.5181808,
+    "host": "gcp-a4x-maxgpu-4g-metal-b18bca8c40",
+    "host_instances": 1
   },
   {
     "id": "c2-standard-16",
@@ -336,7 +393,10 @@
       "intel-xeon-6253cl"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.5035552,
+    "host": "gcp-c2-node-60-240-d279dee10c",
+    "host_instances": 3
   },
   {
     "id": "c2-standard-30",
@@ -352,7 +412,10 @@
       "intel-xeon-6253cl"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.7553328,
+    "host": "gcp-c2-node-60-240-d279dee10c",
+    "host_instances": 2
   },
   {
     "id": "c2-standard-4",
@@ -368,7 +431,10 @@
       "intel-xeon-6253cl"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.10071104,
+    "host": "gcp-c2-node-60-240-d279dee10c",
+    "host_instances": 15
   },
   {
     "id": "c2-standard-60",
@@ -384,7 +450,10 @@
       "intel-xeon-6253cl"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 1.5106656,
+    "host": "gcp-c2-node-60-240-d279dee10c",
+    "host_instances": 1
   },
   {
     "id": "c2-standard-8",
@@ -400,7 +469,10 @@
       "intel-xeon-6253cl"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.2158093714,
+    "host": "gcp-c2-node-60-240-d279dee10c",
+    "host_instances": 7
   },
   {
     "id": "c2d-highcpu-112",
@@ -416,7 +488,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highcpu-16",
@@ -432,7 +507,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highcpu-2",
@@ -448,7 +526,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highcpu-32",
@@ -464,7 +545,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highcpu-4",
@@ -480,7 +564,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highcpu-56",
@@ -496,7 +583,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highcpu-8",
@@ -512,7 +602,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highmem-112",
@@ -528,7 +621,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highmem-16",
@@ -544,7 +640,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highmem-2",
@@ -560,7 +659,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highmem-32",
@@ -576,7 +678,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highmem-4",
@@ -592,7 +697,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highmem-56",
@@ -608,7 +716,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.0432
+    "embodied": 2.0432,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-highmem-8",
@@ -624,7 +735,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-standard-112",
@@ -640,7 +754,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-standard-16",
@@ -656,7 +773,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-standard-2",
@@ -672,7 +792,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-standard-32",
@@ -688,7 +811,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-standard-4",
@@ -704,7 +830,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-standard-56",
@@ -720,7 +849,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c2d-standard-8",
@@ -736,7 +868,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 2.320472,
+    "host": "gcp-c2d-highmem-112-016bedd1b8",
+    "host_instances": 1
   },
   {
     "id": "c3-highcpu-176",
@@ -752,7 +887,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 3.0305648,
+    "host": "gcp-c3-node-176-1408-b244532465",
+    "host_instances": 1
   },
   {
     "id": "c3-highcpu-192-metal",
@@ -768,7 +906,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": false,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 1.7879024,
+    "host": "gcp-c3-highcpu-192-metal-1c5fd8614f",
+    "host_instances": 1
   },
   {
     "id": "c3-highcpu-22",
@@ -784,7 +925,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.3788206,
+    "host": "gcp-c3-node-176-1408-b244532465",
+    "host_instances": 8
   },
   {
     "id": "c3-highcpu-4",
@@ -800,7 +944,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.0688764727,
+    "host": "gcp-c3-node-176-1408-b244532465",
+    "host_instances": 44
   },
   {
     "id": "c3-highcpu-44",
@@ -816,7 +963,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 0.7576412,
+    "host": "gcp-c3-node-176-1408-b244532465",
+    "host_instances": 4
   },
   {
     "id": "c3-highcpu-8",
@@ -832,7 +982,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.1377529455,
+    "host": "gcp-c3-node-176-1408-b244532465",
+    "host_instances": 22
   },
   {
     "id": "c3-highcpu-88",
@@ -848,7 +1001,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 1.5152824,
+    "host": "gcp-c3-node-176-1408-b244532465",
+    "host_instances": 2
   },
   {
     "id": "c3-highmem-176",
@@ -864,7 +1020,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 3.0305648,
+    "host": "gcp-c3-node-176-1408-b244532465",
+    "host_instances": 1
   },
   {
     "id": "c3-highmem-192-metal",
@@ -880,7 +1039,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": false,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 3.208088,
+    "host": "gcp-c3-highmem-192-metal-230bb5d3d5",
+    "host_instances": 1
   },
   {
     "id": "c3-highmem-22",
@@ -896,7 +1058,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 0.7829992,
+    "host": "gcp-c3-node-176-352-8808f18e76",
+    "host_instances": 2
   },
   {
     "id": "c3-highmem-4",
@@ -912,7 +1077,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.1423634909,
+    "host": "gcp-c3-node-176-352-8808f18e76",
+    "host_instances": 11
   },
   {
     "id": "c3-highmem-44",
@@ -928,7 +1096,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 1.5659984,
+    "host": "gcp-c3-node-176-352-8808f18e76",
+    "host_instances": 1
   },
   {
     "id": "c3-highmem-8",
@@ -944,7 +1115,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.31319968,
+    "host": "gcp-c3-node-176-352-8808f18e76",
+    "host_instances": 5
   },
   {
     "id": "c3-highmem-88",
@@ -960,7 +1134,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 2.0541872,
+    "host": "gcp-c3-node-176-704-lssd-with-32-local-ssd-64045a3810",
+    "host_instances": 1
   },
   {
     "id": "c3-standard-176",
@@ -976,7 +1153,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 3.0305648,
+    "host": "gcp-c3-node-176-1408-b244532465",
+    "host_instances": 1
   },
   {
     "id": "c3-standard-176-lssd",
@@ -992,7 +1172,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 3.1305648,
+    "host": "gcp-c3-node-176-1408-15201785f7",
+    "host_instances": 1
   },
   {
     "id": "c3-standard-192-metal",
@@ -1008,7 +1191,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": false,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 2.1429488,
+    "host": "gcp-c3-standard-192-metal-2e8abb1212",
+    "host_instances": 1
   },
   {
     "id": "c3-standard-22",
@@ -1024,7 +1210,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 0.3914996,
+    "host": "gcp-c3-node-176-352-8808f18e76",
+    "host_instances": 4
   },
   {
     "id": "c3-standard-22-lssd",
@@ -1040,7 +1229,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 0.4164996,
+    "host": "gcp-c3-node-176-352-389e8fa260",
+    "host_instances": 4
   },
   {
     "id": "c3-standard-4",
@@ -1056,7 +1248,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.0711817455,
+    "host": "gcp-c3-node-176-352-8808f18e76",
+    "host_instances": 22
   },
   {
     "id": "c3-standard-4-lssd",
@@ -1072,7 +1267,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.0757272,
+    "host": "gcp-c3-node-176-352-389e8fa260",
+    "host_instances": 22
   },
   {
     "id": "c3-standard-44",
@@ -1088,7 +1286,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.7829992,
+    "host": "gcp-c3-node-176-352-8808f18e76",
+    "host_instances": 2
   },
   {
     "id": "c3-standard-44-lssd",
@@ -1104,7 +1305,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.8329992,
+    "host": "gcp-c3-node-176-352-389e8fa260",
+    "host_instances": 2
   },
   {
     "id": "c3-standard-8",
@@ -1120,7 +1324,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.1423634909,
+    "host": "gcp-c3-node-176-352-8808f18e76",
+    "host_instances": 11
   },
   {
     "id": "c3-standard-8-lssd",
@@ -1136,7 +1343,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.1514544,
+    "host": "gcp-c3-node-176-352-389e8fa260",
+    "host_instances": 11
   },
   {
     "id": "c3-standard-88",
@@ -1152,7 +1362,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 1.5659984,
+    "host": "gcp-c3-node-176-352-8808f18e76",
+    "host_instances": 1
   },
   {
     "id": "c3-standard-88-lssd",
@@ -1168,7 +1381,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 1.6659984,
+    "host": "gcp-c3-node-176-352-389e8fa260",
+    "host_instances": 1
   },
   {
     "id": "c3d-highcpu-16",
@@ -1184,7 +1400,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 0.2305491636,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 22
   },
   {
     "id": "c3d-highcpu-180",
@@ -1200,7 +1419,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 2.5360408,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 2
   },
   {
     "id": "c3d-highcpu-30",
@@ -1216,7 +1438,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 0.4226734667,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 12
   },
   {
     "id": "c3d-highcpu-360",
@@ -1232,7 +1457,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 5.0720816,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 1
   },
   {
     "id": "c3d-highcpu-4",
@@ -1248,7 +1476,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 0.0563564622,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 90
   },
   {
     "id": "c3d-highcpu-60",
@@ -1264,7 +1495,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 0.8453469333,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 6
   },
   {
     "id": "c3d-highcpu-8",
@@ -1280,7 +1514,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 0.1127129244,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 45
   },
   {
     "id": "c3d-highcpu-90",
@@ -1296,7 +1533,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 1.2680204,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 4
   },
   {
     "id": "c3d-highmem-16",
@@ -1312,7 +1552,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 0.41194696,
+    "host": "gcp-c3d-node-360-708-82fd2064d8",
+    "host_instances": 5
   },
   {
     "id": "c3d-highmem-16-lssd",
@@ -1328,7 +1571,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 0.43194696,
+    "host": "gcp-c3d-node-360-708-57adb69265",
+    "host_instances": 5
   },
   {
     "id": "c3d-highmem-180",
@@ -1344,7 +1590,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 3.0749456,
+    "host": "gcp-c3d-node-360-1440-7323961519",
+    "host_instances": 1
   },
   {
     "id": "c3d-highmem-180-lssd",
@@ -1360,7 +1609,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 3.1749456,
+    "host": "gcp-c3d-node-360-1440-18e5d03674",
+    "host_instances": 1
   },
   {
     "id": "c3d-highmem-30",
@@ -1376,7 +1628,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 1.0298674,
+    "host": "gcp-c3d-node-360-708-82fd2064d8",
+    "host_instances": 2
   },
   {
     "id": "c3d-highmem-30-lssd",
@@ -1392,7 +1647,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 1.0798674,
+    "host": "gcp-c3d-node-360-708-57adb69265",
+    "host_instances": 2
   },
   {
     "id": "c3d-highmem-360",
@@ -1408,7 +1666,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 5.0720816,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 1
   },
   {
     "id": "c3d-highmem-360-lssd",
@@ -1424,7 +1685,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 5.1720816,
+    "host": "gcp-c3d-node-360-2880-9794ee4817",
+    "host_instances": 1
   },
   {
     "id": "c3d-highmem-4",
@@ -1440,7 +1704,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 0.0936243091,
+    "host": "gcp-c3d-node-360-708-82fd2064d8",
+    "host_instances": 22
   },
   {
     "id": "c3d-highmem-60",
@@ -1456,7 +1723,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 2.0597348,
+    "host": "gcp-c3d-node-360-708-82fd2064d8",
+    "host_instances": 1
   },
   {
     "id": "c3d-highmem-60-lssd",
@@ -1472,7 +1742,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 2.1597348,
+    "host": "gcp-c3d-node-360-708-57adb69265",
+    "host_instances": 1
   },
   {
     "id": "c3d-highmem-8",
@@ -1488,7 +1761,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 0.1872486182,
+    "host": "gcp-c3d-node-360-708-82fd2064d8",
+    "host_instances": 11
   },
   {
     "id": "c3d-highmem-8-lssd",
@@ -1504,7 +1780,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 0.1963395273,
+    "host": "gcp-c3d-node-360-708-57adb69265",
+    "host_instances": 11
   },
   {
     "id": "c3d-highmem-90",
@@ -1520,7 +1799,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 1.5374728,
+    "host": "gcp-c3d-node-360-1440-7323961519",
+    "host_instances": 2
   },
   {
     "id": "c3d-highmem-90-lssd",
@@ -1536,7 +1818,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 1.5874728,
+    "host": "gcp-c3d-node-360-1440-18e5d03674",
+    "host_instances": 2
   },
   {
     "id": "c3d-standard-16",
@@ -1552,7 +1837,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 0.2305491636,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 22
   },
   {
     "id": "c3d-standard-16-lssd",
@@ -1568,7 +1856,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 0.2350946182,
+    "host": "gcp-c3d-node-360-2880-9794ee4817",
+    "host_instances": 22
   },
   {
     "id": "c3d-standard-180",
@@ -1584,7 +1875,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 2.5360408,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 2
   },
   {
     "id": "c3d-standard-180-lssd",
@@ -1600,7 +1894,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 2.5860408,
+    "host": "gcp-c3d-node-360-2880-9794ee4817",
+    "host_instances": 2
   },
   {
     "id": "c3d-standard-30",
@@ -1616,7 +1913,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.4226734667,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 12
   },
   {
     "id": "c3d-standard-30-lssd",
@@ -1632,7 +1932,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.43194696,
+    "host": "gcp-c3d-node-360-708-57adb69265",
+    "host_instances": 5
   },
   {
     "id": "c3d-standard-360",
@@ -1648,7 +1951,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 5.0720816,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 1
   },
   {
     "id": "c3d-standard-360-lssd",
@@ -1664,7 +1970,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 5.1720816,
+    "host": "gcp-c3d-node-360-2880-9794ee4817",
+    "host_instances": 1
   },
   {
     "id": "c3d-standard-4",
@@ -1680,7 +1989,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 0.0563564622,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 90
   },
   {
     "id": "c3d-standard-60",
@@ -1696,7 +2008,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 1.0298674,
+    "host": "gcp-c3d-node-360-708-82fd2064d8",
+    "host_instances": 2
   },
   {
     "id": "c3d-standard-60-lssd",
@@ -1712,7 +2027,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 1.0798674,
+    "host": "gcp-c3d-node-360-708-57adb69265",
+    "host_instances": 2
   },
   {
     "id": "c3d-standard-8",
@@ -1728,7 +2046,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 0.1127129244,
+    "host": "gcp-c3d-node-360-2880-708c92eb09",
+    "host_instances": 45
   },
   {
     "id": "c3d-standard-8-lssd",
@@ -1744,7 +2065,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 0.1149351467,
+    "host": "gcp-c3d-node-360-2880-9794ee4817",
+    "host_instances": 45
   },
   {
     "id": "c3d-standard-90",
@@ -1760,7 +2084,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 2.0597348,
+    "host": "gcp-c3d-node-360-708-82fd2064d8",
+    "host_instances": 1
   },
   {
     "id": "c3d-standard-90-lssd",
@@ -1776,7 +2103,10 @@
       "amd-epyc-9b14"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 2.1597348,
+    "host": "gcp-c3d-node-360-708-57adb69265",
+    "host_instances": 1
   },
   {
     "id": "c4-highcpu-16",
@@ -1792,7 +2122,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.2318539111,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 18
   },
   {
     "id": "c4-highcpu-192",
@@ -1808,7 +2141,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 4.1733704,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 1
   },
   {
     "id": "c4-highcpu-2",
@@ -1824,7 +2160,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.0289817389,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 144
   },
   {
     "id": "c4-highcpu-32",
@@ -1840,7 +2179,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.4637078222,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 9
   },
   {
     "id": "c4-highcpu-4",
@@ -1856,7 +2198,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.0579634778,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 72
   },
   {
     "id": "c4-highcpu-48",
@@ -1872,7 +2217,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 0.6955617333,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 6
   },
   {
     "id": "c4-highcpu-8",
@@ -1888,7 +2236,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.1159269556,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 36
   },
   {
     "id": "c4-highcpu-96",
@@ -1904,7 +2255,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 1.3911234667,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 3
   },
   {
     "id": "c4-highmem-16",
@@ -1920,7 +2274,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.469166,
+    "host": "gcp-c4-node-288-576-9ae67597bc",
+    "host_instances": 4
   },
   {
     "id": "c4-highmem-192",
@@ -1936,7 +2293,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 4.1733704,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 1
   },
   {
     "id": "c4-highmem-2",
@@ -1952,7 +2312,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.0493858947,
+    "host": "gcp-c4-node-288-576-9ae67597bc",
+    "host_instances": 38
   },
   {
     "id": "c4-highmem-32",
@@ -1968,7 +2331,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 0.938332,
+    "host": "gcp-c4-node-288-576-9ae67597bc",
+    "host_instances": 2
   },
   {
     "id": "c4-highmem-4",
@@ -1984,7 +2350,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.1042591111,
+    "host": "gcp-c4-node-288-576-9ae67597bc",
+    "host_instances": 18
   },
   {
     "id": "c4-highmem-48",
@@ -2000,7 +2369,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 1.876664,
+    "host": "gcp-c4-node-288-576-9ae67597bc",
+    "host_instances": 1
   },
   {
     "id": "c4-highmem-8",
@@ -2016,7 +2388,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.2085182222,
+    "host": "gcp-c4-node-288-576-9ae67597bc",
+    "host_instances": 9
   },
   {
     "id": "c4-highmem-96",
@@ -2032,7 +2407,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 2.5756616,
+    "host": "gcp-c4-node-288-1080-lssd-with-48-local-ssd-db83fec68b",
+    "host_instances": 1
   },
   {
     "id": "c4-standard-16",
@@ -2048,7 +2426,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.2318539111,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 18
   },
   {
     "id": "c4-standard-192",
@@ -2064,7 +2445,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 4.1733704,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 1
   },
   {
     "id": "c4-standard-2",
@@ -2080,7 +2464,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.0289817389,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 144
   },
   {
     "id": "c4-standard-32",
@@ -2096,7 +2483,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.469166,
+    "host": "gcp-c4-node-288-576-9ae67597bc",
+    "host_instances": 4
   },
   {
     "id": "c4-standard-4",
@@ -2112,7 +2502,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.0579634778,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 72
   },
   {
     "id": "c4-standard-48",
@@ -2128,7 +2521,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.6955617333,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 6
   },
   {
     "id": "c4-standard-8",
@@ -2144,7 +2540,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.1159269556,
+    "host": "gcp-c4-node-288-2232-lssd-with-48-local-ssd-d9a08988e8",
+    "host_instances": 36
   },
   {
     "id": "c4-standard-96",
@@ -2160,7 +2559,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 1.876664,
+    "host": "gcp-c4-node-288-576-9ae67597bc",
+    "host_instances": 1
   },
   {
     "id": "c4a-highcpu-1",
@@ -2176,7 +2578,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.5771
+    "embodied": 1.5771,
+    "embodied_allocated": 0.0246758889,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 72
   },
   {
     "id": "c4a-highcpu-16",
@@ -2192,7 +2597,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.444166,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 4
   },
   {
     "id": "c4a-highcpu-2",
@@ -2208,7 +2616,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.0493517778,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 36
   },
   {
     "id": "c4a-highcpu-32",
@@ -2224,7 +2635,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.888332,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 2
   },
   {
     "id": "c4a-highcpu-4",
@@ -2240,7 +2654,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.0987035556,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 18
   },
   {
     "id": "c4a-highcpu-48",
@@ -2256,7 +2673,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 1.776664,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 1
   },
   {
     "id": "c4a-highcpu-64",
@@ -2272,7 +2692,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 1.776664,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 1
   },
   {
     "id": "c4a-highcpu-72",
@@ -2288,7 +2711,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 1.776664,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 1
   },
   {
     "id": "c4a-highcpu-8",
@@ -2304,7 +2730,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.1974071111,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 9
   },
   {
     "id": "c4a-highmem-1",
@@ -2320,7 +2749,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 0.0654179556,
+    "host": "gcp-c4a-node-72-144-171acb1ad9",
+    "host_instances": 18
   },
   {
     "id": "c4a-highmem-16",
@@ -2336,7 +2768,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 1.1775232,
+    "host": "gcp-c4a-node-72-144-171acb1ad9",
+    "host_instances": 1
   },
   {
     "id": "c4a-highmem-2",
@@ -2352,7 +2787,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.1308359111,
+    "host": "gcp-c4a-node-72-144-171acb1ad9",
+    "host_instances": 9
   },
   {
     "id": "c4a-highmem-32",
@@ -2368,7 +2806,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 1.3772368,
+    "host": "gcp-c4a-node-72-288-9e1384ac64",
+    "host_instances": 1
   },
   {
     "id": "c4a-highmem-4",
@@ -2384,7 +2825,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.2943808,
+    "host": "gcp-c4a-node-72-144-171acb1ad9",
+    "host_instances": 4
   },
   {
     "id": "c4a-highmem-48",
@@ -2400,7 +2844,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 1.776664,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 1
   },
   {
     "id": "c4a-highmem-64",
@@ -2416,7 +2863,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 1.776664,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 1
   },
   {
     "id": "c4a-highmem-72",
@@ -2432,7 +2882,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 1.776664,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 1
   },
   {
     "id": "c4a-highmem-8",
@@ -2448,7 +2901,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.5887616,
+    "host": "gcp-c4a-node-72-144-171acb1ad9",
+    "host_instances": 2
   },
   {
     "id": "c4a-standard-1",
@@ -2464,7 +2920,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 0.0327089778,
+    "host": "gcp-c4a-node-72-144-171acb1ad9",
+    "host_instances": 36
   },
   {
     "id": "c4a-standard-16",
@@ -2480,7 +2939,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.5887616,
+    "host": "gcp-c4a-node-72-144-171acb1ad9",
+    "host_instances": 2
   },
   {
     "id": "c4a-standard-2",
@@ -2496,7 +2958,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.0654179556,
+    "host": "gcp-c4a-node-72-144-171acb1ad9",
+    "host_instances": 18
   },
   {
     "id": "c4a-standard-32",
@@ -2512,7 +2977,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 1.1775232,
+    "host": "gcp-c4a-node-72-144-171acb1ad9",
+    "host_instances": 1
   },
   {
     "id": "c4a-standard-4",
@@ -2528,7 +2996,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.1308359111,
+    "host": "gcp-c4a-node-72-144-171acb1ad9",
+    "host_instances": 9
   },
   {
     "id": "c4a-standard-48",
@@ -2544,7 +3015,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 1.776664,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 1
   },
   {
     "id": "c4a-standard-64",
@@ -2560,7 +3034,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 1.776664,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 1
   },
   {
     "id": "c4a-standard-72",
@@ -2576,7 +3053,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 1.776664,
+    "host": "gcp-c4a-node-72-576-581d7dacd6",
+    "host_instances": 1
   },
   {
     "id": "c4a-standard-8",
@@ -2592,7 +3072,10 @@
       "google-axion"
     ],
     "virtual": true,
-    "embodied": 1.5107
+    "embodied": 1.5107,
+    "embodied_allocated": 0.2943808,
+    "host": "gcp-c4a-node-72-144-171acb1ad9",
+    "host_instances": 4
   },
   {
     "id": "c4d-highcpu-16",
@@ -2608,7 +3091,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.2196581333,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 24
   },
   {
     "id": "c4d-highcpu-192",
@@ -2624,7 +3110,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 2.6358976,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 2
   },
   {
     "id": "c4d-highcpu-2",
@@ -2640,7 +3129,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.0274572667,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 192
   },
   {
     "id": "c4d-highcpu-32",
@@ -2656,7 +3148,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.4393162667,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 12
   },
   {
     "id": "c4d-highcpu-384",
@@ -2672,7 +3167,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 5.2717952,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 1
   },
   {
     "id": "c4d-highcpu-384-metal",
@@ -2688,7 +3186,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": false,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 3.1415168,
+    "host": "gcp-c4d-node-384-1488-9d1df81338",
+    "host_instances": 1
   },
   {
     "id": "c4d-highcpu-4",
@@ -2704,7 +3205,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.0549145333,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 96
   },
   {
     "id": "c4d-highcpu-48",
@@ -2720,7 +3224,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.6589744,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 8
   },
   {
     "id": "c4d-highcpu-64",
@@ -2736,7 +3243,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.8786325333,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 6
   },
   {
     "id": "c4d-highcpu-8",
@@ -2752,7 +3262,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.1098290667,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 48
   },
   {
     "id": "c4d-highcpu-96",
@@ -2768,7 +3281,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 1.3179488,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 4
   },
   {
     "id": "c4d-highmem-16",
@@ -2784,7 +3300,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.41527552,
+    "host": "gcp-c4d-node-384-720-535e54d6f7",
+    "host_instances": 5
   },
   {
     "id": "c4d-highmem-16-lssd",
@@ -2800,7 +3319,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.43527552,
+    "host": "gcp-c4d-node-384-720-da0ec52644",
+    "host_instances": 5
   },
   {
     "id": "c4d-highmem-192",
@@ -2816,7 +3338,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 2.6358976,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 2
   },
   {
     "id": "c4d-highmem-192-lssd",
@@ -2832,7 +3357,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 2.6858976,
+    "host": "gcp-c4d-node-384-3024-73ce669667",
+    "host_instances": 2
   },
   {
     "id": "c4d-highmem-2",
@@ -2848,7 +3376,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.0432578667,
+    "host": "gcp-c4d-node-384-720-535e54d6f7",
+    "host_instances": 48
   },
   {
     "id": "c4d-highmem-32",
@@ -2864,7 +3395,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 1.0381888,
+    "host": "gcp-c4d-node-384-720-535e54d6f7",
+    "host_instances": 2
   },
   {
     "id": "c4d-highmem-32-lssd",
@@ -2880,7 +3414,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 1.0881888,
+    "host": "gcp-c4d-node-384-720-da0ec52644",
+    "host_instances": 2
   },
   {
     "id": "c4d-highmem-384",
@@ -2896,7 +3433,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.2717952,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 1
   },
   {
     "id": "c4d-highmem-384-lssd",
@@ -2912,7 +3452,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.3717952,
+    "host": "gcp-c4d-node-384-3024-73ce669667",
+    "host_instances": 1
   },
   {
     "id": "c4d-highmem-384-metal",
@@ -2928,7 +3471,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": false,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.3383664,
+    "host": "gcp-c4d-highmem-384-metal-6457f7487e",
+    "host_instances": 1
   },
   {
     "id": "c4d-highmem-4",
@@ -2944,7 +3490,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.090277287,
+    "host": "gcp-c4d-node-384-720-535e54d6f7",
+    "host_instances": 23
   },
   {
     "id": "c4d-highmem-48",
@@ -2960,7 +3509,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 2.0763776,
+    "host": "gcp-c4d-node-384-720-535e54d6f7",
+    "host_instances": 1
   },
   {
     "id": "c4d-highmem-48-lssd",
@@ -2976,7 +3528,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 2.1763776,
+    "host": "gcp-c4d-node-384-720-da0ec52644",
+    "host_instances": 1
   },
   {
     "id": "c4d-highmem-64",
@@ -2992,7 +3547,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 2.0763776,
+    "host": "gcp-c4d-node-384-720-535e54d6f7",
+    "host_instances": 1
   },
   {
     "id": "c4d-highmem-64-lssd",
@@ -3008,7 +3566,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 2.1763776,
+    "host": "gcp-c4d-node-384-720-da0ec52644",
+    "host_instances": 1
   },
   {
     "id": "c4d-highmem-8",
@@ -3024,7 +3585,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.1887616,
+    "host": "gcp-c4d-node-384-720-535e54d6f7",
+    "host_instances": 11
   },
   {
     "id": "c4d-highmem-8-lssd",
@@ -3040,7 +3604,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.1978525091,
+    "host": "gcp-c4d-node-384-720-da0ec52644",
+    "host_instances": 11
   },
   {
     "id": "c4d-highmem-96",
@@ -3056,7 +3623,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 3.1415168,
+    "host": "gcp-c4d-node-384-1488-9d1df81338",
+    "host_instances": 1
   },
   {
     "id": "c4d-highmem-96-lssd",
@@ -3072,7 +3642,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 3.2415168,
+    "host": "gcp-c4d-node-384-1488-fb6959b927",
+    "host_instances": 1
   },
   {
     "id": "c4d-standard-16",
@@ -3088,7 +3661,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.2196581333,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 24
   },
   {
     "id": "c4d-standard-16-lssd",
@@ -3104,7 +3680,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.2238248,
+    "host": "gcp-c4d-node-384-3024-73ce669667",
+    "host_instances": 24
   },
   {
     "id": "c4d-standard-192",
@@ -3120,7 +3699,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 2.6358976,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 2
   },
   {
     "id": "c4d-standard-192-lssd",
@@ -3136,7 +3718,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 2.6858976,
+    "host": "gcp-c4d-node-384-3024-73ce669667",
+    "host_instances": 2
   },
   {
     "id": "c4d-standard-2",
@@ -3152,7 +3737,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.0274572667,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 192
   },
   {
     "id": "c4d-standard-32",
@@ -3168,7 +3756,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.4393162667,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 12
   },
   {
     "id": "c4d-standard-32-lssd",
@@ -3184,7 +3775,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.4476496,
+    "host": "gcp-c4d-node-384-3024-73ce669667",
+    "host_instances": 12
   },
   {
     "id": "c4d-standard-384",
@@ -3200,7 +3794,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.2717952,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 1
   },
   {
     "id": "c4d-standard-384-lssd",
@@ -3216,7 +3813,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.3717952,
+    "host": "gcp-c4d-node-384-3024-73ce669667",
+    "host_instances": 1
   },
   {
     "id": "c4d-standard-384-metal",
@@ -3232,7 +3832,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": false,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.2717952,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 1
   },
   {
     "id": "c4d-standard-4",
@@ -3248,7 +3851,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.0549145333,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 96
   },
   {
     "id": "c4d-standard-48",
@@ -3264,7 +3870,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.6921258667,
+    "host": "gcp-c4d-node-384-720-535e54d6f7",
+    "host_instances": 3
   },
   {
     "id": "c4d-standard-48-lssd",
@@ -3280,7 +3889,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.7254592,
+    "host": "gcp-c4d-node-384-720-da0ec52644",
+    "host_instances": 3
   },
   {
     "id": "c4d-standard-64",
@@ -3296,7 +3908,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 1.0381888,
+    "host": "gcp-c4d-node-384-720-535e54d6f7",
+    "host_instances": 2
   },
   {
     "id": "c4d-standard-64-lssd",
@@ -3312,7 +3927,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 1.0881888,
+    "host": "gcp-c4d-node-384-720-da0ec52644",
+    "host_instances": 2
   },
   {
     "id": "c4d-standard-8",
@@ -3328,7 +3946,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.1098290667,
+    "host": "gcp-c4d-node-384-3024-36aacd5c4a",
+    "host_instances": 48
   },
   {
     "id": "c4d-standard-8-lssd",
@@ -3344,7 +3965,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.1119124,
+    "host": "gcp-c4d-node-384-3024-73ce669667",
+    "host_instances": 48
   },
   {
     "id": "c4d-standard-96",
@@ -3360,7 +3984,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 2.0763776,
+    "host": "gcp-c4d-node-384-720-535e54d6f7",
+    "host_instances": 1
   },
   {
     "id": "c4d-standard-96-lssd",
@@ -3376,7 +4003,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 2.1763776,
+    "host": "gcp-c4d-node-384-720-da0ec52644",
+    "host_instances": 1
   },
   {
     "id": "e2-highcpu-16",
@@ -3395,7 +4025,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.5776664,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 2
   },
   {
     "id": "e2-highcpu-2",
@@ -3414,7 +4047,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.0722083,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 16
   },
   {
     "id": "e2-highcpu-32",
@@ -3433,7 +4069,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 1.1553328,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 1
   },
   {
     "id": "e2-highcpu-4",
@@ -3452,7 +4091,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.1444166,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 8
   },
   {
     "id": "e2-highcpu-8",
@@ -3471,7 +4113,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.0972
+    "embodied": 1.0972,
+    "embodied_allocated": 0.2888332,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 4
   },
   {
     "id": "e2-highmem-16",
@@ -3490,7 +4135,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 1.1553328,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 1
   },
   {
     "id": "e2-highmem-2",
@@ -3509,7 +4157,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.1444166,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 8
   },
   {
     "id": "e2-highmem-4",
@@ -3528,7 +4179,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.2888332,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 4
   },
   {
     "id": "e2-highmem-8",
@@ -3547,7 +4201,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.5776664,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 2
   },
   {
     "id": "e2-medium",
@@ -3566,7 +4223,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.0722083,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 16
   },
   {
     "id": "e2-micro",
@@ -3585,7 +4245,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.0722083,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 16
   },
   {
     "id": "e2-small",
@@ -3604,7 +4267,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.0722083,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 16
   },
   {
     "id": "e2-standard-16",
@@ -3623,7 +4289,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.5776664,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 2
   },
   {
     "id": "e2-standard-2",
@@ -3642,7 +4311,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.0722083,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 16
   },
   {
     "id": "e2-standard-32",
@@ -3661,7 +4333,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 1.1553328,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 1
   },
   {
     "id": "e2-standard-4",
@@ -3680,7 +4355,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.1444166,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 8
   },
   {
     "id": "e2-standard-8",
@@ -3699,7 +4377,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.2888332,
+    "host": "gcp-e2-standard-32-b4566cef1f",
+    "host_instances": 4
   },
   {
     "id": "f1-micro",
@@ -3719,7 +4400,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.5771
+    "embodied": 1.5771,
+    "embodied_allocated": 0.0202420333,
+    "host": "gcp-n1-node-96-624-c06e6be08e",
+    "host_instances": 96
   },
   {
     "id": "g1-small",
@@ -3739,7 +4423,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.5771
+    "embodied": 1.5771,
+    "embodied_allocated": 0.0202420333,
+    "host": "gcp-n1-node-96-624-c06e6be08e",
+    "host_instances": 96
   },
   {
     "id": "g2-standard-12",
@@ -3756,7 +4443,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 0.3748926,
+    "host": "gcp-g2-node-96-384-83188cf0dd",
+    "host_instances": 8
   },
   {
     "id": "g2-standard-16",
@@ -3773,7 +4463,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.4998568,
+    "host": "gcp-g2-node-96-384-83188cf0dd",
+    "host_instances": 6
   },
   {
     "id": "g2-standard-24",
@@ -3790,7 +4483,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 0.7497852,
+    "host": "gcp-g2-node-96-384-83188cf0dd",
+    "host_instances": 4
   },
   {
     "id": "g2-standard-32",
@@ -3807,7 +4503,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.9997136,
+    "host": "gcp-g2-node-96-384-83188cf0dd",
+    "host_instances": 3
   },
   {
     "id": "g2-standard-4",
@@ -3824,7 +4523,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.3748926,
+    "host": "gcp-g2-node-96-384-83188cf0dd",
+    "host_instances": 8
   },
   {
     "id": "g2-standard-48",
@@ -3841,7 +4543,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 1.4995704,
+    "host": "gcp-g2-node-96-384-83188cf0dd",
+    "host_instances": 2
   },
   {
     "id": "g2-standard-8",
@@ -3858,7 +4563,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.3748926,
+    "host": "gcp-g2-node-96-384-83188cf0dd",
+    "host_instances": 8
   },
   {
     "id": "g2-standard-96",
@@ -3875,7 +4583,10 @@
       "intel-xeon-8273cl"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 2.9991408,
+    "host": "gcp-g2-node-96-384-83188cf0dd",
+    "host_instances": 1
   },
   {
     "id": "g4-standard-192",
@@ -3892,7 +4603,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 2.6312808,
+    "host": "gcp-g4-node-384-1440-960981a686",
+    "host_instances": 2
   },
   {
     "id": "g4-standard-384",
@@ -3909,7 +4623,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.2625616,
+    "host": "gcp-g4-node-384-1440-960981a686",
+    "host_instances": 1
   },
   {
     "id": "g4-standard-48",
@@ -3926,7 +4643,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.6578202,
+    "host": "gcp-g4-node-384-1440-960981a686",
+    "host_instances": 8
   },
   {
     "id": "g4-standard-96",
@@ -3943,7 +4663,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 1.3156404,
+    "host": "gcp-g4-node-384-1440-960981a686",
+    "host_instances": 4
   },
   {
     "id": "h3-standard-88",
@@ -3959,7 +4682,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 1.5659984,
+    "host": "gcp-h3-node-88-352-8b372d95a1",
+    "host_instances": 1
   },
   {
     "id": "h4d-highmem-192",
@@ -3975,7 +4701,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.2717952,
+    "host": "gcp-h4d-node-192-3024-lssd-be9335f778",
+    "host_instances": 1
   },
   {
     "id": "h4d-highmem-192-lssd",
@@ -3991,7 +4720,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.3717952,
+    "host": "gcp-h4d-node-192-3024-lssd-26d55925c3",
+    "host_instances": 1
   },
   {
     "id": "h4d-standard-192",
@@ -4007,7 +4739,10 @@
       "amd-epyc-9b45"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 5.2717952,
+    "host": "gcp-h4d-node-192-3024-lssd-be9335f778",
+    "host_instances": 1
   },
   {
     "id": "m1-megamem-96",
@@ -4023,7 +4758,10 @@
       "intel-xeon-8173m"
     ],
     "virtual": true,
-    "embodied": 1.2
+    "embodied": 1.2,
+    "embodied_allocated": 6.7090532,
+    "host": "gcp-m1-node-160-3844-20a4b1be25",
+    "host_instances": 1
   },
   {
     "id": "m1-ultramem-160",
@@ -4039,7 +4777,10 @@
       "intel-xeon-e78880v4"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 6.6090532,
+    "host": "gcp-m1-node-160-3844-07042dd43d",
+    "host_instances": 1
   },
   {
     "id": "m1-ultramem-40",
@@ -4055,7 +4796,10 @@
       "intel-xeon-e78880v4"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 3.0652373,
+    "host": "gcp-m1-node-96-1433-d793c7e8d4",
+    "host_instances": 1
   },
   {
     "id": "m1-ultramem-80",
@@ -4071,7 +4815,10 @@
       "intel-xeon-e78880v4"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 3.3045266,
+    "host": "gcp-m1-node-160-3844-07042dd43d",
+    "host_instances": 2
   },
   {
     "id": "m2-hypermem-416",
@@ -4087,7 +4834,10 @@
       "intel-xeon-8280l"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 18.009944,
+    "host": "gcp-m2-node-416-11776-e7d52df4d1",
+    "host_instances": 1
   },
   {
     "id": "m2-megamem-416",
@@ -4103,7 +4853,10 @@
       "intel-xeon-8280l"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 18.009944,
+    "host": "gcp-m2-node-416-11776-e7d52df4d1",
+    "host_instances": 1
   },
   {
     "id": "m2-ultramem-208",
@@ -4119,7 +4872,10 @@
       "intel-xeon-8280l"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 13.9269104,
+    "host": "gcp-m2-node-416-8832-da4a96da62",
+    "host_instances": 1
   },
   {
     "id": "m2-ultramem-416",
@@ -4135,7 +4891,10 @@
       "intel-xeon-8280l"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 18.009944,
+    "host": "gcp-m2-node-416-11776-e7d52df4d1",
+    "host_instances": 1
   },
   {
     "id": "m3-megamem-128",
@@ -4151,7 +4910,10 @@
       "intel-xeon-8373c"
     ],
     "virtual": true,
-    "embodied": 1.2
+    "embodied": 1.2,
+    "embodied_allocated": 6.5922672,
+    "host": "gcp-m3-node-128-3904-18f7651ed9",
+    "host_instances": 1
   },
   {
     "id": "m3-megamem-64",
@@ -4167,7 +4929,10 @@
       "intel-xeon-8373c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 3.2961336,
+    "host": "gcp-m3-node-128-3904-18f7651ed9",
+    "host_instances": 2
   },
   {
     "id": "m3-ultramem-128",
@@ -4183,7 +4948,10 @@
       "intel-xeon-8373c"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 6.5922672,
+    "host": "gcp-m3-node-128-3904-18f7651ed9",
+    "host_instances": 1
   },
   {
     "id": "m3-ultramem-32",
@@ -4199,7 +4967,10 @@
       "intel-xeon-8373c"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 1.9425192,
+    "host": "gcp-m3-node-128-1952-3110c02c1e",
+    "host_instances": 2
   },
   {
     "id": "m3-ultramem-64",
@@ -4215,7 +4986,10 @@
       "intel-xeon-8373c"
     ],
     "virtual": true,
-    "embodied": 1.1
+    "embodied": 1.1,
+    "embodied_allocated": 3.8850384,
+    "host": "gcp-m3-node-128-1952-3110c02c1e",
+    "host_instances": 1
   },
   {
     "id": "n1-highcpu-16",
@@ -4235,7 +5009,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.2976
+    "embodied": 1.2976,
+    "embodied_allocated": 0.3405392,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 6
   },
   {
     "id": "n1-highcpu-2",
@@ -4255,7 +5032,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.2976
+    "embodied": 1.2976,
+    "embodied_allocated": 0.0425674,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 48
   },
   {
     "id": "n1-highcpu-32",
@@ -4275,7 +5055,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.2976
+    "embodied": 1.2976,
+    "embodied_allocated": 0.6810784,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 3
   },
   {
     "id": "n1-highcpu-4",
@@ -4295,7 +5078,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.2976
+    "embodied": 1.2976,
+    "embodied_allocated": 0.0851348,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 24
   },
   {
     "id": "n1-highcpu-64",
@@ -4315,7 +5101,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.2976
+    "embodied": 1.2976,
+    "embodied_allocated": 2.0432352,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 1
   },
   {
     "id": "n1-highcpu-8",
@@ -4335,7 +5124,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.2976
+    "embodied": 1.2976,
+    "embodied_allocated": 0.1702696,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 12
   },
   {
     "id": "n1-highcpu-96",
@@ -4355,7 +5147,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.2976
+    "embodied": 1.2976,
+    "embodied_allocated": 2.0432352,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 1
   },
   {
     "id": "n1-highmem-16",
@@ -4375,7 +5170,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 2.0432
+    "embodied": 2.0432,
+    "embodied_allocated": 0.3405392,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 6
   },
   {
     "id": "n1-highmem-2",
@@ -4395,7 +5193,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 2.0432
+    "embodied": 2.0432,
+    "embodied_allocated": 0.0425674,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 48
   },
   {
     "id": "n1-highmem-32",
@@ -4415,7 +5216,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 2.0432
+    "embodied": 2.0432,
+    "embodied_allocated": 0.6810784,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 3
   },
   {
     "id": "n1-highmem-4",
@@ -4435,7 +5239,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 2.0432
+    "embodied": 2.0432,
+    "embodied_allocated": 0.0851348,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 24
   },
   {
     "id": "n1-highmem-64",
@@ -4455,7 +5262,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 2.0432
+    "embodied": 2.0432,
+    "embodied_allocated": 2.0432352,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 1
   },
   {
     "id": "n1-highmem-8",
@@ -4475,7 +5285,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 2.0432
+    "embodied": 2.0432,
+    "embodied_allocated": 0.1702696,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 12
   },
   {
     "id": "n1-highmem-96",
@@ -4495,7 +5308,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 2.0432
+    "embodied": 2.0432,
+    "embodied_allocated": 2.0432352,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 1
   },
   {
     "id": "n1-standard-1",
@@ -4515,7 +5331,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.0212837,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 96
   },
   {
     "id": "n1-standard-16",
@@ -4535,7 +5354,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.3405392,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 6
   },
   {
     "id": "n1-standard-2",
@@ -4555,7 +5377,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.0425674,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 48
   },
   {
     "id": "n1-standard-32",
@@ -4575,7 +5400,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.6810784,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 3
   },
   {
     "id": "n1-standard-4",
@@ -4595,7 +5423,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.0851348,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 24
   },
   {
     "id": "n1-standard-64",
@@ -4615,7 +5446,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 2.0432352,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 1
   },
   {
     "id": "n1-standard-8",
@@ -4635,7 +5469,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 0.1702696,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 12
   },
   {
     "id": "n1-standard-96",
@@ -4655,7 +5492,10 @@
       "intel-xeon-e52689"
     ],
     "virtual": true,
-    "embodied": 1.6771
+    "embodied": 1.6771,
+    "embodied_allocated": 2.0432352,
+    "host": "gcp-n1-node-96-624-9d109e8ba7",
+    "host_instances": 1
   },
   {
     "id": "n2-highcpu-16",
@@ -4672,7 +5512,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 0.41308512,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 5
   },
   {
     "id": "n2-highcpu-2",
@@ -4689,7 +5532,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 0.05163564,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 40
   },
   {
     "id": "n2-highcpu-32",
@@ -4706,7 +5552,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 1.0327128,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 2
   },
   {
     "id": "n2-highcpu-4",
@@ -4723,7 +5572,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 0.10327128,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 20
   },
   {
     "id": "n2-highcpu-48",
@@ -4740,7 +5592,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 2.0654256,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 1
   },
   {
     "id": "n2-highcpu-64",
@@ -4757,7 +5612,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 2.0654256,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 1
   },
   {
     "id": "n2-highcpu-8",
@@ -4774,7 +5632,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 0.20654256,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 10
   },
   {
     "id": "n2-highcpu-80",
@@ -4791,7 +5652,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 2.3760912,
+    "host": "gcp-n2-node-128-864-b2d8b921c6",
+    "host_instances": 1
   },
   {
     "id": "n2-highcpu-96",
@@ -4808,7 +5672,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 2.3760912,
+    "host": "gcp-n2-node-128-864-b2d8b921c6",
+    "host_instances": 1
   },
   {
     "id": "n2-highmem-128",
@@ -4825,7 +5692,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 2.3760912,
+    "host": "gcp-n2-node-128-864-b2d8b921c6",
+    "host_instances": 1
   },
   {
     "id": "n2-highmem-16",
@@ -4842,7 +5712,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 0.41308512,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 5
   },
   {
     "id": "n2-highmem-2",
@@ -4859,7 +5732,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 0.05163564,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 40
   },
   {
     "id": "n2-highmem-32",
@@ -4876,7 +5752,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 1.0327128,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 2
   },
   {
     "id": "n2-highmem-4",
@@ -4893,7 +5772,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 0.10327128,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 20
   },
   {
     "id": "n2-highmem-48",
@@ -4910,7 +5792,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 2.0654256,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 1
   },
   {
     "id": "n2-highmem-64",
@@ -4927,7 +5812,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 2.3760912,
+    "host": "gcp-n2-node-128-864-b2d8b921c6",
+    "host_instances": 1
   },
   {
     "id": "n2-highmem-8",
@@ -4944,7 +5832,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 0.20654256,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 10
   },
   {
     "id": "n2-highmem-80",
@@ -4961,7 +5852,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 2.3760912,
+    "host": "gcp-n2-node-128-864-b2d8b921c6",
+    "host_instances": 1
   },
   {
     "id": "n2-highmem-96",
@@ -4978,7 +5872,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 2.3760912,
+    "host": "gcp-n2-node-128-864-b2d8b921c6",
+    "host_instances": 1
   },
   {
     "id": "n2-standard-128",
@@ -4995,7 +5892,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 2.3760912,
+    "host": "gcp-n2-node-128-864-b2d8b921c6",
+    "host_instances": 1
   },
   {
     "id": "n2-standard-16",
@@ -5012,7 +5912,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.41308512,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 5
   },
   {
     "id": "n2-standard-2",
@@ -5029,7 +5932,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.05163564,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 40
   },
   {
     "id": "n2-standard-32",
@@ -5046,7 +5952,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 1.0327128,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 2
   },
   {
     "id": "n2-standard-4",
@@ -5063,7 +5972,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.10327128,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 20
   },
   {
     "id": "n2-standard-48",
@@ -5080,7 +5992,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 2.0654256,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 1
   },
   {
     "id": "n2-standard-64",
@@ -5097,7 +6012,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 2.0654256,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 1
   },
   {
     "id": "n2-standard-8",
@@ -5114,7 +6032,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.20654256,
+    "host": "gcp-n2-node-80-640-f710056027",
+    "host_instances": 10
   },
   {
     "id": "n2-standard-80",
@@ -5131,7 +6052,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 2.3760912,
+    "host": "gcp-n2-node-128-864-b2d8b921c6",
+    "host_instances": 1
   },
   {
     "id": "n2-standard-96",
@@ -5148,7 +6072,10 @@
       "intel-xeon-6268cl"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 2.3760912,
+    "host": "gcp-n2-node-128-864-b2d8b921c6",
+    "host_instances": 1
   },
   {
     "id": "n2d-highcpu-128",
@@ -5165,7 +6092,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 3.6631344,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 1
   },
   {
     "id": "n2d-highcpu-16",
@@ -5182,7 +6112,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 0.2616524571,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 14
   },
   {
     "id": "n2d-highcpu-2",
@@ -5199,7 +6132,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 0.0327065571,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 112
   },
   {
     "id": "n2d-highcpu-224",
@@ -5216,7 +6152,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 3.6631344,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 1
   },
   {
     "id": "n2d-highcpu-32",
@@ -5233,7 +6172,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 0.5233049143,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 7
   },
   {
     "id": "n2d-highcpu-4",
@@ -5250,7 +6192,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 0.0654131143,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 56
   },
   {
     "id": "n2d-highcpu-48",
@@ -5267,7 +6212,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 0.9157836,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 4
   },
   {
     "id": "n2d-highcpu-64",
@@ -5284,7 +6232,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 1.2210448,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 3
   },
   {
     "id": "n2d-highcpu-8",
@@ -5301,7 +6252,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 0.1308262286,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 28
   },
   {
     "id": "n2d-highcpu-80",
@@ -5318,7 +6272,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 1.8315672,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 2
   },
   {
     "id": "n2d-highcpu-96",
@@ -5335,7 +6292,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 1.3885
+    "embodied": 1.3885,
+    "embodied_allocated": 1.8315672,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 2
   },
   {
     "id": "n2d-highmem-16",
@@ -5352,7 +6312,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 0.3457817143,
+    "host": "gcp-n2d-node-224-896-346bc63ba7",
+    "host_instances": 7
   },
   {
     "id": "n2d-highmem-2",
@@ -5369,7 +6332,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 0.0432227143,
+    "host": "gcp-n2d-node-224-896-346bc63ba7",
+    "host_instances": 56
   },
   {
     "id": "n2d-highmem-32",
@@ -5386,7 +6352,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 0.806824,
+    "host": "gcp-n2d-node-224-896-346bc63ba7",
+    "host_instances": 3
   },
   {
     "id": "n2d-highmem-4",
@@ -5403,7 +6372,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 0.0864454286,
+    "host": "gcp-n2d-node-224-896-346bc63ba7",
+    "host_instances": 28
   },
   {
     "id": "n2d-highmem-48",
@@ -5420,7 +6392,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 1.210236,
+    "host": "gcp-n2d-node-224-896-346bc63ba7",
+    "host_instances": 2
   },
   {
     "id": "n2d-highmem-64",
@@ -5437,7 +6412,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 2.420472,
+    "host": "gcp-n2d-node-224-896-346bc63ba7",
+    "host_instances": 1
   },
   {
     "id": "n2d-highmem-8",
@@ -5454,7 +6432,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 0.1728908571,
+    "host": "gcp-n2d-node-224-896-346bc63ba7",
+    "host_instances": 14
   },
   {
     "id": "n2d-highmem-80",
@@ -5471,7 +6452,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 2.420472,
+    "host": "gcp-n2d-node-224-896-346bc63ba7",
+    "host_instances": 1
   },
   {
     "id": "n2d-highmem-96",
@@ -5488,7 +6472,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.1429
+    "embodied": 2.1429,
+    "embodied_allocated": 2.420472,
+    "host": "gcp-n2d-node-224-896-346bc63ba7",
+    "host_instances": 1
   },
   {
     "id": "n2d-standard-128",
@@ -5505,7 +6492,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 3.6631344,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 1
   },
   {
     "id": "n2d-standard-16",
@@ -5522,7 +6512,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 0.2616524571,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 14
   },
   {
     "id": "n2d-standard-2",
@@ -5539,7 +6532,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 0.0327065571,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 112
   },
   {
     "id": "n2d-standard-224",
@@ -5556,7 +6552,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 3.6631344,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 1
   },
   {
     "id": "n2d-standard-32",
@@ -5573,7 +6572,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 0.5233049143,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 7
   },
   {
     "id": "n2d-standard-4",
@@ -5590,7 +6592,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 0.0654131143,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 56
   },
   {
     "id": "n2d-standard-48",
@@ -5607,7 +6612,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 0.9157836,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 4
   },
   {
     "id": "n2d-standard-64",
@@ -5624,7 +6632,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 1.2210448,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 3
   },
   {
     "id": "n2d-standard-8",
@@ -5641,7 +6652,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 0.1308262286,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 28
   },
   {
     "id": "n2d-standard-80",
@@ -5658,7 +6672,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 1.8315672,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 2
   },
   {
     "id": "n2d-standard-96",
@@ -5675,7 +6692,10 @@
       "amd-epyc-7b12"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 1.8315672,
+    "host": "gcp-n2d-node-224-1792-c05b821ac4",
+    "host_instances": 2
   },
   {
     "id": "n4-highcpu-16",
@@ -5691,7 +6711,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 0.2129026,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 14
   },
   {
     "id": "n4-highcpu-2",
@@ -5707,7 +6730,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.2303
+    "embodied": 1.2303,
+    "embodied_allocated": 0.026612825,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 112
   },
   {
     "id": "n4-highcpu-32",
@@ -5723,7 +6749,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 0.4258052,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 7
   },
   {
     "id": "n4-highcpu-4",
@@ -5739,7 +6768,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 0.05322565,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 56
   },
   {
     "id": "n4-highcpu-48",
@@ -5755,7 +6787,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 0.7451591,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 4
   },
   {
     "id": "n4-highcpu-64",
@@ -5771,7 +6806,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 0.9935454667,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 3
   },
   {
     "id": "n4-highcpu-8",
@@ -5787,7 +6825,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 0.1064513,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 28
   },
   {
     "id": "n4-highcpu-80",
@@ -5803,7 +6844,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.311
+    "embodied": 1.311,
+    "embodied_allocated": 1.4903182,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 2
   },
   {
     "id": "n4-highmem-16",
@@ -5819,7 +6863,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 0.29806364,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 10
   },
   {
     "id": "n4-highmem-2",
@@ -5835,7 +6882,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 0.0350663106,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 85
   },
   {
     "id": "n4-highmem-32",
@@ -5851,7 +6901,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 0.59612728,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 5
   },
   {
     "id": "n4-highmem-4",
@@ -5867,7 +6920,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 0.0709675333,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 42
   },
   {
     "id": "n4-highmem-48",
@@ -5883,7 +6939,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 0.9935454667,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 3
   },
   {
     "id": "n4-highmem-64",
@@ -5899,7 +6958,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 1.4903182,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 2
   },
   {
     "id": "n4-highmem-8",
@@ -5915,7 +6977,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 0.1419350667,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 21
   },
   {
     "id": "n4-highmem-80",
@@ -5931,7 +6996,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 2.3761
+    "embodied": 2.3761,
+    "embodied_allocated": 1.4903182,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 2
   },
   {
     "id": "n4-standard-16",
@@ -5947,7 +7015,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.2129026,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 14
   },
   {
     "id": "n4-standard-2",
@@ -5963,7 +7034,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.026612825,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 112
   },
   {
     "id": "n4-standard-32",
@@ -5979,7 +7053,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.4258052,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 7
   },
   {
     "id": "n4-standard-4",
@@ -5995,7 +7072,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.05322565,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 56
   },
   {
     "id": "n4-standard-48",
@@ -6011,7 +7091,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.7451591,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 4
   },
   {
     "id": "n4-standard-64",
@@ -6027,7 +7110,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.9935454667,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 3
   },
   {
     "id": "n4-standard-8",
@@ -6043,7 +7129,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 0.1064513,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 28
   },
   {
     "id": "n4-standard-80",
@@ -6059,7 +7148,10 @@
       "intel-xeon-8581c"
     ],
     "virtual": true,
-    "embodied": 1.8879
+    "embodied": 1.8879,
+    "embodied_allocated": 1.4903182,
+    "host": "gcp-n4-node-224-1372-5030e65bc5",
+    "host_instances": 2
   },
   {
     "id": "t2a-standard-1",
@@ -6075,7 +7167,10 @@
       "ampere-altra-q6430"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 0.0259186333,
+    "host": "gcp-t2a-standard-48-3ed0ff9977",
+    "host_instances": 48
   },
   {
     "id": "t2a-standard-16",
@@ -6091,7 +7186,10 @@
       "ampere-altra-q6430"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 0.4146981333,
+    "host": "gcp-t2a-standard-48-3ed0ff9977",
+    "host_instances": 3
   },
   {
     "id": "t2a-standard-2",
@@ -6107,7 +7205,10 @@
       "ampere-altra-q6430"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 0.0518372667,
+    "host": "gcp-t2a-standard-48-3ed0ff9977",
+    "host_instances": 24
   },
   {
     "id": "t2a-standard-32",
@@ -6123,7 +7224,10 @@
       "ampere-altra-q6430"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 1.2440944,
+    "host": "gcp-t2a-standard-48-3ed0ff9977",
+    "host_instances": 1
   },
   {
     "id": "t2a-standard-4",
@@ -6139,7 +7243,10 @@
       "ampere-altra-q6430"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 0.1036745333,
+    "host": "gcp-t2a-standard-48-3ed0ff9977",
+    "host_instances": 12
   },
   {
     "id": "t2a-standard-48",
@@ -6155,7 +7262,10 @@
       "ampere-altra-q6430"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 1.2440944,
+    "host": "gcp-t2a-standard-48-3ed0ff9977",
+    "host_instances": 1
   },
   {
     "id": "t2a-standard-8",
@@ -6171,7 +7281,10 @@
       "ampere-altra-q6430"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 0.2073490667,
+    "host": "gcp-t2a-standard-48-3ed0ff9977",
+    "host_instances": 6
   },
   {
     "id": "t2d-standard-1",
@@ -6187,7 +7300,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 0.0218444267,
+    "host": "gcp-t2d-standard-60-4ab45f470a",
+    "host_instances": 60
   },
   {
     "id": "t2d-standard-16",
@@ -6203,7 +7319,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 0.4368885333,
+    "host": "gcp-t2d-standard-60-4ab45f470a",
+    "host_instances": 3
   },
   {
     "id": "t2d-standard-2",
@@ -6219,7 +7338,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 0.0436888533,
+    "host": "gcp-t2d-standard-60-4ab45f470a",
+    "host_instances": 30
   },
   {
     "id": "t2d-standard-32",
@@ -6235,7 +7357,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 1.3106656,
+    "host": "gcp-t2d-standard-60-4ab45f470a",
+    "host_instances": 1
   },
   {
     "id": "t2d-standard-4",
@@ -6251,7 +7376,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 0.0873777067,
+    "host": "gcp-t2d-standard-60-4ab45f470a",
+    "host_instances": 15
   },
   {
     "id": "t2d-standard-48",
@@ -6267,7 +7395,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 1.3106656,
+    "host": "gcp-t2d-standard-60-4ab45f470a",
+    "host_instances": 1
   },
   {
     "id": "t2d-standard-60",
@@ -6283,7 +7414,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 1.3106656,
+    "host": "gcp-t2d-standard-60-4ab45f470a",
+    "host_instances": 1
   },
   {
     "id": "t2d-standard-8",
@@ -6299,7 +7433,10 @@
       "amd-epyc-7b13"
     ],
     "virtual": true,
-    "embodied": 1.3107
+    "embodied": 1.3107,
+    "embodied_allocated": 0.1872379429,
+    "host": "gcp-t2d-standard-60-4ab45f470a",
+    "host_instances": 7
   },
   {
     "id": "x4-1440-24t-metal",
@@ -6312,10 +7449,13 @@
     "ssd": 0,
     "hdd": 0,
     "cpu": [
-      "intel-xeon-8477c"
+      "intel-xeon-8490h"
     ],
     "virtual": false,
-    "embodied": 35.762264
+    "embodied": 35.762264,
+    "embodied_allocated": 36.162264,
+    "host": "gcp-x4-1440-24t-metal-459f095207",
+    "host_instances": 1
   },
   {
     "id": "x4-1920-32t-metal",
@@ -6328,10 +7468,13 @@
     "ssd": 0,
     "hdd": 0,
     "cpu": [
-      "intel-xeon-8477c"
+      "intel-xeon-8490h"
     ],
     "virtual": false,
-    "embodied": 35.762264
+    "embodied": 35.762264,
+    "embodied_allocated": 47.9237488,
+    "host": "gcp-x4-1920-32t-metal-60b55707fa",
+    "host_instances": 1
   },
   {
     "id": "x4-480-6t-metal",
@@ -6344,10 +7487,13 @@
     "ssd": 0,
     "hdd": 0,
     "cpu": [
-      "intel-xeon-8477c"
+      "intel-xeon-8490h"
     ],
     "virtual": false,
-    "embodied": 35.762264
+    "embodied": 35.762264,
+    "embodied_allocated": 9.7989232,
+    "host": "gcp-x4-480-6t-metal-d47c7a2914",
+    "host_instances": 1
   },
   {
     "id": "x4-480-8t-metal",
@@ -6360,10 +7506,13 @@
     "ssd": 0,
     "hdd": 0,
     "cpu": [
-      "intel-xeon-8477c"
+      "intel-xeon-8490h"
     ],
     "virtual": false,
-    "embodied": 35.762264
+    "embodied": 35.762264,
+    "embodied_allocated": 12.6392944,
+    "host": "gcp-x4-480-8t-metal-5c1dcd05a6",
+    "host_instances": 1
   },
   {
     "id": "x4-960-12t-metal",
@@ -6376,10 +7525,13 @@
     "ssd": 0,
     "hdd": 0,
     "cpu": [
-      "intel-xeon-8477c"
+      "intel-xeon-8490h"
     ],
     "virtual": false,
-    "embodied": 35.762264
+    "embodied": 35.762264,
+    "embodied_allocated": 18.7200368,
+    "host": "gcp-x4-960-12t-metal-65c133f442",
+    "host_instances": 1
   },
   {
     "id": "x4-960-16t-metal",
@@ -6392,10 +7544,13 @@
     "ssd": 0,
     "hdd": 0,
     "cpu": [
-      "intel-xeon-8477c"
+      "intel-xeon-8490h"
     ],
     "virtual": false,
-    "embodied": 35.762264
+    "embodied": 35.762264,
+    "embodied_allocated": 24.4007792,
+    "host": "gcp-x4-960-16t-metal-d9c613b68d",
+    "host_instances": 1
   },
   {
     "id": "z3-highmem-176",
@@ -6411,7 +7566,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 3.308088,
+    "host": "gcp-z3-highmem-192-highlssd-metal-f567e0b9d5",
+    "host_instances": 1
   },
   {
     "id": "z3-highmem-192-highlssd-metal",
@@ -6427,7 +7585,10 @@
       "intel-xeon-8481c"
     ],
     "virtual": false,
-    "embodied": 2.3205
+    "embodied": 2.3205,
+    "embodied_allocated": 3.308088,
+    "host": "gcp-z3-highmem-192-highlssd-metal-f567e0b9d5",
+    "host_instances": 1
   },
   {
     "id": "z3-highmem-88",
@@ -6443,6 +7604,3904 @@
       "intel-xeon-8481c"
     ],
     "virtual": true,
-    "embodied": 5.464
+    "embodied": 5.464,
+    "embodied_allocated": 1.654044,
+    "host": "gcp-z3-highmem-192-highlssd-metal-f567e0b9d5",
+    "host_instances": 2
+  },
+  {
+    "id": "c4a-highmem-96-metal",
+    "family": "c4a",
+    "name": "c4a-highmem-96-metal",
+    "category": "general",
+    "vcpus": 96,
+    "memory": 768,
+    "accelerators": 0,
+    "virtual": false,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 2.0429488,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 2.0429488,
+    "host": "gcp-c4a-highmem-96-metal-50be34dcc2",
+    "host_instances": 1
+  },
+  {
+    "id": "c4a-standard-4-lssd",
+    "family": "c4a",
+    "name": "c4a-standard-4-lssd",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 16,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 375,
+    "hdd": 0,
+    "embodied": 0.2197248,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 0.2197248,
+    "host": "gcp-c4a-node-72-144-2c611a4805",
+    "host_instances": 9
+  },
+  {
+    "id": "c4a-standard-8-lssd",
+    "family": "c4a",
+    "name": "c4a-standard-8-lssd",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 32,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 750,
+    "hdd": 0,
+    "embodied": 0.4943808,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 0.4943808,
+    "host": "gcp-c4a-node-72-144-2c611a4805",
+    "host_instances": 4
+  },
+  {
+    "id": "c4a-standard-16-lssd",
+    "family": "c4a",
+    "name": "c4a-standard-16-lssd",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 64,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 1500,
+    "hdd": 0,
+    "embodied": 0.9887616,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 0.9887616,
+    "host": "gcp-c4a-node-72-144-2c611a4805",
+    "host_instances": 2
+  },
+  {
+    "id": "c4a-standard-32-lssd",
+    "family": "c4a",
+    "name": "c4a-standard-32-lssd",
+    "category": "general",
+    "vcpus": 32,
+    "memory": 128,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 2250,
+    "hdd": 0,
+    "embodied": 1.9775232,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 1.9775232,
+    "host": "gcp-c4a-node-72-144-2c611a4805",
+    "host_instances": 1
+  },
+  {
+    "id": "c4a-standard-48-lssd",
+    "family": "c4a",
+    "name": "c4a-standard-48-lssd",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 192,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 3750,
+    "hdd": 0,
+    "embodied": 2.8429488,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 2.8429488,
+    "host": "gcp-c4a-standard-4-lssd-9156b0e826",
+    "host_instances": 1
+  },
+  {
+    "id": "c4a-standard-64-lssd",
+    "family": "c4a",
+    "name": "c4a-standard-64-lssd",
+    "category": "general",
+    "vcpus": 64,
+    "memory": 256,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 5250,
+    "hdd": 0,
+    "embodied": 2.8429488,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 2.8429488,
+    "host": "gcp-c4a-standard-4-lssd-9156b0e826",
+    "host_instances": 1
+  },
+  {
+    "id": "c4a-standard-72-lssd",
+    "family": "c4a",
+    "name": "c4a-standard-72-lssd",
+    "category": "general",
+    "vcpus": 72,
+    "memory": 288,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 6000,
+    "hdd": 0,
+    "embodied": 2.8429488,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 2.8429488,
+    "host": "gcp-c4a-standard-4-lssd-9156b0e826",
+    "host_instances": 1
+  },
+  {
+    "id": "c4a-highmem-4-lssd",
+    "family": "c4a",
+    "name": "c4a-highmem-4-lssd",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 32,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 375,
+    "hdd": 0,
+    "embodied": 0.4943808,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 0.4943808,
+    "host": "gcp-c4a-node-72-144-2c611a4805",
+    "host_instances": 4
+  },
+  {
+    "id": "c4a-highmem-8-lssd",
+    "family": "c4a",
+    "name": "c4a-highmem-8-lssd",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 64,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 750,
+    "hdd": 0,
+    "embodied": 0.9887616,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 0.9887616,
+    "host": "gcp-c4a-node-72-144-2c611a4805",
+    "host_instances": 2
+  },
+  {
+    "id": "c4a-highmem-16-lssd",
+    "family": "c4a",
+    "name": "c4a-highmem-16-lssd",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 128,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 1500,
+    "hdd": 0,
+    "embodied": 1.9775232,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 1.9775232,
+    "host": "gcp-c4a-node-72-144-2c611a4805",
+    "host_instances": 1
+  },
+  {
+    "id": "c4a-highmem-32-lssd",
+    "family": "c4a",
+    "name": "c4a-highmem-32-lssd",
+    "category": "general",
+    "vcpus": 32,
+    "memory": 256,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 2250,
+    "hdd": 0,
+    "embodied": 2.1772368,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 2.1772368,
+    "host": "gcp-c4a-node-72-288-c11dd6c229",
+    "host_instances": 1
+  },
+  {
+    "id": "c4a-highmem-48-lssd",
+    "family": "c4a",
+    "name": "c4a-highmem-48-lssd",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 384,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 3750,
+    "hdd": 0,
+    "embodied": 2.8429488,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 2.8429488,
+    "host": "gcp-c4a-standard-4-lssd-9156b0e826",
+    "host_instances": 1
+  },
+  {
+    "id": "c4a-highmem-64-lssd",
+    "family": "c4a",
+    "name": "c4a-highmem-64-lssd",
+    "category": "general",
+    "vcpus": 64,
+    "memory": 512,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 5250,
+    "hdd": 0,
+    "embodied": 2.8429488,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 2.8429488,
+    "host": "gcp-c4a-standard-4-lssd-9156b0e826",
+    "host_instances": 1
+  },
+  {
+    "id": "c4a-highmem-72-lssd",
+    "family": "c4a",
+    "name": "c4a-highmem-72-lssd",
+    "category": "general",
+    "vcpus": 72,
+    "memory": 576,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 6000,
+    "hdd": 0,
+    "embodied": 2.8429488,
+    "cpu": [
+      "google-axion"
+    ],
+    "embodied_allocated": 2.8429488,
+    "host": "gcp-c4a-standard-4-lssd-9156b0e826",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-standard-24",
+    "family": "c4",
+    "name": "c4-standard-24",
+    "category": "general",
+    "vcpus": 24,
+    "memory": 90,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-c4-standard-24-b4f301e2c9",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-standard-144",
+    "family": "c4",
+    "name": "c4-standard-144",
+    "category": "general",
+    "vcpus": 144,
+    "memory": 540,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 2.1366136,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 2.1366136,
+    "host": "gcp-c4-standard-144-62a8c8dff4",
+    "host_instances": 2
+  },
+  {
+    "id": "c4-standard-288",
+    "family": "c4",
+    "name": "c4-standard-288",
+    "category": "general",
+    "vcpus": 288,
+    "memory": 1080,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 4.2732272,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 4.2732272,
+    "host": "gcp-c4-standard-144-62a8c8dff4",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-standard-288-metal",
+    "family": "c4",
+    "name": "c4-standard-288-metal",
+    "category": "general",
+    "vcpus": 288,
+    "memory": 1080,
+    "accelerators": 0,
+    "virtual": false,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 2.5756616,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 2.5756616,
+    "host": "gcp-c4-standard-288-metal-2246c21284",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-highcpu-24",
+    "family": "c4",
+    "name": "c4-highcpu-24",
+    "category": "general",
+    "vcpus": 24,
+    "memory": 48,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-c4-standard-24-b4f301e2c9",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-highcpu-144",
+    "family": "c4",
+    "name": "c4-highcpu-144",
+    "category": "general",
+    "vcpus": 144,
+    "memory": 288,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 2.1366136,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 2.1366136,
+    "host": "gcp-c4-standard-144-62a8c8dff4",
+    "host_instances": 2
+  },
+  {
+    "id": "c4-highcpu-288",
+    "family": "c4",
+    "name": "c4-highcpu-288",
+    "category": "general",
+    "vcpus": 288,
+    "memory": 576,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 4.2732272,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 4.2732272,
+    "host": "gcp-c4-standard-144-62a8c8dff4",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-highmem-24",
+    "family": "c4",
+    "name": "c4-highmem-24",
+    "category": "general",
+    "vcpus": 24,
+    "memory": 186,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-c4-standard-24-b4f301e2c9",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-highmem-144",
+    "family": "c4",
+    "name": "c4-highmem-144",
+    "category": "general",
+    "vcpus": 144,
+    "memory": 1116,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 2.1366136,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 2.1366136,
+    "host": "gcp-c4-standard-144-62a8c8dff4",
+    "host_instances": 2
+  },
+  {
+    "id": "c4-highmem-288",
+    "family": "c4",
+    "name": "c4-highmem-288",
+    "category": "general",
+    "vcpus": 288,
+    "memory": 2232,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 4.2732272,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 4.2732272,
+    "host": "gcp-c4-standard-144-62a8c8dff4",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-highmem-288-metal",
+    "family": "c4",
+    "name": "c4-highmem-288-metal",
+    "category": "general",
+    "vcpus": 288,
+    "memory": 2232,
+    "accelerators": 0,
+    "virtual": false,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 4.1733704,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 4.1733704,
+    "host": "gcp-c4-highmem-288-metal-99de195182",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-standard-4-lssd",
+    "family": "c4",
+    "name": "c4-standard-4-lssd",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 15,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 375,
+    "hdd": 0,
+    "embodied": 0.1125437895,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 0.1125437895,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 38
+  },
+  {
+    "id": "c4-standard-8-lssd",
+    "family": "c4",
+    "name": "c4-standard-8-lssd",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 30,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 375,
+    "hdd": 0,
+    "embodied": 0.2250875789,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 0.2250875789,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 19
+  },
+  {
+    "id": "c4-standard-16-lssd",
+    "family": "c4",
+    "name": "c4-standard-16-lssd",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 60,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 750,
+    "hdd": 0,
+    "embodied": 0.4751848889,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 0.4751848889,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 9
+  },
+  {
+    "id": "c4-standard-24-lssd",
+    "family": "c4",
+    "name": "c4-standard-24-lssd",
+    "category": "general",
+    "vcpus": 24,
+    "memory": 90,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 1500,
+    "hdd": 0,
+    "embodied": 0.7127773333,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 0.7127773333,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 6
+  },
+  {
+    "id": "c4-standard-32-lssd",
+    "family": "c4",
+    "name": "c4-standard-32-lssd",
+    "category": "general",
+    "vcpus": 32,
+    "memory": 120,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 1875,
+    "hdd": 0,
+    "embodied": 1.069166,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 1.069166,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 4
+  },
+  {
+    "id": "c4-standard-48-lssd",
+    "family": "c4",
+    "name": "c4-standard-48-lssd",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 180,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 3000,
+    "hdd": 0,
+    "embodied": 1.4255546667,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 1.4255546667,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 3
+  },
+  {
+    "id": "c4-standard-96-lssd",
+    "family": "c4",
+    "name": "c4-standard-96-lssd",
+    "category": "general",
+    "vcpus": 96,
+    "memory": 360,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 6000,
+    "hdd": 0,
+    "embodied": 4.276664,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 4.276664,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-standard-144-lssd",
+    "family": "c4",
+    "name": "c4-standard-144-lssd",
+    "category": "general",
+    "vcpus": 144,
+    "memory": 540,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 9000,
+    "hdd": 0,
+    "embodied": 4.276664,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 4.276664,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-standard-192-lssd",
+    "family": "c4",
+    "name": "c4-standard-192-lssd",
+    "category": "general",
+    "vcpus": 192,
+    "memory": 720,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 12000,
+    "hdd": 0,
+    "embodied": 6.6732272,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 6.6732272,
+    "host": "gcp-c4-standard-4-lssd-91c708df78",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-standard-288-lssd",
+    "family": "c4",
+    "name": "c4-standard-288-lssd",
+    "category": "general",
+    "vcpus": 288,
+    "memory": 1080,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 18000,
+    "hdd": 0,
+    "embodied": 6.6732272,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 6.6732272,
+    "host": "gcp-c4-standard-4-lssd-91c708df78",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-standard-288-lssd-metal",
+    "family": "c4",
+    "name": "c4-standard-288-lssd-metal",
+    "category": "general",
+    "vcpus": 288,
+    "memory": 1080,
+    "accelerators": 0,
+    "virtual": false,
+    "ssd": 18000,
+    "hdd": 0,
+    "embodied": 4.9756616,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 4.9756616,
+    "host": "gcp-c4-standard-288-lssd-metal-e5ea6aac2b",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-highmem-4-lssd",
+    "family": "c4",
+    "name": "c4-highmem-4-lssd",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 31,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 375,
+    "hdd": 0,
+    "embodied": 0.2375924444,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 0.2375924444,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 18
+  },
+  {
+    "id": "c4-highmem-8-lssd",
+    "family": "c4",
+    "name": "c4-highmem-8-lssd",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 62,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 375,
+    "hdd": 0,
+    "embodied": 0.4751848889,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 0.4751848889,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 9
+  },
+  {
+    "id": "c4-highmem-16-lssd",
+    "family": "c4",
+    "name": "c4-highmem-16-lssd",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 124,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 750,
+    "hdd": 0,
+    "embodied": 1.069166,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 1.069166,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 4
+  },
+  {
+    "id": "c4-highmem-24-lssd",
+    "family": "c4",
+    "name": "c4-highmem-24-lssd",
+    "category": "general",
+    "vcpus": 24,
+    "memory": 186,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 1500,
+    "hdd": 0,
+    "embodied": 1.4255546667,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 1.4255546667,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 3
+  },
+  {
+    "id": "c4-highmem-32-lssd",
+    "family": "c4",
+    "name": "c4-highmem-32-lssd",
+    "category": "general",
+    "vcpus": 32,
+    "memory": 248,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 1875,
+    "hdd": 0,
+    "embodied": 2.138332,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 2.138332,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 2
+  },
+  {
+    "id": "c4-highmem-48-lssd",
+    "family": "c4",
+    "name": "c4-highmem-48-lssd",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 372,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 3000,
+    "hdd": 0,
+    "embodied": 4.276664,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 4.276664,
+    "host": "gcp-c4-node-288-576-051480a532",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-highmem-96-lssd",
+    "family": "c4",
+    "name": "c4-highmem-96-lssd",
+    "category": "general",
+    "vcpus": 96,
+    "memory": 744,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 6000,
+    "hdd": 0,
+    "embodied": 4.9756616,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 4.9756616,
+    "host": "gcp-c4-node-288-1080-lssd-with-48-local-ssd-b16ad25ac0",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-highmem-144-lssd",
+    "family": "c4",
+    "name": "c4-highmem-144-lssd",
+    "category": "general",
+    "vcpus": 144,
+    "memory": 1116,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 9000,
+    "hdd": 0,
+    "embodied": 3.3366136,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 3.3366136,
+    "host": "gcp-c4-standard-4-lssd-91c708df78",
+    "host_instances": 2
+  },
+  {
+    "id": "c4-highmem-192-lssd",
+    "family": "c4",
+    "name": "c4-highmem-192-lssd",
+    "category": "general",
+    "vcpus": 192,
+    "memory": 1488,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 12000,
+    "hdd": 0,
+    "embodied": 6.6732272,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 6.6732272,
+    "host": "gcp-c4-standard-4-lssd-91c708df78",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-highmem-288-lssd",
+    "family": "c4",
+    "name": "c4-highmem-288-lssd",
+    "category": "general",
+    "vcpus": 288,
+    "memory": 2232,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 18000,
+    "hdd": 0,
+    "embodied": 6.6732272,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 6.6732272,
+    "host": "gcp-c4-standard-4-lssd-91c708df78",
+    "host_instances": 1
+  },
+  {
+    "id": "c4-highmem-288-lssd-metal",
+    "family": "c4",
+    "name": "c4-highmem-288-lssd-metal",
+    "category": "general",
+    "vcpus": 288,
+    "memory": 2232,
+    "accelerators": 0,
+    "virtual": false,
+    "ssd": 18000,
+    "hdd": 0,
+    "embodied": 6.5733704,
+    "cpu": [
+      "intel-xeon-6985pc"
+    ],
+    "embodied_allocated": 6.5733704,
+    "host": "gcp-c4-highmem-288-lssd-metal-508bddb833",
+    "host_instances": 1
+  },
+  {
+    "id": "n4d-standard-2",
+    "family": "n4d",
+    "name": "n4d-standard-2",
+    "category": "general",
+    "vcpus": 2,
+    "memory": 8,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.0668351667,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.0668351667,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 48
+  },
+  {
+    "id": "n4d-standard-4",
+    "family": "n4d",
+    "name": "n4d-standard-4",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 16,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.1336703333,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.1336703333,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 24
+  },
+  {
+    "id": "n4d-standard-8",
+    "family": "n4d",
+    "name": "n4d-standard-8",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 32,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.2673406667,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.2673406667,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 12
+  },
+  {
+    "id": "n4d-standard-16",
+    "family": "n4d",
+    "name": "n4d-standard-16",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 64,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.5346813333,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.5346813333,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 6
+  },
+  {
+    "id": "n4d-standard-32",
+    "family": "n4d",
+    "name": "n4d-standard-32",
+    "category": "general",
+    "vcpus": 32,
+    "memory": 128,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.0693626667,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 1.0693626667,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 3
+  },
+  {
+    "id": "n4d-standard-48",
+    "family": "n4d",
+    "name": "n4d-standard-48",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 192,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.604044,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 1.604044,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 2
+  },
+  {
+    "id": "n4d-standard-64",
+    "family": "n4d",
+    "name": "n4d-standard-64",
+    "category": "general",
+    "vcpus": 64,
+    "memory": 256,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 1
+  },
+  {
+    "id": "n4d-standard-80",
+    "family": "n4d",
+    "name": "n4d-standard-80",
+    "category": "general",
+    "vcpus": 80,
+    "memory": 320,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 1
+  },
+  {
+    "id": "n4d-standard-96",
+    "family": "n4d",
+    "name": "n4d-standard-96",
+    "category": "general",
+    "vcpus": 96,
+    "memory": 384,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 1
+  },
+  {
+    "id": "n4d-highcpu-2",
+    "family": "n4d",
+    "name": "n4d-highcpu-2",
+    "category": "general",
+    "vcpus": 2,
+    "memory": 4,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.0668351667,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.0668351667,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 48
+  },
+  {
+    "id": "n4d-highcpu-4",
+    "family": "n4d",
+    "name": "n4d-highcpu-4",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 8,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.1336703333,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.1336703333,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 24
+  },
+  {
+    "id": "n4d-highcpu-8",
+    "family": "n4d",
+    "name": "n4d-highcpu-8",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 16,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.2673406667,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.2673406667,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 12
+  },
+  {
+    "id": "n4d-highcpu-16",
+    "family": "n4d",
+    "name": "n4d-highcpu-16",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 32,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.5346813333,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.5346813333,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 6
+  },
+  {
+    "id": "n4d-highcpu-32",
+    "family": "n4d",
+    "name": "n4d-highcpu-32",
+    "category": "general",
+    "vcpus": 32,
+    "memory": 64,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.0693626667,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 1.0693626667,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 3
+  },
+  {
+    "id": "n4d-highcpu-48",
+    "family": "n4d",
+    "name": "n4d-highcpu-48",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 96,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.604044,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 1.604044,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 2
+  },
+  {
+    "id": "n4d-highcpu-64",
+    "family": "n4d",
+    "name": "n4d-highcpu-64",
+    "category": "general",
+    "vcpus": 64,
+    "memory": 128,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 1
+  },
+  {
+    "id": "n4d-highcpu-80",
+    "family": "n4d",
+    "name": "n4d-highcpu-80",
+    "category": "general",
+    "vcpus": 80,
+    "memory": 160,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 1
+  },
+  {
+    "id": "n4d-highcpu-96",
+    "family": "n4d",
+    "name": "n4d-highcpu-96",
+    "category": "general",
+    "vcpus": 96,
+    "memory": 192,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 1
+  },
+  {
+    "id": "n4d-highmem-2",
+    "family": "n4d",
+    "name": "n4d-highmem-2",
+    "category": "general",
+    "vcpus": 2,
+    "memory": 16,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.0668351667,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.0668351667,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 48
+  },
+  {
+    "id": "n4d-highmem-4",
+    "family": "n4d",
+    "name": "n4d-highmem-4",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 32,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.1336703333,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.1336703333,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 24
+  },
+  {
+    "id": "n4d-highmem-8",
+    "family": "n4d",
+    "name": "n4d-highmem-8",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 64,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.2673406667,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.2673406667,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 12
+  },
+  {
+    "id": "n4d-highmem-16",
+    "family": "n4d",
+    "name": "n4d-highmem-16",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 128,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.5346813333,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.5346813333,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 6
+  },
+  {
+    "id": "n4d-highmem-32",
+    "family": "n4d",
+    "name": "n4d-highmem-32",
+    "category": "general",
+    "vcpus": 32,
+    "memory": 256,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.0693626667,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 1.0693626667,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 3
+  },
+  {
+    "id": "n4d-highmem-48",
+    "family": "n4d",
+    "name": "n4d-highmem-48",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 384,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.604044,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 1.604044,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 2
+  },
+  {
+    "id": "n4d-highmem-64",
+    "family": "n4d",
+    "name": "n4d-highmem-64",
+    "category": "general",
+    "vcpus": 64,
+    "memory": 512,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 1
+  },
+  {
+    "id": "n4d-highmem-80",
+    "family": "n4d",
+    "name": "n4d-highmem-80",
+    "category": "general",
+    "vcpus": 80,
+    "memory": 640,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 1
+  },
+  {
+    "id": "n4d-highmem-96",
+    "family": "n4d",
+    "name": "n4d-highmem-96",
+    "category": "general",
+    "vcpus": 96,
+    "memory": 768,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-n4d-standard-2-c618cec549",
+    "host_instances": 1
+  },
+  {
+    "id": "n4a-standard-1",
+    "family": "n4a",
+    "name": "n4a-standard-1",
+    "category": "general",
+    "vcpus": 1,
+    "memory": 4,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.026373475,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.026373475,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 64
+  },
+  {
+    "id": "n4a-standard-2",
+    "family": "n4a",
+    "name": "n4a-standard-2",
+    "category": "general",
+    "vcpus": 2,
+    "memory": 8,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.05274695,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.05274695,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 32
+  },
+  {
+    "id": "n4a-standard-4",
+    "family": "n4a",
+    "name": "n4a-standard-4",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 16,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.1054939,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.1054939,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 16
+  },
+  {
+    "id": "n4a-standard-8",
+    "family": "n4a",
+    "name": "n4a-standard-8",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 32,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.2109878,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.2109878,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 8
+  },
+  {
+    "id": "n4a-standard-16",
+    "family": "n4a",
+    "name": "n4a-standard-16",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 64,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.4219756,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.4219756,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 4
+  },
+  {
+    "id": "n4a-standard-32",
+    "family": "n4a",
+    "name": "n4a-standard-32",
+    "category": "general",
+    "vcpus": 32,
+    "memory": 128,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.8439512,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.8439512,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 2
+  },
+  {
+    "id": "n4a-standard-48",
+    "family": "n4a",
+    "name": "n4a-standard-48",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 192,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.6879024,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 1.6879024,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 1
+  },
+  {
+    "id": "n4a-standard-64",
+    "family": "n4a",
+    "name": "n4a-standard-64",
+    "category": "general",
+    "vcpus": 64,
+    "memory": 256,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.8432352,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 1.8432352,
+    "host": "gcp-n4a-node-96-624-c09b794b36",
+    "host_instances": 1
+  },
+  {
+    "id": "n4a-highcpu-1",
+    "family": "n4a",
+    "name": "n4a-highcpu-1",
+    "category": "general",
+    "vcpus": 1,
+    "memory": 2,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.026373475,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.026373475,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 64
+  },
+  {
+    "id": "n4a-highcpu-2",
+    "family": "n4a",
+    "name": "n4a-highcpu-2",
+    "category": "general",
+    "vcpus": 2,
+    "memory": 4,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.05274695,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.05274695,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 32
+  },
+  {
+    "id": "n4a-highcpu-4",
+    "family": "n4a",
+    "name": "n4a-highcpu-4",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 8,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.1054939,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.1054939,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 16
+  },
+  {
+    "id": "n4a-highcpu-8",
+    "family": "n4a",
+    "name": "n4a-highcpu-8",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 16,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.2109878,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.2109878,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 8
+  },
+  {
+    "id": "n4a-highcpu-16",
+    "family": "n4a",
+    "name": "n4a-highcpu-16",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 32,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.4219756,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.4219756,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 4
+  },
+  {
+    "id": "n4a-highcpu-32",
+    "family": "n4a",
+    "name": "n4a-highcpu-32",
+    "category": "general",
+    "vcpus": 32,
+    "memory": 64,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.8439512,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.8439512,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 2
+  },
+  {
+    "id": "n4a-highcpu-48",
+    "family": "n4a",
+    "name": "n4a-highcpu-48",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 96,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.6879024,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 1.6879024,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 1
+  },
+  {
+    "id": "n4a-highcpu-64",
+    "family": "n4a",
+    "name": "n4a-highcpu-64",
+    "category": "general",
+    "vcpus": 64,
+    "memory": 128,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.8432352,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 1.8432352,
+    "host": "gcp-n4a-node-96-624-c09b794b36",
+    "host_instances": 1
+  },
+  {
+    "id": "n4a-highmem-1",
+    "family": "n4a",
+    "name": "n4a-highmem-1",
+    "category": "general",
+    "vcpus": 1,
+    "memory": 8,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.026373475,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.026373475,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 64
+  },
+  {
+    "id": "n4a-highmem-2",
+    "family": "n4a",
+    "name": "n4a-highmem-2",
+    "category": "general",
+    "vcpus": 2,
+    "memory": 16,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.05274695,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.05274695,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 32
+  },
+  {
+    "id": "n4a-highmem-4",
+    "family": "n4a",
+    "name": "n4a-highmem-4",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 32,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.1054939,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.1054939,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 16
+  },
+  {
+    "id": "n4a-highmem-8",
+    "family": "n4a",
+    "name": "n4a-highmem-8",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 64,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.2109878,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.2109878,
+    "host": "gcp-n4a-standard-1-8ba9e1a011",
+    "host_instances": 8
+  },
+  {
+    "id": "n4a-highmem-16",
+    "family": "n4a",
+    "name": "n4a-highmem-16",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 128,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.4608088,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.4608088,
+    "host": "gcp-n4a-node-96-624-c09b794b36",
+    "host_instances": 4
+  },
+  {
+    "id": "n4a-highmem-32",
+    "family": "n4a",
+    "name": "n4a-highmem-32",
+    "category": "general",
+    "vcpus": 32,
+    "memory": 256,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.9216176,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 0.9216176,
+    "host": "gcp-n4a-node-96-624-c09b794b36",
+    "host_instances": 2
+  },
+  {
+    "id": "n4a-highmem-48",
+    "family": "n4a",
+    "name": "n4a-highmem-48",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 384,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.8432352,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 1.8432352,
+    "host": "gcp-n4a-node-96-624-c09b794b36",
+    "host_instances": 1
+  },
+  {
+    "id": "n4a-highmem-64",
+    "family": "n4a",
+    "name": "n4a-highmem-64",
+    "category": "general",
+    "vcpus": 64,
+    "memory": 512,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.8432352,
+    "cpu": [
+      "google-axion-n3"
+    ],
+    "embodied_allocated": 1.8432352,
+    "host": "gcp-n4a-node-96-624-c09b794b36",
+    "host_instances": 1
+  },
+  {
+    "id": "x5-688-12t-metal",
+    "family": "x5",
+    "name": "x5-688-12t-metal",
+    "category": "memory",
+    "vcpus": 688,
+    "memory": 12288,
+    "accelerators": 0,
+    "virtual": false,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 18.3200368,
+    "cpu": [
+      "intel-xeon-6788p"
+    ],
+    "embodied_allocated": 18.3200368,
+    "host": "gcp-x5-688-12t-metal-8c4594cf95",
+    "host_instances": 1
+  },
+  {
+    "id": "x5-688-16t-metal",
+    "family": "x5",
+    "name": "x5-688-16t-metal",
+    "category": "memory",
+    "vcpus": 688,
+    "memory": 16384,
+    "accelerators": 0,
+    "virtual": false,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 24.0007792,
+    "cpu": [
+      "intel-xeon-6788p"
+    ],
+    "embodied_allocated": 24.0007792,
+    "host": "gcp-x5-688-16t-metal-02f4dd4b5f",
+    "host_instances": 1
+  },
+  {
+    "id": "x5-1376-24t-metal",
+    "family": "x5",
+    "name": "x5-1376-24t-metal",
+    "category": "memory",
+    "vcpus": 1376,
+    "memory": 24576,
+    "accelerators": 0,
+    "virtual": false,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 35.762264,
+    "cpu": [
+      "intel-xeon-6788p"
+    ],
+    "embodied_allocated": 35.762264,
+    "host": "gcp-x5-1376-24t-metal-d5d9dac43a",
+    "host_instances": 1
+  },
+  {
+    "id": "x5-1376-32t-metal",
+    "family": "x5",
+    "name": "x5-1376-32t-metal",
+    "category": "memory",
+    "vcpus": 1376,
+    "memory": 32768,
+    "accelerators": 0,
+    "virtual": false,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 47.1237488,
+    "cpu": [
+      "intel-xeon-6788p"
+    ],
+    "embodied_allocated": 47.1237488,
+    "host": "gcp-x5-1376-32t-metal-227b8d96e7",
+    "host_instances": 1
+  },
+  {
+    "id": "x5-2064-48t-metal",
+    "family": "x5",
+    "name": "x5-2064-48t-metal",
+    "category": "memory",
+    "vcpus": 2064,
+    "memory": 49152,
+    "accelerators": 0,
+    "virtual": false,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 70.2467184,
+    "cpu": [
+      "intel-xeon-6788p"
+    ],
+    "embodied_allocated": 70.2467184,
+    "host": "gcp-x5-2064-48t-metal-4a980d4f61",
+    "host_instances": 1
+  },
+  {
+    "id": "m4n-hypermem-2",
+    "family": "m4n",
+    "name": "m4n-hypermem-2",
+    "category": "memory",
+    "vcpus": 2,
+    "memory": 31,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.0874903857,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.0874903857,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 112
+  },
+  {
+    "id": "m4n-hypermem-4",
+    "family": "m4n",
+    "name": "m4n-hypermem-4",
+    "category": "memory",
+    "vcpus": 4,
+    "memory": 62,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.1749807714,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.1749807714,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 56
+  },
+  {
+    "id": "m4n-hypermem-8",
+    "family": "m4n",
+    "name": "m4n-hypermem-8",
+    "category": "memory",
+    "vcpus": 8,
+    "memory": 124,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.3499615429,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.3499615429,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 28
+  },
+  {
+    "id": "m4n-hypermem-16",
+    "family": "m4n",
+    "name": "m4n-hypermem-16",
+    "category": "memory",
+    "vcpus": 16,
+    "memory": 248,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.6999230857,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.6999230857,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 14
+  },
+  {
+    "id": "m4n-hypermem-32",
+    "family": "m4n",
+    "name": "m4n-hypermem-32",
+    "category": "memory",
+    "vcpus": 32,
+    "memory": 496,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.3998461714,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 1.3998461714,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 7
+  },
+  {
+    "id": "m4n-hypermem-64",
+    "family": "m4n",
+    "name": "m4n-hypermem-64",
+    "category": "memory",
+    "vcpus": 64,
+    "memory": 992,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.2663077333,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 3.2663077333,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 3
+  },
+  {
+    "id": "m4n-megamem-28",
+    "family": "m4n",
+    "name": "m4n-megamem-28",
+    "category": "memory",
+    "vcpus": 28,
+    "memory": 372,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.2248654,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 1.2248654,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 8
+  },
+  {
+    "id": "m4n-megamem-56",
+    "family": "m4n",
+    "name": "m4n-megamem-56",
+    "category": "memory",
+    "vcpus": 56,
+    "memory": 744,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 2.4497308,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 2.4497308,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 4
+  },
+  {
+    "id": "m4n-megamem-112",
+    "family": "m4n",
+    "name": "m4n-megamem-112",
+    "category": "memory",
+    "vcpus": 112,
+    "memory": 1488,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 4.8994616,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 4.8994616,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 2
+  },
+  {
+    "id": "m4n-megamem-224",
+    "family": "m4n",
+    "name": "m4n-megamem-224",
+    "category": "memory",
+    "vcpus": 224,
+    "memory": 2976,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 9.7989232,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 9.7989232,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 1
+  },
+  {
+    "id": "m4n-ultramem-28",
+    "family": "m4n",
+    "name": "m4n-ultramem-28",
+    "category": "memory",
+    "vcpus": 28,
+    "memory": 744,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.2248654,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 1.2248654,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 8
+  },
+  {
+    "id": "m4n-ultramem-56",
+    "family": "m4n",
+    "name": "m4n-ultramem-56",
+    "category": "memory",
+    "vcpus": 56,
+    "memory": 1488,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 2.4497308,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 2.4497308,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 4
+  },
+  {
+    "id": "m4n-ultramem-112",
+    "family": "m4n",
+    "name": "m4n-ultramem-112",
+    "category": "memory",
+    "vcpus": 112,
+    "memory": 2976,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 4.8994616,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 4.8994616,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 2
+  },
+  {
+    "id": "m4n-ultramem-224",
+    "family": "m4n",
+    "name": "m4n-ultramem-224",
+    "category": "memory",
+    "vcpus": 224,
+    "memory": 5952,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 9.7989232,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 9.7989232,
+    "host": "gcp-m4n-hypermem-2-e2fb508c37",
+    "host_instances": 1
+  },
+  {
+    "id": "m4-hypermem-2",
+    "family": "m4",
+    "name": "m4-hypermem-2",
+    "category": "memory",
+    "vcpus": 2,
+    "memory": 31,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.4337686667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.0542210833,
+    "host": "gcp-m4-node-224-2976-a14e4e09c2",
+    "host_instances": 96,
+    "fields": {
+      "memory": "supported"
+    }
+  },
+  {
+    "id": "m4-hypermem-4",
+    "family": "m4",
+    "name": "m4-hypermem-4",
+    "category": "memory",
+    "vcpus": 4,
+    "memory": 62,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.4337686667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.1084421667,
+    "host": "gcp-m4-node-224-2976-a14e4e09c2",
+    "host_instances": 48,
+    "fields": {
+      "memory": "supported"
+    }
+  },
+  {
+    "id": "m4-hypermem-8",
+    "family": "m4",
+    "name": "m4-hypermem-8",
+    "category": "memory",
+    "vcpus": 8,
+    "memory": 124,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.4337686667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.2168843333,
+    "host": "gcp-m4-node-224-2976-a14e4e09c2",
+    "host_instances": 24,
+    "fields": {
+      "memory": "supported"
+    }
+  },
+  {
+    "id": "m4-hypermem-16",
+    "family": "m4",
+    "name": "m4-hypermem-16",
+    "category": "memory",
+    "vcpus": 16,
+    "memory": 248,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.6999230857,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.6999230857,
+    "host": "gcp-m4-hypermem-2-e2fb508c37",
+    "host_instances": 14
+  },
+  {
+    "id": "m4-hypermem-32",
+    "family": "m4",
+    "name": "m4-hypermem-32",
+    "category": "memory",
+    "vcpus": 32,
+    "memory": 496,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.3998461714,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 1.3998461714,
+    "host": "gcp-m4-hypermem-2-e2fb508c37",
+    "host_instances": 7
+  },
+  {
+    "id": "m4-hypermem-64",
+    "family": "m4",
+    "name": "m4-hypermem-64",
+    "category": "memory",
+    "vcpus": 64,
+    "memory": 992,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.2663077333,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 3.2663077333,
+    "host": "gcp-m4-hypermem-2-e2fb508c37",
+    "host_instances": 3
+  },
+  {
+    "id": "m4-megamem-28",
+    "family": "m4",
+    "name": "m4-megamem-28",
+    "category": "memory",
+    "vcpus": 28,
+    "memory": 372,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.2248654,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 1.2248654,
+    "host": "gcp-m4-hypermem-2-e2fb508c37",
+    "host_instances": 8
+  },
+  {
+    "id": "m4-megamem-56",
+    "family": "m4",
+    "name": "m4-megamem-56",
+    "category": "memory",
+    "vcpus": 56,
+    "memory": 744,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 2.4497308,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 2.4497308,
+    "host": "gcp-m4-hypermem-2-e2fb508c37",
+    "host_instances": 4
+  },
+  {
+    "id": "m4-megamem-112",
+    "family": "m4",
+    "name": "m4-megamem-112",
+    "category": "memory",
+    "vcpus": 112,
+    "memory": 1488,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 4.8994616,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 4.8994616,
+    "host": "gcp-m4-hypermem-2-e2fb508c37",
+    "host_instances": 2
+  },
+  {
+    "id": "m4-megamem-224",
+    "family": "m4",
+    "name": "m4-megamem-224",
+    "category": "memory",
+    "vcpus": 224,
+    "memory": 2976,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 9.7989232,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 9.7989232,
+    "host": "gcp-m4-hypermem-2-e2fb508c37",
+    "host_instances": 1
+  },
+  {
+    "id": "m4-ultramem-56",
+    "family": "m4",
+    "name": "m4-ultramem-56",
+    "category": "memory",
+    "vcpus": 56,
+    "memory": 1488,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 2.602612,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 2.602612,
+    "host": "gcp-m4-node-224-2976-a14e4e09c2",
+    "host_instances": 2
+  },
+  {
+    "id": "m4-ultramem-112",
+    "family": "m4",
+    "name": "m4-ultramem-112",
+    "category": "memory",
+    "vcpus": 112,
+    "memory": 2976,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 5.205224,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 5.205224,
+    "host": "gcp-m4-node-224-2976-a14e4e09c2",
+    "host_instances": 1
+  },
+  {
+    "id": "m4-ultramem-224",
+    "family": "m4",
+    "name": "m4-ultramem-224",
+    "category": "memory",
+    "vcpus": 224,
+    "memory": 5952,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 9.7989232,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 9.7989232,
+    "host": "gcp-m4-hypermem-2-e2fb508c37",
+    "host_instances": 1
+  },
+  {
+    "id": "z4m-highmem-16",
+    "family": "z4m",
+    "name": "z4m-highmem-16",
+    "category": "storage",
+    "vcpus": 16,
+    "memory": 122,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 14000,
+    "hdd": 0,
+    "embodied": 0.4673406667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.4673406667,
+    "host": "gcp-z4m-highmem-16-65d327f4d0",
+    "host_instances": 12
+  },
+  {
+    "id": "z4m-highmem-32",
+    "family": "z4m",
+    "name": "z4m-highmem-32",
+    "category": "storage",
+    "vcpus": 32,
+    "memory": 244,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 28000,
+    "hdd": 0,
+    "embodied": 0.9346813333,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.9346813333,
+    "host": "gcp-z4m-highmem-16-65d327f4d0",
+    "host_instances": 6
+  },
+  {
+    "id": "z4m-highmem-48",
+    "family": "z4m",
+    "name": "z4m-highmem-48",
+    "category": "storage",
+    "vcpus": 48,
+    "memory": 366,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 42000,
+    "hdd": 0,
+    "embodied": 1.402022,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 1.402022,
+    "host": "gcp-z4m-highmem-16-65d327f4d0",
+    "host_instances": 4
+  },
+  {
+    "id": "z4m-highmem-192",
+    "family": "z4m",
+    "name": "z4m-highmem-192",
+    "category": "storage",
+    "vcpus": 192,
+    "memory": 1488,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 168000,
+    "hdd": 0,
+    "embodied": 5.608088,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 5.608088,
+    "host": "gcp-z4m-highmem-16-65d327f4d0",
+    "host_instances": 1
+  },
+  {
+    "id": "z4m-highmem-192-metal",
+    "family": "z4m",
+    "name": "z4m-highmem-192-metal",
+    "category": "storage",
+    "vcpus": 192,
+    "memory": 1536,
+    "accelerators": 0,
+    "virtual": false,
+    "ssd": 168000,
+    "hdd": 0,
+    "embodied": 5.608088,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 5.608088,
+    "host": "gcp-z4m-highmem-16-65d327f4d0",
+    "host_instances": 1
+  },
+  {
+    "id": "z4d-highmem-16-standardlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-16-standardlssd",
+    "category": "storage",
+    "vcpus": 16,
+    "memory": 126,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 3500,
+    "hdd": 0,
+    "embodied": 0.3224319333,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.3224319333,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 24
+  },
+  {
+    "id": "z4d-highmem-32-standardlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-32-standardlssd",
+    "category": "storage",
+    "vcpus": 32,
+    "memory": 252,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 7000,
+    "hdd": 0,
+    "embodied": 0.6448638667,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.6448638667,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 12
+  },
+  {
+    "id": "z4d-highmem-48-standardlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-48-standardlssd",
+    "category": "storage",
+    "vcpus": 48,
+    "memory": 378,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 10500,
+    "hdd": 0,
+    "embodied": 0.9672958,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.9672958,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 8
+  },
+  {
+    "id": "z4d-highmem-64-standardlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-64-standardlssd",
+    "category": "storage",
+    "vcpus": 64,
+    "memory": 504,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 14000,
+    "hdd": 0,
+    "embodied": 1.2897277333,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 1.2897277333,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 6
+  },
+  {
+    "id": "z4d-highmem-96-standardlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-96-standardlssd",
+    "category": "storage",
+    "vcpus": 96,
+    "memory": 756,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 21000,
+    "hdd": 0,
+    "embodied": 1.9345916,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 1.9345916,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 4
+  },
+  {
+    "id": "z4d-highmem-192-standardlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-192-standardlssd",
+    "category": "storage",
+    "vcpus": 192,
+    "memory": 1512,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 42000,
+    "hdd": 0,
+    "embodied": 3.8691832,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 3.8691832,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 2
+  },
+  {
+    "id": "z4d-highmem-384-standardlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-384-standardlssd",
+    "category": "storage",
+    "vcpus": 384,
+    "memory": 3024,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 84000,
+    "hdd": 0,
+    "embodied": 7.7383664,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 7.7383664,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 1
+  },
+  {
+    "id": "z4d-highmem-384-standardlssd-metal",
+    "family": "z4d",
+    "name": "z4d-highmem-384-standardlssd-metal",
+    "category": "storage",
+    "vcpus": 384,
+    "memory": 3072,
+    "accelerators": 0,
+    "virtual": false,
+    "ssd": 84000,
+    "hdd": 0,
+    "embodied": 7.7383664,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 7.7383664,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 1
+  },
+  {
+    "id": "z4d-highmem-8-highlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-8-highlssd",
+    "category": "storage",
+    "vcpus": 8,
+    "memory": 63,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 3500,
+    "hdd": 0,
+    "embodied": 0.1612159667,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.1612159667,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 48
+  },
+  {
+    "id": "z4d-highmem-16-highlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-16-highlssd",
+    "category": "storage",
+    "vcpus": 16,
+    "memory": 126,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 7000,
+    "hdd": 0,
+    "embodied": 0.3224319333,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.3224319333,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 24
+  },
+  {
+    "id": "z4d-highmem-32-highlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-32-highlssd",
+    "category": "storage",
+    "vcpus": 32,
+    "memory": 252,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 14000,
+    "hdd": 0,
+    "embodied": 0.6448638667,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.6448638667,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 12
+  },
+  {
+    "id": "z4d-highmem-48-highlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-48-highlssd",
+    "category": "storage",
+    "vcpus": 48,
+    "memory": 378,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 21000,
+    "hdd": 0,
+    "embodied": 0.9672958,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.9672958,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 8
+  },
+  {
+    "id": "z4d-highmem-64-highlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-64-highlssd",
+    "category": "storage",
+    "vcpus": 64,
+    "memory": 504,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 28000,
+    "hdd": 0,
+    "embodied": 1.2897277333,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 1.2897277333,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 6
+  },
+  {
+    "id": "z4d-highmem-96-highlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-96-highlssd",
+    "category": "storage",
+    "vcpus": 96,
+    "memory": 756,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 42000,
+    "hdd": 0,
+    "embodied": 1.9345916,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 1.9345916,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 4
+  },
+  {
+    "id": "z4d-highmem-192-highlssd",
+    "family": "z4d",
+    "name": "z4d-highmem-192-highlssd",
+    "category": "storage",
+    "vcpus": 192,
+    "memory": 1512,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 84000,
+    "hdd": 0,
+    "embodied": 3.8691832,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 3.8691832,
+    "host": "gcp-z4d-highmem-16-standardlssd-5415bc59b9",
+    "host_instances": 2
+  },
+  {
+    "id": "z3-highmem-14-standardlssd",
+    "family": "z3",
+    "name": "z3-highmem-14-standardlssd",
+    "category": "storage",
+    "vcpus": 14,
+    "memory": 112,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 3000,
+    "hdd": 0,
+    "embodied": 0.4673406667,
+    "cpu": [
+      "intel-xeon-8481c"
+    ],
+    "embodied_allocated": 0.4673406667,
+    "host": "gcp-z3-highmem-14-standardlssd-b5cb7ac065",
+    "host_instances": 12
+  },
+  {
+    "id": "z3-highmem-22-standardlssd",
+    "family": "z3",
+    "name": "z3-highmem-22-standardlssd",
+    "category": "storage",
+    "vcpus": 22,
+    "memory": 176,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 6000,
+    "hdd": 0,
+    "embodied": 0.701011,
+    "cpu": [
+      "intel-xeon-8481c"
+    ],
+    "embodied_allocated": 0.701011,
+    "host": "gcp-z3-highmem-14-standardlssd-b5cb7ac065",
+    "host_instances": 8
+  },
+  {
+    "id": "z3-highmem-44-standardlssd",
+    "family": "z3",
+    "name": "z3-highmem-44-standardlssd",
+    "category": "storage",
+    "vcpus": 44,
+    "memory": 352,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 9000,
+    "hdd": 0,
+    "embodied": 1.402022,
+    "cpu": [
+      "intel-xeon-8481c"
+    ],
+    "embodied_allocated": 1.402022,
+    "host": "gcp-z3-highmem-14-standardlssd-b5cb7ac065",
+    "host_instances": 4
+  },
+  {
+    "id": "z3-highmem-88-standardlssd",
+    "family": "z3",
+    "name": "z3-highmem-88-standardlssd",
+    "category": "storage",
+    "vcpus": 88,
+    "memory": 704,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 18000,
+    "hdd": 0,
+    "embodied": 2.804044,
+    "cpu": [
+      "intel-xeon-8481c"
+    ],
+    "embodied_allocated": 2.804044,
+    "host": "gcp-z3-highmem-14-standardlssd-b5cb7ac065",
+    "host_instances": 2
+  },
+  {
+    "id": "z3-highmem-176-standardlssd",
+    "family": "z3",
+    "name": "z3-highmem-176-standardlssd",
+    "category": "storage",
+    "vcpus": 176,
+    "memory": 1406,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 36000,
+    "hdd": 0,
+    "embodied": 5.608088,
+    "cpu": [
+      "intel-xeon-8481c"
+    ],
+    "embodied_allocated": 5.608088,
+    "host": "gcp-z3-highmem-14-standardlssd-b5cb7ac065",
+    "host_instances": 1
+  },
+  {
+    "id": "z3-highmem-8-highlssd",
+    "family": "z3",
+    "name": "z3-highmem-8-highlssd",
+    "category": "storage",
+    "vcpus": 8,
+    "memory": 64,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 3000,
+    "hdd": 0,
+    "embodied": 0.2549130909,
+    "cpu": [
+      "intel-xeon-8481c"
+    ],
+    "embodied_allocated": 0.2549130909,
+    "host": "gcp-z3-highmem-14-standardlssd-b5cb7ac065",
+    "host_instances": 22
+  },
+  {
+    "id": "z3-highmem-16-highlssd",
+    "family": "z3",
+    "name": "z3-highmem-16-highlssd",
+    "category": "storage",
+    "vcpus": 16,
+    "memory": 128,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 6000,
+    "hdd": 0,
+    "embodied": 0.5098261818,
+    "cpu": [
+      "intel-xeon-8481c"
+    ],
+    "embodied_allocated": 0.5098261818,
+    "host": "gcp-z3-highmem-14-standardlssd-b5cb7ac065",
+    "host_instances": 11
+  },
+  {
+    "id": "z3-highmem-22-highlssd",
+    "family": "z3",
+    "name": "z3-highmem-22-highlssd",
+    "category": "storage",
+    "vcpus": 22,
+    "memory": 176,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 9000,
+    "hdd": 0,
+    "embodied": 0.701011,
+    "cpu": [
+      "intel-xeon-8481c"
+    ],
+    "embodied_allocated": 0.701011,
+    "host": "gcp-z3-highmem-14-standardlssd-b5cb7ac065",
+    "host_instances": 8
+  },
+  {
+    "id": "z3-highmem-32-highlssd",
+    "family": "z3",
+    "name": "z3-highmem-32-highlssd",
+    "category": "storage",
+    "vcpus": 32,
+    "memory": 256,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 12000,
+    "hdd": 0,
+    "embodied": 1.1216176,
+    "cpu": [
+      "intel-xeon-8481c"
+    ],
+    "embodied_allocated": 1.1216176,
+    "host": "gcp-z3-highmem-14-standardlssd-b5cb7ac065",
+    "host_instances": 5
+  },
+  {
+    "id": "z3-highmem-44-highlssd",
+    "family": "z3",
+    "name": "z3-highmem-44-highlssd",
+    "category": "storage",
+    "vcpus": 44,
+    "memory": 352,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 18000,
+    "hdd": 0,
+    "embodied": 1.402022,
+    "cpu": [
+      "intel-xeon-8481c"
+    ],
+    "embodied_allocated": 1.402022,
+    "host": "gcp-z3-highmem-14-standardlssd-b5cb7ac065",
+    "host_instances": 4
+  },
+  {
+    "id": "z3-highmem-88-highlssd",
+    "family": "z3",
+    "name": "z3-highmem-88-highlssd",
+    "category": "storage",
+    "vcpus": 88,
+    "memory": 704,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 36000,
+    "hdd": 0,
+    "embodied": 2.804044,
+    "cpu": [
+      "intel-xeon-8481c"
+    ],
+    "embodied_allocated": 2.804044,
+    "host": "gcp-z3-highmem-14-standardlssd-b5cb7ac065",
+    "host_instances": 2
+  },
+  {
+    "id": "h4d-megamem-192",
+    "family": "h4d",
+    "name": "h4d-megamem-192",
+    "category": "compute",
+    "vcpus": 192,
+    "memory": 3024,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 5.3383664,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 5.3383664,
+    "host": "gcp-h4d-megamem-192-d5b4db7b6c",
+    "host_instances": 1
+  },
+  {
+    "id": "h4d-megamem-192-lssd",
+    "family": "h4d",
+    "name": "h4d-megamem-192-lssd",
+    "category": "compute",
+    "vcpus": 192,
+    "memory": 3024,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 12000,
+    "hdd": 0,
+    "embodied": 6.1383664,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 6.1383664,
+    "host": "gcp-h4d-megamem-192-lssd-99a99e96cc",
+    "host_instances": 1
+  },
+  {
+    "id": "c4n-highcpu-2",
+    "family": "c4n",
+    "name": "c4n-highcpu-2",
+    "category": "general",
+    "vcpus": 2,
+    "memory": 4,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.0334175833,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.0334175833,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 96
+  },
+  {
+    "id": "c4n-highcpu-4",
+    "family": "c4n",
+    "name": "c4n-highcpu-4",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 8,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.0668351667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.0668351667,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 48
+  },
+  {
+    "id": "c4n-highcpu-8",
+    "family": "c4n",
+    "name": "c4n-highcpu-8",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 16,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.1336703333,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.1336703333,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 24
+  },
+  {
+    "id": "c4n-highcpu-16",
+    "family": "c4n",
+    "name": "c4n-highcpu-16",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 32,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.2673406667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.2673406667,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 12
+  },
+  {
+    "id": "c4n-highcpu-24",
+    "family": "c4n",
+    "name": "c4n-highcpu-24",
+    "category": "general",
+    "vcpus": 24,
+    "memory": 48,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.401011,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.401011,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 8
+  },
+  {
+    "id": "c4n-highcpu-48",
+    "family": "c4n",
+    "name": "c4n-highcpu-48",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 96,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.802022,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.802022,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 4
+  },
+  {
+    "id": "c4n-highcpu-96",
+    "family": "c4n",
+    "name": "c4n-highcpu-96",
+    "category": "general",
+    "vcpus": 96,
+    "memory": 192,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.604044,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 1.604044,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 2
+  },
+  {
+    "id": "c4n-highcpu-192",
+    "family": "c4n",
+    "name": "c4n-highcpu-192",
+    "category": "general",
+    "vcpus": 192,
+    "memory": 384,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 1
+  },
+  {
+    "id": "c4n-standard-2",
+    "family": "c4n",
+    "name": "c4n-standard-2",
+    "category": "general",
+    "vcpus": 2,
+    "memory": 7,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.0334175833,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.0334175833,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 96
+  },
+  {
+    "id": "c4n-standard-4",
+    "family": "c4n",
+    "name": "c4n-standard-4",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 15,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.0668351667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.0668351667,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 48
+  },
+  {
+    "id": "c4n-standard-8",
+    "family": "c4n",
+    "name": "c4n-standard-8",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 30,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.1341982667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.1341982667,
+    "host": "gcp-c4n-node-192-384-57bed36947",
+    "host_instances": 12
+  },
+  {
+    "id": "c4n-standard-16",
+    "family": "c4n",
+    "name": "c4n-standard-16",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 60,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.2683965333,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.2683965333,
+    "host": "gcp-c4n-node-192-384-57bed36947",
+    "host_instances": 6
+  },
+  {
+    "id": "c4n-standard-24",
+    "family": "c4n",
+    "name": "c4n-standard-24",
+    "category": "general",
+    "vcpus": 24,
+    "memory": 90,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.4025948,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.4025948,
+    "host": "gcp-c4n-node-192-384-57bed36947",
+    "host_instances": 4
+  },
+  {
+    "id": "c4n-standard-48",
+    "family": "c4n",
+    "name": "c4n-standard-48",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 180,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.8051896,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.8051896,
+    "host": "gcp-c4n-node-192-384-57bed36947",
+    "host_instances": 2
+  },
+  {
+    "id": "c4n-standard-96",
+    "family": "c4n",
+    "name": "c4n-standard-96",
+    "category": "general",
+    "vcpus": 96,
+    "memory": 360,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.6103792,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 1.6103792,
+    "host": "gcp-c4n-node-192-384-57bed36947",
+    "host_instances": 1
+  },
+  {
+    "id": "c4n-standard-192",
+    "family": "c4n",
+    "name": "c4n-standard-192",
+    "category": "general",
+    "vcpus": 192,
+    "memory": 720,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 1
+  },
+  {
+    "id": "c4n-highmem-2",
+    "family": "c4n",
+    "name": "c4n-highmem-2",
+    "category": "general",
+    "vcpus": 2,
+    "memory": 15,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.064415168,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.064415168,
+    "host": "gcp-c4n-node-192-384-57bed36947",
+    "host_instances": 25
+  },
+  {
+    "id": "c4n-highmem-4",
+    "family": "c4n",
+    "name": "c4n-highmem-4",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 31,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.1341982667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.1341982667,
+    "host": "gcp-c4n-node-192-384-57bed36947",
+    "host_instances": 12
+  },
+  {
+    "id": "c4n-highmem-8",
+    "family": "c4n",
+    "name": "c4n-highmem-8",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 62,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.2683965333,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.2683965333,
+    "host": "gcp-c4n-node-192-384-57bed36947",
+    "host_instances": 6
+  },
+  {
+    "id": "c4n-highmem-16",
+    "family": "c4n",
+    "name": "c4n-highmem-16",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 124,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.5367930667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.5367930667,
+    "host": "gcp-c4n-node-192-384-57bed36947",
+    "host_instances": 3
+  },
+  {
+    "id": "c4n-highmem-24",
+    "family": "c4n",
+    "name": "c4n-highmem-24",
+    "category": "general",
+    "vcpus": 24,
+    "memory": 186,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.8051896,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.8051896,
+    "host": "gcp-c4n-node-192-384-57bed36947",
+    "host_instances": 2
+  },
+  {
+    "id": "c4n-highmem-48",
+    "family": "c4n",
+    "name": "c4n-highmem-48",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 372,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 2.0763776,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 2.0763776,
+    "host": "gcp-c4n-node-192-720-5c216a4215",
+    "host_instances": 1
+  },
+  {
+    "id": "c4n-highmem-96",
+    "family": "c4n",
+    "name": "c4n-highmem-96",
+    "category": "general",
+    "vcpus": 96,
+    "memory": 744,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 1.604044,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 1.604044,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 2
+  },
+  {
+    "id": "c4n-highmem-192",
+    "family": "c4n",
+    "name": "c4n-highmem-192",
+    "category": "general",
+    "vcpus": 192,
+    "memory": 1488,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 3.208088,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 3.208088,
+    "host": "gcp-c4n-highcpu-2-d191e9d5ef",
+    "host_instances": 1
+  },
+  {
+    "id": "c4n-standard-4-lssd",
+    "family": "c4n",
+    "name": "c4n-standard-4-lssd",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 15,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 375,
+    "hdd": 0,
+    "embodied": 0.1670036667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.1670036667,
+    "host": "gcp-c4n-standard-4-lssd-8da04531e3",
+    "host_instances": 24
+  },
+  {
+    "id": "c4n-standard-8-lssd",
+    "family": "c4n",
+    "name": "c4n-standard-8-lssd",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 30,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 375,
+    "hdd": 0,
+    "embodied": 0.3340073333,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.3340073333,
+    "host": "gcp-c4n-standard-4-lssd-8da04531e3",
+    "host_instances": 12
+  },
+  {
+    "id": "c4n-standard-16-lssd",
+    "family": "c4n",
+    "name": "c4n-standard-16-lssd",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 60,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 750,
+    "hdd": 0,
+    "embodied": 0.6680146667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.6680146667,
+    "host": "gcp-c4n-standard-4-lssd-8da04531e3",
+    "host_instances": 6
+  },
+  {
+    "id": "c4n-standard-24-lssd",
+    "family": "c4n",
+    "name": "c4n-standard-24-lssd",
+    "category": "general",
+    "vcpus": 24,
+    "memory": 90,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 1500,
+    "hdd": 0,
+    "embodied": 1.002022,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 1.002022,
+    "host": "gcp-c4n-standard-4-lssd-8da04531e3",
+    "host_instances": 4
+  },
+  {
+    "id": "c4n-standard-48-lssd",
+    "family": "c4n",
+    "name": "c4n-standard-48-lssd",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 180,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 3000,
+    "hdd": 0,
+    "embodied": 2.004044,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 2.004044,
+    "host": "gcp-c4n-standard-4-lssd-8da04531e3",
+    "host_instances": 2
+  },
+  {
+    "id": "c4n-standard-96-lssd",
+    "family": "c4n",
+    "name": "c4n-standard-96-lssd",
+    "category": "general",
+    "vcpus": 96,
+    "memory": 360,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 6000,
+    "hdd": 0,
+    "embodied": 4.008088,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 4.008088,
+    "host": "gcp-c4n-standard-4-lssd-8da04531e3",
+    "host_instances": 1
+  },
+  {
+    "id": "c4n-highmem-4-lssd",
+    "family": "c4n",
+    "name": "c4n-highmem-4-lssd",
+    "category": "general",
+    "vcpus": 4,
+    "memory": 31,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 375,
+    "hdd": 0,
+    "embodied": 0.2008649333,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.2008649333,
+    "host": "gcp-c4n-node-192-384-70b45a974f",
+    "host_instances": 12
+  },
+  {
+    "id": "c4n-highmem-8-lssd",
+    "family": "c4n",
+    "name": "c4n-highmem-8-lssd",
+    "category": "general",
+    "vcpus": 8,
+    "memory": 62,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 375,
+    "hdd": 0,
+    "embodied": 0.4017298667,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.4017298667,
+    "host": "gcp-c4n-node-192-384-70b45a974f",
+    "host_instances": 6
+  },
+  {
+    "id": "c4n-highmem-16-lssd",
+    "family": "c4n",
+    "name": "c4n-highmem-16-lssd",
+    "category": "general",
+    "vcpus": 16,
+    "memory": 124,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 750,
+    "hdd": 0,
+    "embodied": 0.8034597333,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 0.8034597333,
+    "host": "gcp-c4n-node-192-384-70b45a974f",
+    "host_instances": 3
+  },
+  {
+    "id": "c4n-highmem-24-lssd",
+    "family": "c4n",
+    "name": "c4n-highmem-24-lssd",
+    "category": "general",
+    "vcpus": 24,
+    "memory": 186,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 1500,
+    "hdd": 0,
+    "embodied": 1.2051896,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 1.2051896,
+    "host": "gcp-c4n-node-192-384-70b45a974f",
+    "host_instances": 2
+  },
+  {
+    "id": "c4n-highmem-48-lssd",
+    "family": "c4n",
+    "name": "c4n-highmem-48-lssd",
+    "category": "general",
+    "vcpus": 48,
+    "memory": 372,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 3000,
+    "hdd": 0,
+    "embodied": 2.8763776,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 2.8763776,
+    "host": "gcp-c4n-node-192-720-0e083f3729",
+    "host_instances": 1
+  },
+  {
+    "id": "c4n-highmem-96-lssd",
+    "family": "c4n",
+    "name": "c4n-highmem-96-lssd",
+    "category": "general",
+    "vcpus": 96,
+    "memory": 744,
+    "accelerators": 0,
+    "virtual": true,
+    "ssd": 6000,
+    "hdd": 0,
+    "embodied": 4.008088,
+    "cpu": [
+      "intel-xeon-8581c"
+    ],
+    "embodied_allocated": 4.008088,
+    "host": "gcp-c4n-standard-4-lssd-8da04531e3",
+    "host_instances": 1
+  },
+  {
+    "id": "g4-standard-6",
+    "family": "g4",
+    "name": "g4-standard-6",
+    "category": "accelerated",
+    "vcpus": 6,
+    "memory": 22,
+    "accelerators": 0.125,
+    "accelerator": "nvidia-rtx-pro-6000-blackwell-server",
+    "virtual": true,
+    "ssd": 0,
+    "hdd": 0,
+    "embodied": 0.080665025,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.080665025,
+    "host": "gcp-g4-node-384-1440-6d5cfe86bc",
+    "host_instances": 64
+  },
+  {
+    "id": "g4-standard-12",
+    "family": "g4",
+    "name": "g4-standard-12",
+    "category": "accelerated",
+    "vcpus": 12,
+    "memory": 45,
+    "accelerators": 0.25,
+    "accelerator": "nvidia-rtx-pro-6000-blackwell-server",
+    "virtual": true,
+    "embodied": 0.16133005,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.16133005,
+    "host": "gcp-g4-node-384-1440-6d5cfe86bc",
+    "host_instances": 32
+  },
+  {
+    "id": "g4-standard-24",
+    "family": "g4",
+    "name": "g4-standard-24",
+    "category": "accelerated",
+    "vcpus": 24,
+    "memory": 90,
+    "accelerators": 0.5,
+    "accelerator": "nvidia-rtx-pro-6000-blackwell-server",
+    "virtual": true,
+    "embodied": 0.3226601,
+    "cpu": [
+      "amd-epyc-9b45"
+    ],
+    "embodied_allocated": 0.3226601,
+    "host": "gcp-g4-node-384-1440-6d5cfe86bc",
+    "host_instances": 16
+  },
+  {
+    "id": "a5x-highgpu-4g-metal",
+    "family": "a5x",
+    "name": "a5x-highgpu-4g-metal",
+    "category": "accelerated",
+    "vcpus": 176,
+    "memory": 1440,
+    "ssd": 48000,
+    "hdd": 0,
+    "cpu": [
+      "nvidia-vera"
+    ],
+    "accelerator": "nvidia-rubin",
+    "accelerators": 4,
+    "virtual": false,
+    "host": "gcp-a5x-highgpu-4g-metal-412152211b",
+    "fields": {
+      "id": "supported",
+      "vcpus": "supported",
+      "memory": "supported",
+      "ssd": "supported",
+      "cpu": "supported",
+      "accelerator": "supported",
+      "accelerators": "supported",
+      "virtual": "supported"
+    },
+    "embodied": 5.5838928,
+    "embodied_allocated": 5.5838928,
+    "host_instances": 1
   }
 ]

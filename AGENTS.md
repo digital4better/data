@@ -1,6 +1,6 @@
-# CLAUDE.md
+# Repository guidance
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to contributors and coding agents working in this repository.
 
 ## Project Overview
 
@@ -92,6 +92,16 @@ Keep the short files concise and link to the full reference for detail. The full
 
 After changes, run `yarn build:site`, `yarn check:site` and `yarn test:site`. Check that package-relative links resolve in the packed npm artifact, public documentation/download links resolve in the built website, and both website files are exact copies of their source files. Do not run `yarn build:data` just to validate documentation: it fetches upstream sources and rewrites data.
 
+## Maintenance tools and evidence
+
+Keep only recurring generators and validators in `scripts/`. Cloud calculation inputs and source evidence belong in `sources/cloud/`; they are excluded from npm and website downloads. Validate host catalogs with `yarn ts-node scripts/cloud-hosts.ts --check` without fetching upstream data.
+
+Do not commit one-time migration tools or generated exploratory reports. Local `reports/` output is ignored; past studies remain in Git history. Preserve useful regression checks when retiring an experimental script, and never delete published historical dataset records as part of repository cleanup.
+
 ## Historical territory coverage
 
-The five territories absent from the current Ember export are retained from the immutable snapshot in `sources/ember-legacy-territories.json`. `scripts/electricity-history.ts` restores country-level mix/factor outputs after aggregation, exports matching CSV files and writes `data/electricity-provenance.json`. Do not feed these already modeled outputs back into energy aggregation or overwrite the pinned source with generated files. Retain unknown upstream observation dates as unknown; review `sources/README.md` before changing this policy.
+The five territories absent from the current Ember export are retained from the immutable snapshot in `sources/ember-legacy-territories.json`. `scripts/electricity-history.ts` restores country-level mix/factor outputs after aggregation, exports matching CSV files and writes `scripts/electricity-provenance.json`. This metadata is included explicitly in npm and copied by the site build to the existing public `electricity-provenance.json` URL; the publication workflow stages it alongside generated data. Do not feed these already modeled outputs back into energy aggregation or overwrite the pinned source with generated files. Retain unknown upstream observation dates as unknown; review `sources/README.md` before changing this policy.
+
+## AI/cloud field assessments
+
+Optional JSON-only `fields` follows [the shared contract](data/field-assessments.md). Keep the collection-specific field names in `scripts/field-assessments.ts` synchronized with schema changes. Run `yarn test:contracts` for the colocated regression tests (also included in `yarn test:site`). Metadata never certifies legacy data automatically. Keep flat string states only; JSON `estimated` arrays are obsolete. CSV layouts stay stable; the existing AI `estimated` column is derived from estimated-state keys, so changes to those flags intentionally affect that cell. Host annotations belong in calculator inputs; annotations for changed calculated values are cleared pending review.

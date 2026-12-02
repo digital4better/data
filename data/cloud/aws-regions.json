@@ -7,9 +7,16 @@
     "lon": 18.42,
     "location": "Cape Town",
     "country": "za",
-    "pue": 1.24,
+    "pue": 1.19,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "ap-east-1",
@@ -21,7 +28,10 @@
     "country": "hk",
     "pue": 1.15,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "ref": "estimated"
+    }
   },
   {
     "id": "ap-south-1",
@@ -31,9 +41,16 @@
     "lon": 72.88,
     "location": "Mumbai",
     "country": "in",
-    "pue": 1.42,
+    "pue": 1.4,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "ap-south-2",
@@ -43,21 +60,36 @@
     "lon": 78.492,
     "location": "Hyderabad",
     "country": "in",
-    "pue": 1.46,
+    "pue": 1.43,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "ap-northeast-1",
-    "name": "ap-south-1",
+    "name": "ap-northeast-1",
     "provider": "aws",
     "lat": 35.41,
     "lon": 139.42,
     "location": "Tokyo",
     "country": "jp",
-    "pue": 1.27,
-    "wue": 0.91,
-    "ref": 0
+    "pue": 1.25,
+    "wue": 1.22,
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "ap-northeast-2",
@@ -69,7 +101,10 @@
     "country": "kr",
     "pue": 1.15,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "ref": "estimated"
+    }
   },
   {
     "id": "ap-northeast-3",
@@ -79,9 +114,16 @@
     "lon": 135.49,
     "location": "Osaka",
     "country": "jp",
-    "pue": 1.15,
+    "pue": 1.46,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "ap-southeast-1",
@@ -91,9 +133,17 @@
     "lon": 103.8,
     "location": "Singapore",
     "country": "sg",
-    "pue": 1.32,
-    "wue": 1.68,
-    "ref": 0
+    "pue": 1.3,
+    "wue": 1.57,
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "ap-southeast-2",
@@ -103,9 +153,17 @@
     "lon": 151.2,
     "location": "Sydney",
     "country": "au",
-    "pue": 1.15,
-    "wue": 0.12,
-    "ref": 0
+    "pue": 1.14,
+    "wue": 0.1,
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "ap-southeast-3",
@@ -115,9 +173,17 @@
     "lon": 106.817,
     "location": "Jakarta",
     "country": "id",
-    "pue": 1.4,
-    "wue": 2.75,
-    "ref": 0
+    "pue": 1.29,
+    "wue": 2.85,
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "ap-southeast-4",
@@ -127,9 +193,17 @@
     "lon": 144.946,
     "location": "Melbourne",
     "country": "au",
-    "pue": 1.15,
-    "wue": 0.02,
-    "ref": 0
+    "pue": 1.07,
+    "wue": 0.06,
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "ap-southeast-5",
@@ -141,7 +215,10 @@
     "country": "my",
     "pue": 1.15,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "ref": "estimated"
+    }
   },
   {
     "id": "ca-central-1",
@@ -153,8 +230,15 @@
     "country": "ca",
     "subdivision": "qc",
     "pue": 1.19,
-    "wue": 0.04,
-    "ref": 0
+    "wue": 0.06,
+    "ref": 0,
+    "fields": {
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "ca-west-1",
@@ -165,9 +249,17 @@
     "location": "Calgary",
     "country": "ca",
     "subdivision": "ab",
-    "pue": 1.17,
-    "wue": 0.08,
-    "ref": 0
+    "pue": 1.13,
+    "wue": 0.04,
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "cn-north-1",
@@ -179,7 +271,10 @@
     "country": "cn",
     "pue": 1.15,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "ref": "estimated"
+    }
   },
   {
     "id": "cn-northwest-1",
@@ -191,7 +286,10 @@
     "country": "cn",
     "pue": 1.25,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "ref": "estimated"
+    }
   },
   {
     "id": "eu-central-1",
@@ -201,9 +299,17 @@
     "lon": 8,
     "location": "Frankfurt",
     "country": "de",
-    "pue": 1.35,
-    "wue": 0.01,
-    "ref": 0
+    "pue": 1.24,
+    "wue": 0.17,
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "eu-central-2",
@@ -215,7 +321,10 @@
     "country": "ch",
     "pue": 1.15,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "ref": "estimated"
+    }
   },
   {
     "id": "eu-north-1",
@@ -225,9 +334,16 @@
     "lon": 17.81,
     "location": "Stockholm",
     "country": "se",
-    "pue": 1.1,
+    "pue": 1.09,
     "wue": 0.02,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "eu-south-1",
@@ -239,7 +355,10 @@
     "country": "it",
     "pue": 1.15,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "ref": "estimated"
+    }
   },
   {
     "id": "eu-south-2",
@@ -249,9 +368,17 @@
     "lon": -0.89,
     "location": "Zaragoza",
     "country": "es",
-    "pue": 1.09,
-    "wue": 0.24,
-    "ref": 0
+    "pue": 1.06,
+    "wue": 0.12,
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "eu-west-1",
@@ -261,9 +388,17 @@
     "lon": -8,
     "location": "Dublin",
     "country": "ie",
-    "pue": 1.11,
-    "wue": 0.03,
-    "ref": 0
+    "pue": 1.1,
+    "wue": 0.02,
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "eu-west-2",
@@ -273,9 +408,17 @@
     "lon": -0.1,
     "location": "London",
     "country": "gb",
-    "pue": 1.15,
-    "wue": 0.15,
-    "ref": 0
+    "pue": 1.23,
+    "wue": 0.14,
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "eu-west-3",
@@ -285,9 +428,16 @@
     "lon": 2.35,
     "location": "Paris",
     "country": "fr",
-    "pue": 1.15,
+    "pue": 1.35,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "il-central-1",
@@ -297,9 +447,16 @@
     "lon": 34.782,
     "location": "Tel Aviv",
     "country": "il",
-    "pue": 1.15,
+    "pue": 1.27,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "me-central-1",
@@ -309,9 +466,16 @@
     "lon": 54.366669,
     "location": "Abu Dhabi",
     "country": "ae",
-    "pue": 1.27,
+    "pue": 1.25,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "me-south-1",
@@ -323,7 +487,10 @@
     "country": "bh",
     "pue": 1.33,
     "wue": 0.15,
-    "ref": 0
+    "ref": 0,
+    "fields": {
+      "ref": "estimated"
+    }
   },
   {
     "id": "sa-east-1",
@@ -333,9 +500,17 @@
     "lon": -46.38,
     "location": "Sao Paulo",
     "country": "br",
-    "pue": 1.17,
-    "wue": 0.23,
-    "ref": 0
+    "pue": 1.14,
+    "wue": 0.09,
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "us-east-1",
@@ -347,8 +522,15 @@
     "country": "us",
     "subdivision": "va",
     "pue": 1.15,
-    "wue": 0.12,
-    "ref": 0
+    "wue": 0.06,
+    "ref": 0,
+    "fields": {
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "us-east-2",
@@ -359,9 +541,17 @@
     "location": "Hilliard",
     "country": "us",
     "subdivision": "oh",
-    "pue": 1.13,
-    "wue": 0.1,
-    "ref": 0
+    "pue": 1.12,
+    "wue": 0.06,
+    "ref": 0,
+    "fields": {
+      "pue": "supported",
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "us-west-1",
@@ -373,8 +563,15 @@
     "country": "us",
     "subdivision": "ca",
     "pue": 1.18,
-    "wue": 0.51,
-    "ref": 0
+    "wue": 0.39,
+    "ref": 0,
+    "fields": {
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "us-west-2",
@@ -386,8 +583,15 @@
     "country": "us",
     "subdivision": "or",
     "pue": 1.12,
-    "wue": 0.16,
-    "ref": 0
+    "wue": 0.12,
+    "ref": 0,
+    "fields": {
+      "wue": "supported",
+      "ref": "estimated"
+    },
+    "sources": [
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
+    ]
   },
   {
     "id": "ap-east-2",
@@ -397,14 +601,19 @@
     "lon": 121.57,
     "location": "Taipei",
     "country": "tw",
-    "pue": 1.27,
-    "wue": 0.98,
+    "pue": 1.25,
+    "wue": 1.1,
     "ref": 0,
     "sources": [
       "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html",
-      "https://sustainability.aboutamazon.com/aws-wue-pue.csv"
+      "https://sustainability.aboutamazon.com/aws-wue-pue.csv",
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
     ],
-    "notes": "PUE and WUE (L/kWh) are estimates using AWS's published 2024 Asia Pacific (excl. China) aggregate, not measurements of this cloud region. The source predates this region's launch; local performance may differ. Coordinates approximate the locality, not a datacenter address. REF=0 follows the existing AWS dataset convention, not a measured renewable-energy share."
+    "fields": {
+      "pue": "estimated",
+      "wue": "estimated",
+      "ref": "estimated"
+    }
   },
   {
     "id": "ap-southeast-6",
@@ -414,14 +623,19 @@
     "lon": 174.76,
     "location": "Auckland",
     "country": "nz",
-    "pue": 1.27,
-    "wue": 0.98,
+    "pue": 1.25,
+    "wue": 1.1,
     "ref": 0,
     "sources": [
       "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html",
-      "https://sustainability.aboutamazon.com/aws-wue-pue.csv"
+      "https://sustainability.aboutamazon.com/aws-wue-pue.csv",
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
     ],
-    "notes": "PUE and WUE (L/kWh) are estimates using AWS's published 2024 Asia Pacific (excl. China) aggregate, not measurements of this cloud region. The source predates this region's launch; local performance may differ. Coordinates approximate the locality, not a datacenter address. REF=0 follows the existing AWS dataset convention, not a measured renewable-energy share."
+    "fields": {
+      "pue": "estimated",
+      "wue": "estimated",
+      "ref": "estimated"
+    }
   },
   {
     "id": "ap-southeast-7",
@@ -431,14 +645,19 @@
     "lon": 100.5,
     "location": "Thailand",
     "country": "th",
-    "pue": 1.27,
-    "wue": 0.98,
+    "pue": 1.38,
+    "wue": 1.1,
     "ref": 0,
     "sources": [
       "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html",
-      "https://sustainability.aboutamazon.com/aws-wue-pue.csv"
+      "https://sustainability.aboutamazon.com/aws-wue-pue.csv",
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
     ],
-    "notes": "PUE and WUE (L/kWh) are estimates using AWS's published 2024 Asia Pacific (excl. China) aggregate, not measurements of this cloud region. The source predates this region's launch; local performance may differ. Coordinates approximate the locality, not a datacenter address. REF=0 follows the existing AWS dataset convention, not a measured renewable-energy share."
+    "fields": {
+      "pue": "supported",
+      "wue": "estimated",
+      "ref": "estimated"
+    }
   },
   {
     "id": "mx-central-1",
@@ -449,13 +668,18 @@
     "location": "Queretaro",
     "country": "mx",
     "pue": 1.14,
-    "wue": 0.13,
+    "wue": 0.08,
     "ref": 0,
     "sources": [
       "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html",
-      "https://sustainability.aboutamazon.com/aws-wue-pue.csv"
+      "https://sustainability.aboutamazon.com/aws-wue-pue.csv",
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
     ],
-    "notes": "PUE and WUE (L/kWh) are estimates using AWS's published 2024 North America aggregate, not measurements of this cloud region. The source predates this region's launch; local performance may differ. Coordinates approximate the locality, not a datacenter address. REF=0 follows the existing AWS dataset convention, not a measured renewable-energy share."
+    "fields": {
+      "pue": "estimated",
+      "wue": "estimated",
+      "ref": "estimated"
+    }
   },
   {
     "id": "eusc-de-east-1",
@@ -466,13 +690,18 @@
     "location": "Brandenburg",
     "country": "de",
     "pue": 1.11,
-    "wue": 0.04,
+    "wue": 0.05,
     "ref": 0,
     "partition": "aws-eusc",
     "sources": [
       "https://aws.amazon.com/blogs/aws/opening-the-aws-european-sovereign-cloud/",
-      "https://sustainability.aboutamazon.com/aws-wue-pue.csv"
+      "https://sustainability.aboutamazon.com/aws-wue-pue.csv",
+      "https://sustainability.aboutamazon.com/products-services/aws-cloud"
     ],
-    "notes": "PUE and WUE (L/kWh) are estimates using AWS's published 2024 Europe aggregate, not measurements of this cloud region. The source predates this region's launch; local performance may differ. Coordinates approximate the locality, not a datacenter address. REF=0 follows the existing AWS dataset convention, not a measured renewable-energy share."
+    "fields": {
+      "pue": "estimated",
+      "wue": "estimated",
+      "ref": "estimated"
+    }
   }
 ]
