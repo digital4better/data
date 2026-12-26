@@ -444,7 +444,7 @@ Artificial Analysis output speeds read on 2026-12-26 show no sign of a much larg
 | Opus | [120 tokens/s](https://artificialanalysis.ai/models/claude-opus-5-5) | [125 tokens/s](https://artificialanalysis.ai/models/claude-opus-5-6) |
 | Sonnet | [154 tokens/s](https://artificialanalysis.ai/models/claude-sonnet-5-5) | [170 tokens/s](https://artificialanalysis.ai/models/claude-sonnet-5-6) |
 
-EcoLogits had no 5.6 entry on 2026-12-26. Its [5.5 estimates](https://github.com/mlco2/ecologits/blob/main/ecologits/data/models.json) are much smaller in total: 70B-200B active / 670B total for Opus 5.5 and 29B-88B active / 293B total for Sonnet 5.5. The LifeArchitect basis is kept for consistency with the 5.5 records. Inference impacts depend on [active parameters](./README.md#from-parameters-to-impacts), so the gap on totals does not affect them. Applying the EcoLogits active range for Sonnet 5.5 to Sonnet 5.6 would multiply an inference result by 0.7 to 2.2.
+EcoLogits had no 5.6 entry on 2026-12-26. Its [5.5 estimates](https://github.com/mlco2/ecologits/blob/ddbd7591073c1c1bc5aac4c8f8aa267a99e864a5/ecologits/data/models.json) are much smaller in total: 70B-200B active / 670B total for Opus 5.5 and 29B-88B active / 293B total for Sonnet 5.5. The LifeArchitect basis is kept for consistency with the 5.5 records. Inference impacts depend on [active parameters](./README.md#from-parameters-to-impacts), so the gap on totals does not affect them. Applying the EcoLogits active range for Sonnet 5.5 to Sonnet 5.6 would multiply an inference result by 0.7 to 2.2.
 
 ## Pending Reviews
 
