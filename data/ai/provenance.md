@@ -433,8 +433,22 @@ The source's own note says these values are carried over from Opus 5.5 because t
 
 | Model | Selected active / total (B) | Scenarios, selection and limits | Numerical anchors |
 | --- | ---: | --- | --- |
-| `claude-sonnet-5.6` | 40 / 2000 | Retain the Sonnet 5.5 family estimate. No separate LifeArchitect row was found on 2026-12-26; its Opus 5.6 note only names Sonnet 5.6 as a sibling. Same-provider standard output prices $10 / $10 per million tokens imply ratio 1 and the same scenario. Shared weights with Sonnet 5.5 are not established. | Sonnet 5.5 row in [LifeArchitect](https://lifearchitect.ai/models-table/); [Anthropic prices](https://platform.claude.com/docs/en/about-claude/pricing) |
+| `claude-sonnet-5.6` | 40 / 2000 | Retain the Sonnet 5.5 family estimate. A search for "Sonnet 5.6" in the LifeArchitect table on 2026-12-26 returned no row of its own; the Opus 5.6 note only names it as a sibling. Same-provider standard output prices $10 / $10 per million tokens imply ratio 1 and the same scenario. Shared weights with Sonnet 5.5 are not established. | Sonnet 5.5 row in [LifeArchitect](https://lifearchitect.ai/models-table/); [Anthropic prices](https://platform.claude.com/docs/en/about-claude/pricing) |
 
 Benchmark gains over the 5.5 family were not used to adjust either size: Anthropic does not explain their origin, and a higher score at an unchanged price per token does not establish a parameter count. Effort settings mainly change the number of tokens generated, which consumers already measure as volume; scaling the parameters for effort would count it twice.
 
-EcoLogits had no 5.6 entry on 2026-12-26. Its [5.5 estimates](https://github.com/mlco2/ecologits/blob/main/ecologits/data/models.json) are much smaller in total: 70B-200B active / 670B total for Opus 5.5 and 29B-88B active / 293B total for Sonnet 5.5. The LifeArchitect basis is kept for consistency with the 5.5 records. Review both 5.6 records if either source publishes a model-specific estimate.
+Artificial Analysis output speeds read on 2026-12-26 show no sign of a much larger active size. This is a weak consistency check, because speed also depends on hardware, batching and load, and says little about total parameters.
+
+| Family | 5.5 | 5.6 |
+| --- | ---: | ---: |
+| Opus | [120 tokens/s](https://artificialanalysis.ai/models/claude-opus-5-5) | [125 tokens/s](https://artificialanalysis.ai/models/claude-opus-5-6) |
+| Sonnet | [154 tokens/s](https://artificialanalysis.ai/models/claude-sonnet-5-5) | [170 tokens/s](https://artificialanalysis.ai/models/claude-sonnet-5-6) |
+
+EcoLogits had no 5.6 entry on 2026-12-26. Its [5.5 estimates](https://github.com/mlco2/ecologits/blob/main/ecologits/data/models.json) are much smaller in total: 70B-200B active / 670B total for Opus 5.5 and 29B-88B active / 293B total for Sonnet 5.5. The LifeArchitect basis is kept for consistency with the 5.5 records. Inference impacts depend on [active parameters](./README.md#from-parameters-to-impacts), so the gap on totals does not affect them. Applying the EcoLogits active range for Sonnet 5.5 to Sonnet 5.6 would multiply an inference result by 0.7 to 2.2.
+
+## Pending Reviews
+
+Published estimates to revisit when better evidence appears. Remove an entry once it is resolved.
+
+- `claude-opus-5.6`: LifeArchitect carries over the Opus 5.5 values. Look for a revised LifeArchitect row or a first EcoLogits entry.
+- `claude-sonnet-5.6`: local hypothesis. Look for a first LifeArchitect row or EcoLogits entry.
