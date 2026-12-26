@@ -16549,6 +16549,186 @@
       "review": {
         "date": "2026-11-25"
       }
+    },
+    {
+      "id": "platform.claude.com-92c78aa141c7",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "publisher": "Anthropic",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "docs.aws.amazon.com-918c916113c9",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-6.html",
+      "publisher": "Amazon Web Services",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "docs.cloud.google.com-a766567b0721",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/opus-5-6",
+      "publisher": "Google",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "platform.claude.com-7e1138ccbeae",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "publisher": "Anthropic",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "docs.aws.amazon.com-408cc663f956",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html",
+      "publisher": "Amazon Web Services",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "docs.cloud.google.com-2ad1e474c359",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/sonnet-5-6",
+      "publisher": "Google",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "artificialanalysis.ai-308053ac246a",
+      "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
+      "publisher": "Artificial Analysis",
+      "scopes": [
+        "ai"
+      ],
+      "category": "secondary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "artificialanalysis.ai-ef947f86f2b7",
+      "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
+      "publisher": "Artificial Analysis",
+      "scopes": [
+        "ai"
+      ],
+      "category": "secondary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "artificialanalysis.ai-8836aed38d33",
+      "url": "https://artificialanalysis.ai/models/claude-sonnet-5-5",
+      "publisher": "Artificial Analysis",
+      "scopes": [
+        "ai"
+      ],
+      "category": "secondary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "artificialanalysis.ai-8ee2b365cddf",
+      "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6",
+      "publisher": "Artificial Analysis",
+      "scopes": [
+        "ai"
+      ],
+      "category": "secondary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
     }
   ]
 }
