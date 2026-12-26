@@ -1,6 +1,6 @@
 # Cloud Catalog Coverage
 
-Baseline audit: 2026-10-01; additive refresh: 2026-11-10. This inventory records each identifier or documentation label found in the inspected public catalog pages, its source, and its disposition. It is not an authenticated regional deployment inventory.
+Baseline audit: 2026-10-01; additive refreshes: 2026-11-10 and 2026-12-26 (Claude Opus 5.6 and Sonnet 5.6 only). This inventory records each identifier or documentation label found in the inspected public catalog pages, its source, and its disposition. It is not an authenticated regional deployment inventory.
 
 Scope: Bedrock model cards; Azure directly sold and partner model documentation; Google managed Gemini, partner and open-model documentation; OVHcloud AI Endpoints; Scaleway Generative APIs. Arbitrary Hugging Face imports, the entire AWS Marketplace, and every Azure/Google self-deployable community model are not enumerated.
 
@@ -8,9 +8,9 @@ Historical, retired, preview and restricted-access entries are retained. Regiona
 
 | Provider | Observed entries | Linked to a model | Not integrated |
 | --- | ---: | ---: | ---: |
-| aws | 157 | 144 | 13 |
-| azure | 161 | 158 | 3 |
-| gcp | 106 | 103 | 3 |
+| aws | 159 | 146 | 13 |
+| azure | 163 | 160 | 3 |
+| gcp | 108 | 105 | 3 |
 | ovhcloud | 21 | 21 | 0 |
 | scaleway | 96 | 96 | 0 |
 
@@ -195,6 +195,8 @@ The totals below are cumulative observations, not a count of currently orderable
 | `stability.stable-image-ultra-v1:1` | `stable-image-ultra` | [Official source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-ultra-1-0.html) |
 | `stability.stable-image-core-v1:1` | `stable-image-core` | [Official source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-core-1-0.html) |
 | `luma.ray-v2:0` | `luma-ray-2` | [Official source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-luma-ai-ray2.html) |
+| `anthropic.claude-opus-5-6` | `claude-opus-5.6` | [Official source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-6.html) |
+| `anthropic.claude-sonnet-5-6` | `claude-sonnet-5.6` | [Official source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html) |
 
 
 ## AZURE
@@ -362,6 +364,8 @@ The totals below are cumulative observations, not a count of currently orderable
 | `Cohere-embed-v5-Fast` | `cohere-embed-v5.0-fast` | [Official source](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure) |
 | `Cohere-embed-v5-Pro` | `cohere-embed-v5.0-pro` | [Official source](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure) |
 | `DeepSeek-V4.1-Flash` | `deepseek-v4.1-flash` | [Official source](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure) |
+| `claude-opus-5-6` | `claude-opus-5.6` | [Official source](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners) |
+| `claude-sonnet-5-6` | `claude-sonnet-5.6` | [Official source](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners) |
 
 
 ## GCP
@@ -474,6 +478,8 @@ The totals below are cumulative observations, not a count of currently orderable
 | `meta/muse-ember-1.0` | `muse-ember-1.0` | [Official source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/meta/muse-ember-1-0) |
 | `meta/muse-wonder-1.0` | `muse-wonder-1.0` | [Official source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/meta/muse-wonder-1-0) |
 | `deepseek-v4.1-flash-maas` | `deepseek-v4.1-flash` | [Official source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/maas/deepseek/deepseek-v41-flash) |
+| `claude-opus-5-6` | `claude-opus-5.6` | [Official source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/opus-5-6) |
+| `claude-sonnet-5-6` | `claude-sonnet-5.6` | [Official source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/sonnet-5-6) |
 
 
 ## OVHCLOUD

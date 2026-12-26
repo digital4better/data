@@ -71,7 +71,7 @@ test("provenance rows agree with model values and retain explicit EcoLogits attr
     if (section === "EcoLogits And Adaptations") assert.ok(model.sources.some((s) => s.includes("mlco2/ecologits")), model.name);
     if (section.endsWith("LifeArchitect")) assert.ok(model.sources.includes("https://lifearchitect.ai/models-table/"), model.name);
     if (section.endsWith("Local Hypotheses")) {
-      const anchor = section === "Local Hypotheses" ? "local-hypotheses" : "november-2026-local-hypotheses";
+      const anchor = section.toLowerCase().replace(/ /g, "-");
       assert.ok(model.sources.some((s) => s.endsWith(`provenance.md#${anchor}`)), model.name);
       assert.ok(columns[1].length > 80, `${model.name}: missing calculation explanation`);
     }
@@ -182,6 +182,22 @@ test("November model additions retain their source-specific sizes and contexts",
   assert.notEqual(byName.get("mistral-large-4").fields?.parameters, "estimated");
   for (const provider of ["anthropic", "aws", "azure", "gcp"]) {
     assert.ok(byName.get("claude-haiku-5.5").providers[provider].length, provider);
+  }
+});
+
+test("Claude 5.6 IDs resolve only to their own record and keep the 5.5 family estimate", () => {
+  for (const [family, active, total] of [["opus", 150, 3000], ["sonnet", 40, 2000]]) {
+    const m = byName.get(`claude-${family}-5.6`);
+    assert.deepEqual(m.parameters, { active, total });
+    assert.deepEqual(m.fields, { architecture: "estimated", parameters: "estimated" });
+    assert.deepEqual(Object.keys(m.providers), ["anthropic", "aws", "azure", "gcp"]);
+    for (const version of ["5.5", "5.6"]) {
+      const id = `claude-${family}-${version.replace(".", "-")}`;
+      for (const serviceId of [id, `anthropic.${id}`, `global.anthropic.${id}`]) {
+        const matches = models.filter((x) => new RegExp(x.pattern, "i").test(serviceId)).map((x) => x.name);
+        assert.deepEqual(matches, [`claude-${family}-${version}`], serviceId);
+      }
+    }
   }
 });
 

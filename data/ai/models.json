@@ -2010,6 +2010,53 @@
     }
   },
   {
+    "name": "claude-opus-5.6",
+    "vendor": "anthropic",
+    "open": false,
+    "pattern": "(?:claude[\\s._-]?opus[\\s._-]?5[\\s._-]?6|anthropic[\\s._-]?claude[\\s._-]?opus[\\s._-]?5[\\s._-]?6)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
+    "type": "text",
+    "architecture": "moe",
+    "parameters": {
+      "active": 150,
+      "total": 3000
+    },
+    "context": 1000000,
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ],
+    "reasoning": true,
+    "tools": true,
+    "providers": {
+      "anthropic": [
+        "claude-opus-5-6"
+      ],
+      "aws": [
+        "anthropic.claude-opus-5-6"
+      ],
+      "azure": [
+        "claude-opus-5-6"
+      ],
+      "gcp": [
+        "claude-opus-5-6"
+      ]
+    },
+    "sources": [
+      "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "https://lifearchitect.ai/models-table/",
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-6.html",
+      "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners",
+      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/opus-5-6"
+    ],
+    "fields": {
+      "architecture": "estimated",
+      "parameters": "estimated"
+    }
+  },
+  {
     "name": "claude-sonnet-4",
     "vendor": "anthropic",
     "open": false,
@@ -2243,6 +2290,54 @@
       "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html",
       "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners",
       "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/sonnet-5-5"
+    ],
+    "fields": {
+      "architecture": "estimated",
+      "parameters": "estimated"
+    }
+  },
+  {
+    "name": "claude-sonnet-5.6",
+    "vendor": "anthropic",
+    "open": false,
+    "pattern": "(?:claude[\\s._-]?sonnet[\\s._-]?5[\\s._-]?6|anthropic[\\s._-]?claude[\\s._-]?sonnet[\\s._-]?5[\\s._-]?6)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
+    "type": "text",
+    "architecture": "moe",
+    "parameters": {
+      "active": 40,
+      "total": 2000
+    },
+    "context": 1000000,
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ],
+    "reasoning": true,
+    "tools": true,
+    "providers": {
+      "anthropic": [
+        "claude-sonnet-5-6"
+      ],
+      "aws": [
+        "anthropic.claude-sonnet-5-6"
+      ],
+      "azure": [
+        "claude-sonnet-5-6"
+      ],
+      "gcp": [
+        "claude-sonnet-5-6"
+      ]
+    },
+    "sources": [
+      "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "https://lifearchitect.ai/models-table/",
+      "https://github.com/digital4better/data/blob/main/data/ai/provenance.md#december-2026-local-hypotheses",
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html",
+      "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners",
+      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/sonnet-5-6"
     ],
     "fields": {
       "architecture": "estimated",

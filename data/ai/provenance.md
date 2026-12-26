@@ -418,3 +418,23 @@ For telemetry lookups, match the raw ID against the JSON `pattern` or the exact 
 The two GPT-6.2 rows use the [EcoLogits model-specific estimates](https://github.com/mlco2/ecologits/blob/ddbd7591073c1c1bc5aac4c8f8aa267a99e864a5/ecologits/data/models.json). The published ranges and arithmetic midpoints appear in the EcoLogits table above. Neither the sparse architecture nor the weight counts are disclosed by OpenAI. Differences from earlier GPT family estimates can reflect different estimation methods.
 
 The [Microsoft model card](https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf?v=2) gives MAI Code 2 as 80B active in its summary. The training section separately lists 77B active and 3B embedding parameters, with approximately 2.8T total. The catalog uses the headline 80B convention. MAI Code 2 Flash has 12B active and approximately 398B total. Both have a 1,050,000-token context, including 922,000 input and 128,000 output. The closed-weight flag describes the public hosted releases. Microsoft announced a separate enterprise licensing program. The Flash [Foundry preview](https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/) is limited access. The provider map lists verified deployment identifiers.
+
+## December 2026 LifeArchitect
+
+Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on 2026-12-21. Neither the [announcement](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) nor the model pages disclose a parameter count or an architecture. The row below was read from the public browser table on 2026-12-26.
+
+| Model | Public row | Active | Total |
+| --- | --- | ---: | ---: |
+| `claude-opus-5.6` | Claude Opus 5.6 | 150 | 3000 |
+
+The source's own note says these values are carried over from Opus 5.5 because the price and tier are unchanged and no new base model was announced. This is an assumption, not a measurement, and does not independently confirm the Opus 5.5 estimate.
+
+## December 2026 Local Hypotheses
+
+| Model | Selected active / total (B) | Scenarios, selection and limits | Numerical anchors |
+| --- | ---: | --- | --- |
+| `claude-sonnet-5.6` | 40 / 2000 | Retain the Sonnet 5.5 family estimate. No separate LifeArchitect row was found on 2026-12-26; its Opus 5.6 note only names Sonnet 5.6 as a sibling. Same-provider standard output prices $10 / $10 per million tokens imply ratio 1 and the same scenario. Shared weights with Sonnet 5.5 are not established. | Sonnet 5.5 row in [LifeArchitect](https://lifearchitect.ai/models-table/); [Anthropic prices](https://platform.claude.com/docs/en/about-claude/pricing) |
+
+Benchmark gains over the 5.5 family were not used to adjust either size: Anthropic does not explain their origin, and a higher score at an unchanged price per token does not establish a parameter count. Effort settings mainly change the number of tokens generated, which consumers already measure as volume; scaling the parameters for effort would count it twice.
+
+EcoLogits had no 5.6 entry on 2026-12-26. Its [5.5 estimates](https://github.com/mlco2/ecologits/blob/main/ecologits/data/models.json) are much smaller in total: 70B-200B active / 670B total for Opus 5.5 and 29B-88B active / 293B total for Sonnet 5.5. The LifeArchitect basis is kept for consistency with the 5.5 records. Review both 5.6 records if either source publishes a model-specific estimate.
