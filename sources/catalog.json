@@ -16729,6 +16729,348 @@
       "review": {
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "developers.openai.com-d9bb7b7d5d5f",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "developers.openai.com-00eaf917ab11",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "docs.aws.amazon.com-13b88c7fef89",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html",
+      "publisher": "Amazon Web Services",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "docs.cloud.google.com-eecb3bf9ee97",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/openai/gpt-6-3-astra",
+      "publisher": "Google",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "github.blog-d33615a7b62c",
+      "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "publisher": "GitHub",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "developers.openai.com-c93446c09fc4",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6-cyber",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "deploymentsafety.openai.com-eddbb96dadcf",
+      "url": "https://deploymentsafety.openai.com/gpt-6-cyber",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "docs.aws.amazon.com-4c7ce3ce57b7",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html",
+      "publisher": "Amazon Web Services",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "developers.openai.com-d597491e4963",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "deploymentsafety.openai.com-0ab9d5e35735",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "docs.aws.amazon.com-bcb11402c1fb",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-cyber.html",
+      "publisher": "Amazon Web Services",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "deploymentsafety.openai.com-519265604034",
+      "url": "https://deploymentsafety.openai.com/gpt-rosalind-6",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "developers.openai.com-e5a487dd15bf",
+      "url": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "developers.openai.com-cee736414b96",
+      "url": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "developers.openai.com-84d1a7712d6a",
+      "url": "https://developers.openai.com/api/docs/models/gpt-live-1",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "developers.openai.com-55dc22343811",
+      "url": "https://developers.openai.com/api/docs/guides/live-conversations",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "developers.openai.com-c8f3f1f5779b",
+      "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "developers.openai.com-7277029d82d8",
+      "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+      "publisher": "OpenAI",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "huggingface.co-1be7002e5b6c",
+      "url": "https://huggingface.co/kyutai/moshiko-pytorch-bf16",
+      "publisher": "Kyutai",
+      "scopes": [
+        "ai"
+      ],
+      "category": "primary",
+      "format": "html",
+      "status": "active",
+      "role": "reference",
+      "topics": [
+        "models"
+      ],
+      "review": {
+        "date": "2026-12-26"
+      }
     }
   ]
 }

@@ -201,6 +201,36 @@ test("Claude 5.6 IDs resolve only to their own record and keep the 5.5 family es
   }
 });
 
+test("December GPT IDs resolve only to their own record and keep their documented parent size", () => {
+  const resolve = (id) => models.filter((x) => new RegExp(x.pattern, "i").test(id)).map((x) => x.name);
+  for (const [name, parent] of [
+    ["gpt-6.3-astra", "gpt-6.2-astra"],
+    ["gpt-6.2-cyber", "gpt-6.2-astra"],
+    ["gpt-6-cyber", "gpt-6-astra"],
+    ["gpt-6-rosalind", "gpt-6-astra"],
+    ["gpt-image-2.6-flare", "gpt-image-2.5-flare"],
+    ["gpt-image-2.6-sunburst", "gpt-image-2.5-sunburst"],
+    ["gpt-live-1", "gpt-realtime-2.1"],
+    ["gpt-live-1.1", "gpt-realtime-2.1"],
+    ["gpt-live-1.2", "gpt-realtime-2.1"],
+  ]) {
+    const m = byName.get(name);
+    assert.deepEqual(m.parameters, byName.get(parent).parameters, name);
+    assert.equal(m.fields.parameters, "estimated", name);
+    for (const id of Object.values(m.providers).flat()) assert.deepEqual(resolve(id), [name], id);
+  }
+  for (const [id, name] of [
+    ["gpt-6.2-astra-healthcare", "gpt-6.2-astra"],
+    ["gpt-6.2-astra-law", "gpt-6.2-astra"],
+    ["gpt-6.2-sol-healthcare", "gpt-6.2-sol"],
+    ["gpt-6-astra-healthcare", "gpt-6-astra"],
+    ["gpt-image-2", "gpt-image-2"],
+    ["gpt-image-2-2026-04-21", "gpt-image-2"],
+    ["gpt-image-2.5-flare", "gpt-image-2.5-flare"],
+    ["gpt-live-transcribe", "gpt-live-transcribe"],
+  ]) assert.deepEqual(resolve(id), [name], id);
+});
+
 test("new releases do not inherit old weights, modalities or pattern aliases", () => {
   for (const [oldName, newName, serviceId] of [
     ["mistral-ocr-4", "mistral-ocr-4.1", "mistral-ocr-4-1"],

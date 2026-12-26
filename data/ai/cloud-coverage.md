@@ -1,6 +1,6 @@
 # Cloud Catalog Coverage
 
-Baseline audit: 2026-10-01; additive refreshes: 2026-11-10 and 2026-12-26 (Claude Opus 5.6 and Sonnet 5.6 only). This inventory records each identifier or documentation label found in the inspected public catalog pages, its source, and its disposition. It is not an authenticated regional deployment inventory.
+Baseline audit: 2026-10-01; additive refreshes: 2026-11-10 and 2026-12-26 (Claude Opus 5.6 and Sonnet 5.6, GPT-6 Cyber, GPT-6.2 Cyber and GPT-6.3 Astra only). This inventory records each identifier or documentation label found in the inspected public catalog pages, its source, and its disposition. It is not an authenticated regional deployment inventory.
 
 Scope: Bedrock model cards; Azure directly sold and partner model documentation; Google managed Gemini, partner and open-model documentation; OVHcloud AI Endpoints; Scaleway Generative APIs. Arbitrary Hugging Face imports, the entire AWS Marketplace, and every Azure/Google self-deployable community model are not enumerated.
 
@@ -8,9 +8,9 @@ Historical, retired, preview and restricted-access entries are retained. Regiona
 
 | Provider | Observed entries | Linked to a model | Not integrated |
 | --- | ---: | ---: | ---: |
-| aws | 159 | 146 | 13 |
-| azure | 163 | 160 | 3 |
-| gcp | 108 | 105 | 3 |
+| aws | 162 | 149 | 13 |
+| azure | 164 | 161 | 3 |
+| gcp | 109 | 106 | 3 |
 | ovhcloud | 21 | 21 | 0 |
 | scaleway | 96 | 96 | 0 |
 
@@ -197,6 +197,9 @@ The totals below are cumulative observations, not a count of currently orderable
 | `luma.ray-v2:0` | `luma-ray-2` | [Official source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-luma-ai-ray2.html) |
 | `anthropic.claude-opus-5-6` | `claude-opus-5.6` | [Official source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-6.html) |
 | `anthropic.claude-sonnet-5-6` | `claude-sonnet-5.6` | [Official source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html) |
+| `openai.gpt-6-cyber` | `gpt-6-cyber` | [Official source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html) |
+| `openai.gpt-6.2-cyber` | `gpt-6.2-cyber` | [Official source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-cyber.html) |
+| `openai.gpt-6.3-astra` | `gpt-6.3-astra` | [Official source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html) |
 
 
 ## AZURE
@@ -366,6 +369,7 @@ The totals below are cumulative observations, not a count of currently orderable
 | `DeepSeek-V4.1-Flash` | `deepseek-v4.1-flash` | [Official source](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure) |
 | `claude-opus-5-6` | `claude-opus-5.6` | [Official source](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners) |
 | `claude-sonnet-5-6` | `claude-sonnet-5.6` | [Official source](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners) |
+| `gpt-6.3-astra` | `gpt-6.3-astra` | [Official source](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure) |
 
 
 ## GCP
@@ -480,6 +484,7 @@ The totals below are cumulative observations, not a count of currently orderable
 | `deepseek-v4.1-flash-maas` | `deepseek-v4.1-flash` | [Official source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/maas/deepseek/deepseek-v41-flash) |
 | `claude-opus-5-6` | `claude-opus-5.6` | [Official source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/opus-5-6) |
 | `claude-sonnet-5-6` | `claude-sonnet-5.6` | [Official source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/sonnet-5-6) |
+| `gpt-6.3-astra` | `gpt-6.3-astra` | [Official source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/openai/gpt-6-3-astra) |
 
 
 ## OVHCLOUD
