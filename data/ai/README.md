@@ -54,6 +54,22 @@ A populated parameter count **does not mean the vendor disclosed it**. Check `fi
 3. For documented fine-tunes, consider the parent-size hypothesis. Reasoning effort, longer context or a Pro label do not by themselves imply more weights.
 4. When ancestry is unknown, compare open-model analogues, family estimates and comparable prices; document the selected hypothesis and disagreements.
 
+### From Parameters to Impacts
+
+This collection supplies inputs, not footprints. The Digital4Better generative AI methodology ([current version](https://digital4better.github.io/methodology/en/ai), [v2 beta](https://digital4better.github.io/methodology/en/v2-beta/cas-d-usage/services/ia-generative)) describes how they become impacts: tokens and parameters give a compute load, then GPU time, electricity and allocated manufacturing.
+
+- **Active parameters drive inference.** Text generation is approximated as `2 * active parameters * output tokens`. At equal hardware and utilization, an error on `parameters.active` carries over proportionally to the result.
+- **Total parameters do not enter the inference formulas.** They matter for the memory needed to host a model, which the methodology does not check.
+- **The two versions differ.** For example, the prompt coefficient is 1 in the current version and 2 in the beta, and training uses total parameters in the current version but active parameters in the beta. State which version a calculation follows.
+
+When sources disagree, compare their active counts first: a large gap on the total alone does not change an inference result.
+
+### Dates and Revisions
+
+A record holds only the current estimate. It has no validity period or last-reviewed date. A revised size is better knowledge about the same model, not a change in the model, so it does not mean that the old value was right until that day.
+
+To reproduce a result, pin the npm package version or the repository commit. The provenance table dates the evidence, and Git history keeps earlier values.
+
 ### Price Scenarios
 
 ```text
