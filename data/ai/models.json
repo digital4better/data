@@ -8336,7 +8336,7 @@
     "name": "gpt-6-cyber",
     "vendor": "openai",
     "open": false,
-    "pattern": "^(?:(?:(?:us|global)\\.)?openai\\.)?gpt-6-cyber$",
+    "pattern": "(?:gpt[\\s._-]?6[\\s._-]?cyber)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
     "type": "text",
     "architecture": "moe",
     "parameters": {
@@ -8421,7 +8421,7 @@
     "name": "gpt-6-rosalind",
     "vendor": "openai",
     "open": false,
-    "pattern": "^(?:(?:(?:us|global)\\.)?openai\\.)?gpt-6-rosalind$",
+    "pattern": "(?:gpt[\\s._-]?6[\\s._-]?rosalind)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
     "type": "text",
     "architecture": "moe",
     "parameters": {
@@ -8588,7 +8588,7 @@
     "name": "gpt-6.2-astra",
     "vendor": "openai",
     "open": false,
-    "pattern": "^(?:(?:(?:us|global)\\.)?openai\\.)?gpt-6\\.2-astra(?:-(?:healthcare|law))?$",
+    "pattern": "(?:gpt[\\s._-]?6[\\s._-]?2[\\s._-]?astra)(?![\\s._-]?fast)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
     "type": "text",
     "architecture": "moe",
     "parameters": {
@@ -8640,7 +8640,7 @@
     "name": "gpt-6.2-cyber",
     "vendor": "openai",
     "open": false,
-    "pattern": "^(?:(?:(?:us|global)\\.)?openai\\.)?gpt-6\\.2-cyber$",
+    "pattern": "(?:gpt[\\s._-]?6[\\s._-]?2[\\s._-]?cyber)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
     "type": "text",
     "architecture": "moe",
     "parameters": {
@@ -8682,7 +8682,7 @@
     "name": "gpt-6.2-sol",
     "vendor": "openai",
     "open": false,
-    "pattern": "^(?:(?:(?:us|global)\\.)?openai\\.)?gpt-6\\.2-sol(?:-healthcare)?$",
+    "pattern": "(?:gpt[\\s._-]?6[\\s._-]?2[\\s._-]?sol)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
     "type": "text",
     "architecture": "moe",
     "parameters": {
@@ -8733,7 +8733,7 @@
     "name": "gpt-6.3-astra",
     "vendor": "openai",
     "open": false,
-    "pattern": "^(?:(?:(?:us|global)\\.)?openai\\.)?gpt-6\\.3-astra(?:-(?:healthcare|law))?$",
+    "pattern": "(?:gpt[\\s._-]?6[\\s._-]?3[\\s._-]?astra)(?![\\s._-]?fast)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
     "type": "text",
     "architecture": "moe",
     "parameters": {
@@ -9145,7 +9145,7 @@
     "name": "gpt-image-2.6-flare",
     "vendor": "openai",
     "open": false,
-    "pattern": "^(?:(?:(?:us|global)\\.)?openai\\.)?gpt-image-2\\.6-flare$",
+    "pattern": "(?:gpt[\\s._-]?image[\\s._-]?2[\\s._-]?6[\\s._-]?flare)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
     "type": "image",
     "architecture": "dense",
     "parameters": {
@@ -9186,7 +9186,7 @@
     "name": "gpt-image-2.6-sunburst",
     "vendor": "openai",
     "open": false,
-    "pattern": "^(?:(?:(?:us|global)\\.)?openai\\.)?gpt-image-2\\.6-sunburst$",
+    "pattern": "(?:gpt[\\s._-]?image[\\s._-]?2[\\s._-]?6[\\s._-]?sunburst)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
     "type": "image",
     "architecture": "dense",
     "parameters": {

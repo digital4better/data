@@ -215,8 +215,12 @@ test("December GPT IDs resolve only to their own record and keep their documente
     assert.deepEqual(m.parameters, byName.get(parent).parameters, name);
     assert.equal(m.fields.parameters, "estimated", name);
     for (const id of Object.values(m.providers).flat()) assert.deepEqual(resolve(id), [name], id);
+    for (const id of [`openai/${name}`, `${name}-2026-12-10`, name.replaceAll(".", "-")]) assert.deepEqual(resolve(id), [name], id);
   }
   for (const [id, name] of [
+    ["openai/gpt-6.2-astra", "gpt-6.2-astra"],
+    ["gpt-6.2-sol-2026-11-10", "gpt-6.2-sol"],
+    ["gpt-6.3-astra-law", "gpt-6.3-astra"],
     ["gpt-6.2-astra-healthcare", "gpt-6.2-astra"],
     ["gpt-6.2-astra-law", "gpt-6.2-astra"],
     ["gpt-6.2-sol-healthcare", "gpt-6.2-sol"],
