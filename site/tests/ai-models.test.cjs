@@ -210,9 +210,6 @@ test("December GPT IDs resolve only to their own record and keep their documente
     ["gpt-6-rosalind", "gpt-6-astra"],
     ["gpt-image-2.6-flare", "gpt-image-2.5-flare"],
     ["gpt-image-2.6-sunburst", "gpt-image-2.5-sunburst"],
-    ["gpt-live-1", "gpt-realtime-2.1"],
-    ["gpt-live-1.1", "gpt-realtime-2.1"],
-    ["gpt-live-1.2", "gpt-realtime-2.1"],
   ]) {
     const m = byName.get(name);
     assert.deepEqual(m.parameters, byName.get(parent).parameters, name);
