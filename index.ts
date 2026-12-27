@@ -630,11 +630,12 @@ const fetchUSMix = async (aggregates: Aggregates) => {
   let data;
   let offset = 0;
   do {
-    ({
-      response: { data },
-    } = (await (
-      await fetch(`https://api.eia.gov/v2/electricity/electric-power-operational-data/data/?api_key=${API_KEY}`, {
+    const response = await fetch(
+      `https://api.eia.gov/v2/electricity/electric-power-operational-data/data/?api_key=${API_KEY}`,
+      {
         headers: {
+          // The EIA gateway answers 403 to the default "node" user agent, but accepts this form.
+          "user-agent": `node.js/${process.versions.node}`,
           "x-params": JSON.stringify({
             frequency: "monthly",
             data: ["generation"],
@@ -654,8 +655,12 @@ const fetchUSMix = async (aggregates: Aggregates) => {
             length: 5000,
           }),
         },
-      })
-    ).json()) as any);
+      }
+    );
+    if (!response.ok) throw new Error(`EIA request failed with status code ${response.status}`);
+    ({
+      response: { data },
+    } = (await response.json()) as any);
     offset += data.length;
     for (const { period, location, fueltypeid, generation } of data) {
       const region = `US-${location}`;
