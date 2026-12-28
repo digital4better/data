@@ -456,6 +456,7 @@ EcoLogits had no 5.6 entry on 2026-12-26. Its [5.5 estimates](https://github.com
 
 Sources were read on 2026-12-26. OpenAI discloses no parameter count for these models.
 
+- **Continuity rule**: each model keeps the estimate of its parent or predecessor, because no evidence of a size change was found. A new release or a price change alone does not justify a new size.
 - **GPT-6.3 Astra** keeps the GPT-6.2 Astra estimate, at the same $8 / $40 per million tokens. EcoLogits had no 6.3 entry. LifeArchitect lists 250B active and 10,000B total, carried over from its own GPT-6.2 Astra row. The two active values differ by 4%.
 - **The Astra family uses two sources**: LifeArchitect for GPT-6 Astra and its variants (250B active), EcoLogits for GPT-6.2 and later (260B active). The totals are far apart (10,000B and 1200B) and must not be read as a change in size.
 - **Healthcare and law IDs** resolve to their base model. OpenAI lists them as [model configurations](https://developers.openai.com/api/docs/pricing) of the same models, at the same token prices.
