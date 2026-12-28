@@ -54,7 +54,7 @@ React + Vite app for data visualization. Uses MUI for styling. Vite config sets 
 
 ### CI/CD (`.github/workflows/main.yml`)
 
-Runs daily (cron) + on-demand. On `main`: generates data, bumps version if changes detected, publishes to npm, deploys site to GitHub Pages.
+Runs daily (cron) + on-demand. On `main`: generates data, then bumps the version and publishes to npm if data changed since the last release tag, whether it was regenerated or merged through a pull request. Markdown files under `data/` do not count. The site is deployed to GitHub Pages on every successful run.
 
 Publishing goes through npm OIDC trusted publishing: the repository is the publisher, no personal npm account is involved.
 

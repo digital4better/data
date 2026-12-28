@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       force_publish:
-        description: 'Publish a new version even when data/ has not changed'
+        description: 'Publish a new version even when data has not changed since the last release'
         type: boolean
         default: false
       refresh_data:
@@ -57,14 +57,20 @@ jobs:
         run: |
           set -e
           git add data/ scripts/electricity-provenance.json
-          if git diff --cached --quiet; then
+          # Compare with the last release, not only with HEAD, so that data merged
+          # through pull requests is published too. Documentation is ignored.
+          LAST_RELEASE=$(git describe --tags --abbrev=0 --match 'v[0-9]*')
+          if git diff --cached --quiet "$LAST_RELEASE" -- data/ scripts/electricity-provenance.json ':(exclude,glob)data/**/*.md'; then
             if [ "$FORCE_PUBLISH" != "true" ]; then
-              echo "No changes detected → no version bump, no publish"
+              echo "No data change since $LAST_RELEASE → no version bump, no publish"
               exit 0
             fi
-            echo "No data change, but force_publish requested → publish anyway"
+            echo "No data change since $LAST_RELEASE, but force_publish requested → publish anyway"
           else
-            echo "Changes detected → commit generated data"
+            echo "Data changed since $LAST_RELEASE → publish"
+          fi
+          if ! git diff --cached --quiet; then
+            echo "Commit generated data"
             git commit -m "chore: update generated data"
           fi
           echo "Bump version"
