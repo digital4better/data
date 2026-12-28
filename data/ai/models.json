@@ -8333,6 +8333,48 @@
     }
   },
   {
+    "name": "gpt-6-cyber",
+    "vendor": "openai",
+    "open": false,
+    "pattern": "(?:gpt[\\s._-]?6[\\s._-]?cyber)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
+    "type": "text",
+    "architecture": "moe",
+    "parameters": {
+      "active": 250,
+      "total": 10000
+    },
+    "context": 1050000,
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ],
+    "reasoning": true,
+    "tools": true,
+    "providers": {
+      "openai": [
+        "gpt-6-cyber"
+      ],
+      "aws": [
+        "openai.gpt-6-cyber",
+        "us.openai.gpt-6-cyber",
+        "global.openai.gpt-6-cyber"
+      ]
+    },
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-6-cyber",
+      "https://deploymentsafety.openai.com/gpt-6-cyber",
+      "https://github.com/digital4better/data/blob/main/data/ai/provenance.md#december-2026-local-hypotheses",
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html"
+    ],
+    "fields": {
+      "architecture": "estimated",
+      "parameters": "estimated"
+    }
+  },
+  {
     "name": "gpt-6-luna",
     "vendor": "openai",
     "open": false,
@@ -8373,6 +8415,41 @@
     "fields": {
       "architecture": "estimated",
       "parameters": "estimated"
+    }
+  },
+  {
+    "name": "gpt-6-rosalind",
+    "vendor": "openai",
+    "open": false,
+    "pattern": "(?:gpt[\\s._-]?6[\\s._-]?rosalind)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
+    "type": "text",
+    "architecture": "moe",
+    "parameters": {
+      "active": 250,
+      "total": 10000
+    },
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ],
+    "reasoning": true,
+    "tools": true,
+    "providers": {
+      "openai": [
+        "gpt-6-rosalind"
+      ]
+    },
+    "sources": [
+      "https://deploymentsafety.openai.com/gpt-rosalind-6",
+      "https://developers.openai.com/api/docs/pricing",
+      "https://github.com/digital4better/data/blob/main/data/ai/provenance.md#december-2026-local-hypotheses"
+    ],
+    "fields": {
+      "architecture": "estimated",
+      "parameters": "estimated",
+      "context": "missing"
     }
   },
   {
@@ -8511,7 +8588,7 @@
     "name": "gpt-6.2-astra",
     "vendor": "openai",
     "open": false,
-    "pattern": "^(?:(?:(?:us|global)\\.)?openai\\.)?gpt-6\\.2-astra$",
+    "pattern": "(?:gpt[\\s._-]?6[\\s._-]?2[\\s._-]?astra)(?![\\s._-]?fast)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
     "type": "text",
     "architecture": "moe",
     "parameters": {
@@ -8530,7 +8607,9 @@
     "tools": true,
     "providers": {
       "openai": [
-        "gpt-6.2-astra"
+        "gpt-6.2-astra",
+        "gpt-6.2-astra-healthcare",
+        "gpt-6.2-astra-law"
       ],
       "aws": [
         "openai.gpt-6.2-astra",
@@ -8549,7 +8628,8 @@
       "https://github.com/mlco2/ecologits/blob/ddbd7591073c1c1bc5aac4c8f8aa267a99e864a5/ecologits/data/models.json",
       "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-astra.html",
       "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
-      "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/"
+      "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/",
+      "https://developers.openai.com/api/docs/pricing"
     ],
     "fields": {
       "architecture": "estimated",
@@ -8557,10 +8637,52 @@
     }
   },
   {
+    "name": "gpt-6.2-cyber",
+    "vendor": "openai",
+    "open": false,
+    "pattern": "(?:gpt[\\s._-]?6[\\s._-]?2[\\s._-]?cyber)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
+    "type": "text",
+    "architecture": "moe",
+    "parameters": {
+      "active": 260,
+      "total": 1200
+    },
+    "context": 1050000,
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ],
+    "reasoning": true,
+    "providers": {
+      "openai": [
+        "gpt-6.2-cyber"
+      ],
+      "aws": [
+        "openai.gpt-6.2-cyber",
+        "us.openai.gpt-6.2-cyber",
+        "global.openai.gpt-6.2-cyber"
+      ]
+    },
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+      "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+      "https://github.com/digital4better/data/blob/main/data/ai/provenance.md#december-2026-local-hypotheses",
+      "https://github.com/mlco2/ecologits/blob/ddbd7591073c1c1bc5aac4c8f8aa267a99e864a5/ecologits/data/models.json",
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-cyber.html"
+    ],
+    "fields": {
+      "architecture": "estimated",
+      "parameters": "estimated",
+      "tools": "missing"
+    }
+  },
+  {
     "name": "gpt-6.2-sol",
     "vendor": "openai",
     "open": false,
-    "pattern": "^(?:(?:(?:us|global)\\.)?openai\\.)?gpt-6\\.2-sol$",
+    "pattern": "(?:gpt[\\s._-]?6[\\s._-]?2[\\s._-]?sol)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
     "type": "text",
     "architecture": "moe",
     "parameters": {
@@ -8579,7 +8701,8 @@
     "tools": true,
     "providers": {
       "openai": [
-        "gpt-6.2-sol"
+        "gpt-6.2-sol",
+        "gpt-6.2-sol-healthcare"
       ],
       "aws": [
         "openai.gpt-6.2-sol",
@@ -8598,7 +8721,65 @@
       "https://github.com/mlco2/ecologits/blob/ddbd7591073c1c1bc5aac4c8f8aa267a99e864a5/ecologits/data/models.json",
       "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-sol.html",
       "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
-      "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/"
+      "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/",
+      "https://developers.openai.com/api/docs/pricing"
+    ],
+    "fields": {
+      "architecture": "estimated",
+      "parameters": "estimated"
+    }
+  },
+  {
+    "name": "gpt-6.3-astra",
+    "vendor": "openai",
+    "open": false,
+    "pattern": "(?:gpt[\\s._-]?6[\\s._-]?3[\\s._-]?astra)(?![\\s._-]?fast)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
+    "type": "text",
+    "architecture": "moe",
+    "parameters": {
+      "active": 260,
+      "total": 1200
+    },
+    "context": 1050000,
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ],
+    "reasoning": true,
+    "tools": true,
+    "providers": {
+      "openai": [
+        "gpt-6.3-astra",
+        "gpt-6.3-astra-healthcare",
+        "gpt-6.3-astra-law"
+      ],
+      "aws": [
+        "openai.gpt-6.3-astra",
+        "us.openai.gpt-6.3-astra",
+        "global.openai.gpt-6.3-astra"
+      ],
+      "azure": [
+        "gpt-6.3-astra"
+      ],
+      "gcp": [
+        "gpt-6.3-astra"
+      ],
+      "github-copilot": [
+        "gpt-6.3-astra"
+      ]
+    },
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "https://github.com/mlco2/ecologits/blob/ddbd7591073c1c1bc5aac4c8f8aa267a99e864a5/ecologits/data/models.json",
+      "https://developers.openai.com/api/docs/pricing",
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html",
+      "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
+      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/openai/gpt-6-3-astra",
+      "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
     ],
     "fields": {
       "architecture": "estimated",
@@ -8836,7 +9017,7 @@
     "name": "gpt-image-2",
     "vendor": "openai",
     "open": false,
-    "pattern": "gpt[\\s._-]?image[\\s._-]?2(?:[\\s._-]?\\d{4}[\\s._-]?\\d{2}[\\s._-]?\\d{2})?",
+    "pattern": "gpt[\\s._-]?image[\\s._-]?2(?![\\s._-]?\\d(?!\\d))(?:[\\s._-]?\\d{4}[\\s._-]?\\d{2}[\\s._-]?\\d{2})?",
     "type": "image",
     "architecture": "moe",
     "parameters": {
@@ -8956,6 +9137,88 @@
     "fields": {
       "parameters": "estimated",
       "architecture": "estimated",
+      "context": "estimated",
+      "hidden_dimension": "estimated"
+    }
+  },
+  {
+    "name": "gpt-image-2.6-flare",
+    "vendor": "openai",
+    "open": false,
+    "pattern": "(?:gpt[\\s._-]?image[\\s._-]?2[\\s._-]?6[\\s._-]?flare)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
+    "type": "image",
+    "architecture": "dense",
+    "parameters": {
+      "active": 20,
+      "total": 20
+    },
+    "context": 32000,
+    "hidden_dimension": 6144,
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ],
+    "reasoning": false,
+    "tools": false,
+    "providers": {
+      "openai": [
+        "gpt-image-2.6-flare"
+      ]
+    },
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
+      "https://huggingface.co/black-forest-labs/FLUX.1-dev",
+      "https://huggingface.co/black-forest-labs/FLUX.2-dev",
+      "https://github.com/black-forest-labs/flux2/blob/main/src/flux2/model.py",
+      "https://github.com/digital4better/data/blob/main/data/ai/provenance.md#december-2026-local-hypotheses"
+    ],
+    "fields": {
+      "architecture": "estimated",
+      "parameters": "estimated",
+      "context": "estimated",
+      "hidden_dimension": "estimated"
+    }
+  },
+  {
+    "name": "gpt-image-2.6-sunburst",
+    "vendor": "openai",
+    "open": false,
+    "pattern": "(?:gpt[\\s._-]?image[\\s._-]?2[\\s._-]?6[\\s._-]?sunburst)(?![a-z0-9]|[._-]\\d{1,2}(?:[^\\d]|$))",
+    "type": "image",
+    "architecture": "dense",
+    "parameters": {
+      "active": 20,
+      "total": 20
+    },
+    "context": 32000,
+    "hidden_dimension": 6144,
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ],
+    "reasoning": false,
+    "tools": false,
+    "providers": {
+      "openai": [
+        "gpt-image-2.6-sunburst"
+      ]
+    },
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+      "https://huggingface.co/black-forest-labs/FLUX.1-dev",
+      "https://huggingface.co/black-forest-labs/FLUX.2-dev",
+      "https://github.com/black-forest-labs/flux2/blob/main/src/flux2/model.py",
+      "https://github.com/digital4better/data/blob/main/data/ai/provenance.md#december-2026-local-hypotheses"
+    ],
+    "fields": {
+      "architecture": "estimated",
+      "parameters": "estimated",
       "context": "estimated",
       "hidden_dimension": "estimated"
     }

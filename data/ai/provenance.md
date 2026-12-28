@@ -110,6 +110,7 @@ A midpoint collapses upstream uncertainty: it is not a more accurate measurement
 | `gpt-4-turbo-vision` | `gpt-4-turbo` | 88B-264B | 880B | 140 / 880 | Local active scaling; see note below |
 | `gpt-6.2-astra` | `gpt-6.2-astra` | 120–400B | 1200B | 260 / 1200 | Midpoint of the active range. |
 | `gpt-6.2-sol` | `gpt-6.2-sol` | 38–112B | 375B | 75 / 375 | Midpoint of the active range. |
+| `gpt-6.3-astra` | `gpt-6.2-astra` | 120–400B | 1200B | 260 / 1200 | Local family proxy; see [December 2026 GPT Models](#december-2026-gpt-models). |
 | `gpt-4.1-mini` | `gpt-4.1-mini` | 40B-112B | 40B-112B | 76 / 76 | Midpoint, retaining rounding |
 | `gpt-4.1-nano` | `gpt-4.1-nano` | 10B-37B | 10B-37B | 24 / 24 | Midpoint, retaining rounding |
 | `gpt-4o-audio` | `gpt-4o` | 44B-132B | 440B | 88 / 440 | Local family proxy |
@@ -434,6 +435,11 @@ The source's own note says these values are carried over from Opus 5.5 because t
 | Model | Selected active / total (B) | Scenarios, selection and limits | Numerical anchors |
 | --- | ---: | --- | --- |
 | `claude-sonnet-5.6` | 40 / 2000 | Retain the Sonnet 5.5 family estimate. A search for "Sonnet 5.6" in the LifeArchitect table on 2026-12-26 returned no row of its own; the Opus 5.6 note only names it as a sibling. Same-provider standard output prices $10 / $10 per million tokens imply ratio 1 and the same scenario. Shared weights with Sonnet 5.5 are not established. | Sonnet 5.5 row in [LifeArchitect](https://lifearchitect.ai/models-table/); [Anthropic prices](https://platform.claude.com/docs/en/about-claude/pricing) |
+| `gpt-6-cyber` | 250 / 10000 | OpenAI calls it a cyber-specialized variant of GPT-6 Astra with further post-training. Use the parent record. Twice the parent token price is not evidence of larger weights. | GPT-6 Astra row in [LifeArchitect](https://lifearchitect.ai/models-table/); [system card](https://deploymentsafety.openai.com/gpt-6-cyber) |
+| `gpt-6-rosalind` | 250 / 10000 | OpenAI states that it uses the same weights as GPT-6 Astra, without additional training. Use the parent record; the parent size itself remains an estimate. No public model page was found, so context is left missing and only text is listed. | GPT-6 Astra row in [LifeArchitect](https://lifearchitect.ai/models-table/); [system card addendum](https://deploymentsafety.openai.com/gpt-rosalind-6) |
+| `gpt-6.2-cyber` | 260 / 1200 | OpenAI calls it a cyber-specialized variant of GPT-6.2 Astra with further post-training. Use the parent record. Five times the parent token price is not evidence of larger weights. The model page does not state tool support. | GPT-6.2 Astra row in the EcoLogits table above; [system card](https://deploymentsafety.openai.com/gpt-6-2-cyber) |
+| `gpt-image-2.6-flare` | 20 / 20 | Retain the GPT-Image-2.5 scenario: geometric midpoint of FLUX.1-dev 12 B and FLUX.2-dev 32 B, rounded to 20 B dense. Image output stays at $30 per million tokens, which does not prove equal weights. Hidden width 6144 is borrowed from FLUX.2 and context 32000 from the Azure FLUX.2 API; neither is an OpenAI disclosure. | [anchor 1](https://huggingface.co/black-forest-labs/FLUX.1-dev), [anchor 2](https://huggingface.co/black-forest-labs/FLUX.2-dev), [anchor 3](https://github.com/black-forest-labs/flux2/blob/main/src/flux2/model.py); [OpenAI prices](https://developers.openai.com/api/docs/pricing) |
+| `gpt-image-2.6-sunburst` | 20 / 20 | Retain the GPT-Image-2.5 scenario: geometric midpoint of FLUX.1-dev 12 B and FLUX.2-dev 32 B, rounded to 20 B dense. Image output stays at $30 per million tokens, which does not prove equal weights. Hidden width 6144 is borrowed from FLUX.2 and context 32000 from the Azure FLUX.2 API; neither is an OpenAI disclosure. | [anchor 1](https://huggingface.co/black-forest-labs/FLUX.1-dev), [anchor 2](https://huggingface.co/black-forest-labs/FLUX.2-dev), [anchor 3](https://github.com/black-forest-labs/flux2/blob/main/src/flux2/model.py); [OpenAI prices](https://developers.openai.com/api/docs/pricing) |
 
 Benchmark gains over the 5.5 family were not used to adjust either size: Anthropic does not explain their origin, and a higher score at an unchanged price per token does not establish a parameter count. Effort settings mainly change the number of tokens generated, which consumers already measure as volume; scaling the parameters for effort would count it twice.
 
@@ -446,9 +452,22 @@ Artificial Analysis output speeds read on 2026-12-26 show no sign of a much larg
 
 EcoLogits had no 5.6 entry on 2026-12-26. Its [5.5 estimates](https://github.com/mlco2/ecologits/blob/ddbd7591073c1c1bc5aac4c8f8aa267a99e864a5/ecologits/data/models.json) are much smaller in total: 70B-200B active / 670B total for Opus 5.5 and 29B-88B active / 293B total for Sonnet 5.5. The LifeArchitect basis is kept for consistency with the 5.5 records. Inference impacts depend on [active parameters](https://digital4better.github.io/methodology/en/ai), so the gap on totals does not affect them. Applying the EcoLogits active range for Sonnet 5.5 to Sonnet 5.6 would multiply an inference result by 0.7 to 2.2.
 
+## December 2026 GPT Models
+
+Sources were read on 2026-12-26. OpenAI discloses no parameter count for these models.
+
+- **Continuity rule**: each model keeps the estimate of its parent or predecessor, because no evidence of a size change was found. A new release or a price change alone does not justify a new size.
+- **GPT-6.3 Astra** keeps the GPT-6.2 Astra estimate, at the same $8 / $40 per million tokens. EcoLogits had no 6.3 entry. LifeArchitect lists 250B active and 10,000B total, carried over from its own GPT-6.2 Astra row. The two active values differ by 4%.
+- **The Astra family uses two sources**: LifeArchitect for GPT-6 Astra and its variants (250B active), EcoLogits for GPT-6.2 and later (260B active). The totals are far apart (10,000B and 1200B) and must not be read as a change in size.
+- **Healthcare and law IDs** resolve to their base model. OpenAI lists them as [model configurations](https://developers.openai.com/api/docs/pricing) of the same models, at the same token prices.
+- **GPT-Live 1, 1.1 and 1.2** are not included: no parameter count, parent model or size source was found, and OpenAI bills them per minute. Revisit them if they appear in token telemetry or a size is published.
+- **GPT-Ada** is not included: it is invitation-only and no public API identifier was found. LifeArchitect lists 250B active and 10,000B total.
+
 ## Pending Reviews
 
 Published estimates to revisit when better evidence appears. Remove an entry once it is resolved.
 
 - `claude-opus-5.6`: LifeArchitect carries over the Opus 5.5 values. Look for a revised LifeArchitect row or a first EcoLogits entry.
 - `claude-sonnet-5.6`: local hypothesis. Look for a first LifeArchitect row or EcoLogits entry.
+- `gpt-6.3-astra` and `gpt-6.2-cyber`: GPT-6.2 Astra estimate kept. Look for a first EcoLogits entry.
+- `gpt-image-2.6-flare` and `gpt-image-2.6-sunburst`: open-model analogues. Look for any published size.
